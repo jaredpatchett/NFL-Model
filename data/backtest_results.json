@@ -1,64 +1,64 @@
 {
-  "generated_at": "2026-11-27T21:44:22.763447+00:00",
+  "generated_at": "2026-12-02T11:26:58.119730+00:00",
   "note": "Track B and Track A and Track C have real logged-prediction-vs-outcome results below.",
   "track_b": {
-    "n_available": 167,
+    "n_available": 179,
     "ats_all": {
-      "n_bets": 163,
-      "wins": 81,
-      "losses": 82,
-      "pushes": 4,
-      "win_pct": 49.7,
-      "roi_pct": -5.13
+      "n_bets": 174,
+      "wins": 84,
+      "losses": 90,
+      "pushes": 5,
+      "win_pct": 48.3,
+      "roi_pct": -7.84
     },
     "ats_edge_filtered": {
-      "n_bets": 163,
-      "wins": 81,
-      "losses": 82,
-      "pushes": 4,
-      "win_pct": 49.7,
-      "roi_pct": -5.13
+      "n_bets": 174,
+      "wins": 84,
+      "losses": 90,
+      "pushes": 5,
+      "win_pct": 48.3,
+      "roi_pct": -7.84
     },
     "totals_all": {
-      "n_bets": 166,
-      "wins": 77,
-      "losses": 89,
+      "n_bets": 178,
+      "wins": 88,
+      "losses": 90,
       "pushes": 1,
-      "win_pct": 46.4,
-      "roi_pct": -11.45
+      "win_pct": 49.4,
+      "roi_pct": -5.62
     },
     "moneyline_all": {
-      "n_bets": 166,
-      "wins": 106,
-      "losses": 60,
+      "n_bets": 178,
+      "wins": 115,
+      "losses": 63,
       "pushes": 1,
-      "win_pct": 63.9,
-      "roi_pct": -2.66
+      "win_pct": 64.6,
+      "roi_pct": -2.32
     }
   },
   "track_a": {
-    "n_available": 2616,
-    "hit_rate": 0.22438837920489296,
-    "mean_predicted_prob": 0.2284512996941896,
-    "auc": 0.7028894488183687,
-    "log_loss": 0.48392191954221453,
-    "brier": 0.15577290032110094,
-    "n_priced_bets": 1749,
-    "roi_all_pct": 21.1,
-    "n_positive_edge_bets": 922,
-    "roi_positive_edge_pct": 42.55
+    "n_available": 2835,
+    "hit_rate": 0.2218694885361552,
+    "mean_predicted_prob": 0.22630483245149913,
+    "auc": 0.7014667325850729,
+    "log_loss": 0.4818820974748552,
+    "brier": 0.1548763462010582,
+    "n_priced_bets": 1958,
+    "roi_all_pct": 19.6,
+    "n_positive_edge_bets": 1039,
+    "roi_positive_edge_pct": 40.9
   },
   "track_c": {
-    "n_available": 3158,
-    "mae": 3.968,
-    "rmse": 5.839,
-    "bias": -1.098,
+    "n_available": 3416,
+    "mae": 3.944,
+    "rmse": 5.829,
+    "bias": -1.091,
     "market_blended": {
-      "n": 2030,
-      "mae": 4.355
+      "n": 2227,
+      "mae": 4.303
     },
     "trailing_avg_fallback": {
-      "n": 1128,
+      "n": 1189,
       "mae": 3.272
     }
   }

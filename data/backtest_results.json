@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-10T03:48:31.459670+00:00",
+  "generated_at": "2026-12-11T06:16:09.533292+00:00",
   "note": "Track B and Track A and Track C have real logged-prediction-vs-outcome results below.",
   "track_b": {
-    "n_available": 193,
+    "n_available": 194,
     "ats_all": {
-      "n_bets": 188,
-      "wins": 89,
+      "n_bets": 189,
+      "wins": 90,
       "losses": 99,
       "pushes": 5,
-      "win_pct": 47.3,
-      "roi_pct": -9.62
+      "win_pct": 47.6,
+      "roi_pct": -9.09
     },
     "ats_edge_filtered": {
-      "n_bets": 188,
-      "wins": 89,
+      "n_bets": 189,
+      "wins": 90,
       "losses": 99,
       "pushes": 5,
-      "win_pct": 47.3,
-      "roi_pct": -9.62
+      "win_pct": 47.6,
+      "roi_pct": -9.09
     },
     "totals_all": {
-      "n_bets": 192,
+      "n_bets": 193,
       "wins": 96,
-      "losses": 96,
+      "losses": 97,
       "pushes": 1,
-      "win_pct": 50.0,
-      "roi_pct": -4.55
+      "win_pct": 49.7,
+      "roi_pct": -5.04
     },
     "moneyline_all": {
-      "n_bets": 192,
+      "n_bets": 193,
       "wins": 123,
-      "losses": 69,
+      "losses": 70,
       "pushes": 1,
-      "win_pct": 64.1,
-      "roi_pct": -3.57
+      "win_pct": 63.7,
+      "roi_pct": -4.07
     }
   },
   "track_a": {
-    "n_available": 3086,
-    "hit_rate": 0.22164614387556708,
-    "mean_predicted_prob": 0.22517650680492549,
-    "auc": 0.700984742246958,
-    "log_loss": 0.4822302521838729,
-    "brier": 0.15512433947180818,
+    "n_available": 3103,
+    "hit_rate": 0.220754108926845,
+    "mean_predicted_prob": 0.22505439896873994,
+    "auc": 0.7012612220994608,
+    "log_loss": 0.4811896373136801,
+    "brier": 0.15470504305510796,
     "n_priced_bets": 2184,
     "roi_all_pct": 19.24,
     "n_positive_edge_bets": 1165,
     "roi_positive_edge_pct": 39.23
   },
   "track_c": {
-    "n_available": 3725,
-    "mae": 3.914,
-    "rmse": 5.803,
-    "bias": -1.087,
+    "n_available": 3746,
+    "mae": 3.905,
+    "rmse": 5.79,
+    "bias": -1.078,
     "market_blended": {
-      "n": 2439,
-      "mae": 4.285
+      "n": 2456,
+      "mae": 4.272
     },
     "trailing_avg_fallback": {
-      "n": 1286,
-      "mae": 3.212
+      "n": 1290,
+      "mae": 3.205
     }
   }
 }

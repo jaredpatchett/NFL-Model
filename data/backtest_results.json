@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:16:09.533292+00:00",
+  "generated_at": "2026-12-12T06:14:24.208229+00:00",
   "note": "Track B and Track A and Track C have real logged-prediction-vs-outcome results below.",
   "track_b": {
     "n_available": 194,
@@ -37,12 +37,12 @@
     }
   },
   "track_a": {
-    "n_available": 3103,
-    "hit_rate": 0.220754108926845,
-    "mean_predicted_prob": 0.22505439896873994,
-    "auc": 0.7012612220994608,
-    "log_loss": 0.4811896373136801,
-    "brier": 0.15470504305510796,
+    "n_available": 3104,
+    "hit_rate": 0.22068298969072164,
+    "mean_predicted_prob": 0.22502603092783507,
+    "auc": 0.7013373445623606,
+    "log_loss": 0.4810838281905144,
+    "brier": 0.1546629656829897,
     "n_priced_bets": 2184,
     "roi_all_pct": 19.24,
     "n_positive_edge_bets": 1165,

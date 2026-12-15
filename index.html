@@ -1201,12 +1201,21 @@
       avgEdgeTop10 = top10.reduce((s,p)=>s+p.market.edge,0)/top10.length;
     }
     document.getElementById('props-stats').innerHTML = [
+      ...(() => {
+        // Season record for #2 SPOT plays -- same numbers as the Tracker
+        // tab (data/td_tracker.js, written by scripts/track_td_results.py).
+        const T = (typeof TD_TRACKER_DATA !== 'undefined') ? TD_TRACKER_DATA : null;
+        if(!T) return [];
+        const s = T.statuses.spot;
+        const units = (s.units>=0?'+':'') + s.units.toFixed(1) + 'u';
+        const roi = s.roi==null ? '' : ' · ' + (s.roi>=0?'+':'') + (s.roi*100).toFixed(1) + '% ROI';
+        const c = s.units>=0 ? 'color:var(--green);text-shadow:0 0 14px rgba(0,255,156,.5)' : 'color:var(--red)';
+        return [['#2 SPOT ' + T.season, units, c, `${s.wins}–${s.losses}${roi}`]];
+      })(),
+      ['#2 SPOTS THIS WEEK', spots.length, 'color:#c9a2ff;text-shadow:0 0 14px rgba(186,128,255,.5)', spots.filter(p=>p.market).length + ' with a live price'],
       ['PLAYERS PRICED', players.length],
-      ['#2 SPOTS', spots.length, 'color:#c9a2ff;text-shadow:0 0 14px rgba(186,128,255,.5)', spots.filter(p=>p.market).length + ' with a live price'],
       ['QUALIFYING (A/B)', qualifying.length, 'color:var(--green);text-shadow:0 0 14px rgba(0,255,156,.5)', 'blueprint screen'],
       ['AVG EDGE (TOP 10)', avgEdgeTop10!=null?fmtSigned(avgEdgeTop10):'\u2014', 'color:var(--blue);text-shadow:0 0 14px rgba(76,141,255,.5)'],
-      ['MODEL AUC', '0.70', null, 'held-out 2024'],
-      ['TRAINING ROWS', propsData.model_notes.training_rows.toLocaleString()],
       ['LIVE PRICES', priced.length + ' / ' + players.length],
     ].map(([label,val,style,sub]) => `
       <div class="stat-box">

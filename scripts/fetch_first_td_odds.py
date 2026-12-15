@@ -24,7 +24,7 @@ def get(url, params):
         remaining = float(remaining) if remaining else None
         if r.status_code == 200:
             return r.json(), remaining
-        if r.status_code == 422:  # no snapshot / bad date -> treat as empty
+        if r.status_code in (404, 422):  # expired/unknown event or no snapshot -> treat as empty
             print(f"  422 (no data) for {url.split('/v4/')[-1]}: {r.text[:200]}")
             return {"data": None}, remaining
         if r.status_code == 429 or r.status_code >= 500:

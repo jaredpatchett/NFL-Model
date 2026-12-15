@@ -1,6 +1,9 @@
 name: First TD backtest (fetch odds + ROI)
 
 on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/first-td-backtest.yml"]
   workflow_dispatch:
     inputs:
       seasons:
@@ -27,7 +30,7 @@ jobs:
       - name: Fetch historical first-TD odds (resumable)
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
-        run: python scripts/fetch_first_td_odds.py --seasons ${{ inputs.seasons }} --reserve ${{ inputs.reserve }}
+        run: python scripts/fetch_first_td_odds.py --seasons ${{ inputs.seasons || '2023 2024 2025 2026' }} --reserve ${{ inputs.reserve || '1000' }}
 
       - name: ROI / units backtest
         run: python scripts/backtest_first_td_roi.py
@@ -39,4 +42,5 @@ jobs:
           git config user.email "actions@github.com"
           git add data/first_td_odds results/first_td_roi.md results/first_td_bets.csv || true
           git commit -m "First TD backtest: odds + ROI results" || echo "nothing to commit"
+          git pull --rebase origin main
           git push

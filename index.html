@@ -137,6 +137,8 @@
   .status-official{background:rgba(0,255,156,.16);color:var(--green);box-shadow:0 0 10px rgba(0,255,156,.3);}
   .status-degen,.status-lean{background:rgba(255,201,60,.16);color:var(--amber);}
   .status-toppick{background:rgba(76,141,255,.16);color:var(--blue);box-shadow:0 0 10px rgba(76,141,255,.25);}
+  .status-spot{background:rgba(186,128,255,.18);color:#c9a2ff;box-shadow:0 0 10px rgba(186,128,255,.3);}
+  .status-stack{display:inline-flex;flex-direction:column;gap:3px;align-items:center;}
   .status-none{color:var(--text-faint2);font-family:'IBM Plex Mono',monospace;font-size:12px;}
   .board-footnote{padding:10px 16px 4px;font-size:10px;color:var(--text-faint2);font-family:'IBM Plex Mono',monospace;}
 
@@ -446,9 +448,10 @@
 
     <div class="caveat" id="props-caveat"></div>
     <div class="status-key" id="status-key">
-      <div class="status-key-item"><span class="status-pill status-official">OFFICIAL</span><span class="status-key-text">Real usage role (snap share, red-zone role, 30%+ model prob) <b>+</b> edge \u2265 6% \u2014 <b>59.3% win rate, +10.3% ROI</b> across 27 real historical bets</span></div>
-      <div class="status-key-item"><span class="status-pill status-degen">DEGEN</span><span class="status-key-text">Real usage role <b>+</b> positive edge under 6% \u2014 <b>~53% win rate, +2.6\u20133.3% ROI</b>, real but thin (n=36\u201362)</span></div>
-      <div class="status-key-item"><span class="status-pill status-toppick">TOP PICK</span><span class="status-key-text">Highest-confidence player with a real role, no live price yet \u2014 not edge-verified</span></div>
+      <div class="status-key-item"><span class="status-pill status-spot">#2 SPOT</span><span class="status-key-text">Team's #2&ndash;3 option by touches (last 4 games) in a game with total &le; 41 <b>or</b> as a 7+ pt underdog &mdash; <b>109&ndash;228, +28.5% ROI</b> across 2024&ndash;26 (leak-free backtest, positive every season). Found by searching many rules, so expect less going forward &mdash; small stakes.</span></div>
+      <div class="status-key-item"><span class="status-pill status-official">OFFICIAL</span><span class="status-key-text">Real usage role (snap share, red-zone role, 30%+ model prob) <b>+</b> edge &ge; 6% &mdash; <b>2026 live: 19&ndash;21, &minus;1.4% ROI</b>. Not a proven edge.</span></div>
+      <div class="status-key-item"><span class="status-pill status-degen">DEGEN</span><span class="status-key-text">Real usage role <b>+</b> positive edge under 6% &mdash; <b>2026 live: 27&ndash;51, &minus;27.8% ROI</b>. Losing; informational only.</span></div>
+      <div class="status-key-item"><span class="status-pill status-toppick">TOP PICK</span><span class="status-key-text">Highest-confidence player with a real role, no live price yet &mdash; not edge-verified</span></div>
     </div>
     <div class="filters" id="pos-filters"></div>
 
@@ -460,7 +463,7 @@
         <div class="col-r">RAW&nbsp;EDGE</div><div class="col-r col-hide">IMP&nbsp;TOT</div><div class="col-c">STATUS</div>
       </div>
       <div id="props-body"></div>
-      <div class="board-footnote">MODEL = model's own probability of scoring anytime. MODEL ODDS = that probability expressed as fair American odds, for a quick side-by-side against BEST PRICE (the actual sportsbook line) — informational only, edge/EV are computed from the real probability, not this conversion. BOOK % = BEST PRICE converted back to an implied probability. RAW EDGE = MODEL minus BOOK % — the full model's disagreement with the market. IMP TOT = Vegas-implied point total for this player's team in this game, real market data set before kickoff, not a trailing stat. MU = opponent's position-specific TD-rate-allowed vs league average (real play-by-play, not points allowed) — 1.00 = league average, informational only, not yet a hard qualifier. STATUS requires REAL USAGE ROLE FIRST (passes the blueprint's hard filters — min 70% snap share, min 5% red-zone role, min 30% model probability — added back after a live case where Travis Hunter, now primarily a defensive player, got flagged OFFICIAL off a 21% model probability purely from long-shot-odds math) THEN a real backtested edge threshold on top (438 real games, real point-in-time historical odds — see scripts/backtest_td_profitability.py, which re-ran the sweep specifically gated on real usage after finding 88.7% of the original unfiltered "edge" signal was bench-player noise): OFFICIAL requires edge ≥6% (59.3% win rate, +10.3% ROI across 27 real historical bets, AFTER excluding that noise). DEGEN requires any positive edge under 6%, still passing the usage-role gate (~53% win rate, +2.6-3.3% ROI, n=36-62 — real but thin). The exact edge % is shown next to the pill. TOP PICK is the single highest model-confidence player that already clears every real qualification filter but has no live price yet to verify an edge against. No pill at all means either the usage-role checks fail (the common case — most players don't have a real role) or there's no live price.</div>
+      <div class="board-footnote">MODEL = model's own probability of scoring anytime. MODEL ODDS = that probability expressed as fair American odds, for a quick side-by-side against BEST PRICE (the actual sportsbook line) — informational only, edge/EV are computed from the real probability, not this conversion. BOOK % = BEST PRICE converted back to an implied probability. RAW EDGE = MODEL minus BOOK % — the full model's disagreement with the market. IMP TOT = Vegas-implied point total for this player's team in this game, real market data set before kickoff, not a trailing stat. MU = opponent's position-specific TD-rate-allowed vs league average (real play-by-play, not points allowed) — 1.00 = league average, informational only, not yet a hard qualifier. STATUS requires REAL USAGE ROLE FIRST (passes the blueprint's hard filters — min 70% snap share, min 5% red-zone role, min 30% model probability — added back after a live case where Travis Hunter, now primarily a defensive player, got flagged OFFICIAL off a 21% model probability purely from long-shot-odds math) THEN an edge threshold on top: OFFICIAL requires edge ≥6%, DEGEN any positive edge under 6%. The historical figures these thresholds were originally chosen from (59.3% / +10.3%, n=27) came from scripts/backtest_td_profitability.py, which had a look-ahead leak (it only graded players who touched the ball) and are not valid; actual 2026 results are OFFICIAL 19-21 (−1.4%) and DEGEN 27-51 (−27.8%). #2 SPOT is a separate, model-independent rule (scripts/role_spot.py), validated leak-free on 2024-25 historical odds and the 2026 live log (scripts/backtest_td_clean.py); it shows alongside any other status. The exact edge % is shown next to the pill. TOP PICK is the single highest model-confidence player that already clears every real qualification filter but has no live price yet to verify an edge against. No pill at all means either the usage-role checks fail (the common case — most players don't have a real role) or there's no live price.</div>
     </div>
   </div>
 
@@ -1086,6 +1089,10 @@
     const players = propsData.players;
     const priced = players.filter(p => p.market != null);
     const qualifying = players.filter(p => p.qualification.qualifies);
+    // "#2 option" spot -- scripts/role_spot.py. Older data files have no
+    // role_spot field, so guard every read.
+    const isSpot = p => !!(p.role_spot && p.role_spot.flag);
+    const spots = players.filter(isSpot);
     let avgEdgeTop10 = null;
     if(priced.length){
       const top10 = [...priced].sort((a,b)=>b.market.edge-a.market.edge).slice(0,10);
@@ -1093,6 +1100,7 @@
     }
     document.getElementById('props-stats').innerHTML = [
       ['PLAYERS PRICED', players.length],
+      ['#2 SPOTS', spots.length, 'color:#c9a2ff;text-shadow:0 0 14px rgba(186,128,255,.5)', spots.filter(p=>p.market).length + ' with a live price'],
       ['QUALIFYING (A/B)', qualifying.length, 'color:var(--green);text-shadow:0 0 14px rgba(0,255,156,.5)', 'blueprint screen'],
       ['AVG EDGE (TOP 10)', avgEdgeTop10!=null?fmtSigned(avgEdgeTop10):'\u2014', 'color:var(--blue);text-shadow:0 0 14px rgba(76,141,255,.5)'],
       ['MODEL AUC', '0.70', null, 'held-out 2024'],
@@ -1106,7 +1114,7 @@
       </div>`).join('');
 
     let posFilter = 'ALL';
-    const positions = ['ALL','QB','RB','WR','TE'];
+    const positions = ['ALL','#2 SPOT','QB','RB','WR','TE'];
     function renderFilters(){
       const el = document.getElementById('pos-filters');
       el.innerHTML = positions.map(p => `<button class="filter-btn ${p===posFilter?'active':''}" data-pos="${p}">${p}</button>`).join('');
@@ -1116,8 +1124,12 @@
     }
     function renderProps(){
       renderFilters();
-      const rows = players.filter(p => posFilter==='ALL' || p.position===posFilter)
+      const rows = players.filter(p => posFilter==='ALL' || (posFilter==='#2 SPOT' ? isSpot(p) : p.position===posFilter))
         .sort((a,b) => {
+          // #2 SPOT plays first -- the only TD status with a leak-free,
+          // every-season-positive backtest (see scripts/role_spot.py).
+          const spotDiff = (isSpot(b)?1:0) - (isSpot(a)?1:0);
+          if(spotDiff) return spotDiff;
           // Sort priority now matches the REAL status logic above (edge-
           // threshold based), not the old blueprint qualifies flag --
           // that flag no longer determines what's shown as OFFICIAL, so
@@ -1168,13 +1180,22 @@
           // the exact gate that was missing before.
           statusHTML = `<span class="status-none">\u2014</span>`;
         } else if(m && m.edge >= TD_OFFICIAL_EDGE){
-          const tooltip = `Real usage role confirmed (passes snap share / red-zone role / TD-probability checks) AND edge +${(m.edge*100).toFixed(1)}% clears our real-backtested 6% OFFICIAL threshold (59.3% win rate, +10.3% ROI across 27 real historical bets, AFTER excluding bench-player noise).`;
+          const tooltip = `Real usage role confirmed (passes snap share / red-zone role / TD-probability checks) AND edge +${(m.edge*100).toFixed(1)}% clears the 6% OFFICIAL threshold. 2026 live record for this status: 19-21, -1.4% ROI -- not a proven edge.`;
           statusHTML = `<span class="status-pill status-official" title="${tooltip}">OFFICIAL <span style="opacity:.7">+${(m.edge*100).toFixed(1)}%</span></span>`;
         } else if(m && m.edge >= TD_DEGEN_EDGE){
-          const tooltip = `Real usage role confirmed, and edge is positive (+${(m.edge*100).toFixed(1)}%) but under our 6% OFFICIAL threshold -- real but thin/weaker signal (~53% win rate, +2.6-3.3% ROI in the real backtest, n=36-62).`;
+          const tooltip = `Real usage role confirmed, and edge is positive (+${(m.edge*100).toFixed(1)}%) but under the 6% OFFICIAL threshold. 2026 live record for this status: 27-51, -27.8% ROI -- losing, informational only.`;
           statusHTML = `<span class="status-pill status-degen" title="${tooltip}">DEGEN <span style="opacity:.7">+${(m.edge*100).toFixed(1)}%</span></span>`;
         } else {
           statusHTML = `<span class="status-none">\u2014</span>`;
+        }
+        if(isSpot(p)){
+          const rs = p.role_spot;
+          const why = [];
+          if(rs.game_total!=null && rs.game_total <= 41) why.push(`game total ${rs.game_total}`);
+          if(rs.team_spread!=null && rs.team_spread <= -7) why.push(`${Math.abs(rs.team_spread)}-pt underdog`);
+          const tip = `#2 SPOT: #${rs.role_rank} option on his team by touches over his last 4 games (${rs.l4_touches} touches), ${why.join(' and ')}. Backtest 2024-26: 109-228, +28.5% ROI, positive every season (scripts/backtest_td_clean.py). Expect less going forward -- small stakes.`;
+          const spotPill = `<span class="status-pill status-spot" title="${tip}">#2 SPOT</span>`;
+          statusHTML = statusHTML.includes('status-none') ? spotPill : `<span class="status-stack">${spotPill}${statusHTML}</span>`;
         }
         const mu = p.usage.matchup_rating;
         const muColor = mu==null ? 'var(--text-faint)' : (mu>=1.10 ? 'var(--green)' : mu<0.90 ? 'var(--red)' : 'var(--text-dim)');

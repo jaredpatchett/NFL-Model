@@ -51,15 +51,19 @@ jobs:
             python fetch_historical_td_odds.py
           fi
 
-      - name: Run TD profitability backtest against real point-in-time odds
+      # Leak-free version (universe = every priced player, prior-games-only
+      # features, no-touch players graded as losses). The old
+      # backtest_td_profitability.py only graded players who touched the
+      # ball, which inflated every number it printed.
+      - name: Run leak-free TD backtest (2024-25 historical + live log)
         working-directory: scripts
-        run: python backtest_td_profitability.py | tee ../data/td_props_backtest_output.txt
+        run: python backtest_td_clean.py | tee ../data/td_clean_backtest_output.txt
 
       - name: Commit and push results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/historical_td_odds_2024_2025.jsonl data/td_props_backtest_output.txt
+          git add data/historical_td_odds_2024_2025.jsonl data/td_clean_backtest_output.txt
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else

@@ -1,0 +1,23 @@
+
+Graded player-games: 6364  (best price unless noted, 1u flat)
+  Every priced Yes (baseline)                  1193-5171  units  -917.0  ROI -14.4%  [2024: 160-779 -30.8% | 2025: 335-1155 -20.9% | 2026: 698-3237 -8.0%] | 2024-25 at median price -28.4%
+  RBs                                          413-1213  units  -447.1  ROI -27.5%  [2024: 53-187 -35.6% | 2025: 128-300 -29.6% | 2026: 232-726 -24.5%] | 2024-25 at median price -33.8%
+  Live model, positive edge (2026+ only)       295-2163  units  -195.8  ROI  -8.0%  [2026: 295-2163 -8.0%]
+  #2 OPTION SPOT (role_spot.py)                109-228  units   +96.0  ROI +28.5%  [2024: 15-34 +11.5% | 2025: 29-40 +44.6% | 2026: 65-154 +27.2%] | 2024-25 at median price +26.9%
+    mirror: #1 option in the same games        62-133  units   -46.0  ROI -23.6%  [2024: 7-15 -27.1% | 2025: 17-38 -26.7% | 2026: 38-80 -21.5%] | 2024-25 at median price -28.8%
+
+#2 option spot, week by week (live seasons):
+  2026 wk 1: 4-4    +6.7u  running   +6.7u
+  2026 wk 2: 2-3    +5.5u  running  +12.2u
+  2026 wk 3: 4-8    +9.3u  running  +21.5u
+  2026 wk 4: 5-9   +22.8u  running  +44.3u
+  2026 wk 5: 2-10    -5.6u  running  +38.7u
+  2026 wk 6: 6-19    -1.7u  running  +37.0u
+  2026 wk 7: 4-8   +11.9u  running  +48.9u
+  2026 wk 8: 6-10    +3.1u  running  +52.0u
+  2026 wk 9: 7-11    +7.7u  running  +59.7u
+  2026 wk10: 6-15    +0.9u  running  +60.6u
+  2026 wk11: 3-13    -5.2u  running  +55.4u
+  2026 wk12: 3-20    -9.0u  running  +46.4u
+  2026 wk13: 6-12    +5.4u  running  +51.8u
+  2026 wk14: 7-12    +7.8u  running  +59.6u

@@ -63,6 +63,7 @@ from features import build_player_week_features
 from blueprint_qualification import qualify
 import odds_api
 import manual_odds
+import role_spot
 
 ALL_SEASONS = list(range(2021, 2028))
 
@@ -83,6 +84,29 @@ def _tier(p: float) -> str:
         if p >= bound:
             return label
     return "D"
+
+
+def load_role_spot_inputs(sched: pd.DataFrame, season: int, week: int) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Inputs for the "#2 option" spot (see role_spot.py): each player's role
+    rank as of his last game before this week, and this week's team-level
+    game total / spread. Never raises -- if nflverse stats can't be fetched
+    (e.g. a season file not published yet), the affected players simply
+    aren't flagged, and the reason is printed."""
+    import sys
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    from fetch_player_stats import fetch_player_stats
+    frames = []
+    for s in (season - 1, season):
+        try:
+            frames.append(fetch_player_stats(s))
+        except Exception as e:
+            print(f"  role spot: no weekly stats for {s} ({e}) -- continuing without them.")
+    if frames:
+        ranks = role_spot.role_ranks_before(role_spot.build_role_table(pd.concat(frames, ignore_index=True)), season, week)
+    else:
+        ranks = pd.DataFrame(columns=["player_id", "role_rank", "l4_touches", "rank_team"])
+    ctx = role_spot.team_game_context(sched[(sched["season"] == season) & (sched["week"] == week)])
+    return ranks, ctx[["team", "game_total", "team_spread"]]
 
 
 def find_upcoming_week(sched: pd.DataFrame) -> tuple[int, int] | None:
@@ -291,6 +315,12 @@ def main():
               f"Output is safe (one row per player, highest model_prob kept), but this is worth "
               f"investigating, not just relying on this catch every run.")
 
+    # ---- "#2 option" spot inputs (role_spot.py) -- prior games only ----
+    print("Computing #2-option spot (role rank + game total/spread)...")
+    ranks, ctx = load_role_spot_inputs(sched, season, week)
+    upcoming = upcoming.merge(ranks, on="player_id", how="left")
+    upcoming = upcoming.merge(ctx, left_on="posteam", right_on="team", how="left", suffixes=("", "_ctx"))
+
     # ---- Build output ----
     players = []
     for _, r in upcoming.iterrows():
@@ -339,6 +369,14 @@ def main():
             },
             "market": market,  # None if no live odds or no name match found
             "qualification": qual,  # the real blueprint-based tier -- see blueprint_qualification.py
+            # "#2 option" spot -- see role_spot.py for the rule and its backtest.
+            "role_spot": {
+                "flag": role_spot.is_role_spot(r.get("role_rank"), r.get("game_total"), r.get("team_spread")),
+                "role_rank": int(r["role_rank"]) if pd.notna(r.get("role_rank")) else None,
+                "l4_touches": int(r["l4_touches"]) if pd.notna(r.get("l4_touches")) else None,
+                "game_total": float(r["game_total"]) if pd.notna(r.get("game_total")) else None,
+                "team_spread": float(r["team_spread"]) if pd.notna(r.get("team_spread")) else None,
+            },
         })
 
     from blueprint_qualification import flag_top_unpriced_pick
@@ -425,8 +463,15 @@ def main():
                     # against real outcomes later, instead of only ever knowing what happened under
                     # whichever value was live at prediction time.
                 "reason_codes": q["reason_codes"],
+                "role_spot": p["role_spot"]["flag"],
+                "role_rank": p["role_spot"]["role_rank"],
+                "game_total": p["role_spot"]["game_total"],
+                "team_spread": p["role_spot"]["team_spread"],
             }, default=odds_api.json_default) + "\n")
 
+    n_spot = sum(1 for p in players if p["role_spot"]["flag"])
+    print(f"#2-option spot: {n_spot} players flagged this week "
+          f"({sum(1 for p in players if p['role_spot']['flag'] and p['market'])} with a live price).")
     print(f"Wrote {len(players)} players to {OUT_JSON} and {OUT_JS}")
     print(f"Appended {len(players)} rows to {OUT_LOG}")
 

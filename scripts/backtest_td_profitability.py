@@ -1,4 +1,11 @@
 """
+!!! DEPRECATED -- LOOK-AHEAD LEAK. Use backtest_td_clean.py instead. !!!
+build_player_td_table() only has a row for a player-week when the player
+recorded a carry or target IN THAT GAME, so the inner merge below keeps only
+players already known to have been involved. Every ROI this script printed
+(incl. the +10%..+48% edge sweep and the "59.3% / +10.3%, n=27" OFFICIAL
+figure) is inflated. Kept only for reference; running it prints a warning.
+
 backtest_td_profitability.py -- The genuine profitability test for Track A
 (anytime-TD), same principle as backtest_profitability.py (Track B) and
 backtest_player_props_profitability.py (Track C): retrain the EXACT SAME
@@ -80,6 +87,8 @@ def american_to_implied_prob(price):
 
 
 def main():
+    print("WARNING: this backtest has a look-ahead leak (only players who touched the ball "
+          "are graded) -- results are inflated. Use backtest_td_clean.py.")
     print(f"Building player-TD feature table ({TRAIN_SEASONS + TEST_SEASONS})...")
     full = build_player_td_table(TRAIN_SEASONS + TEST_SEASONS, upcoming_season=2099, upcoming_week=1)
 

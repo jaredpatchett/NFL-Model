@@ -3,7 +3,7 @@ name: First TD backtest (fetch odds + ROI)
 on:
   push:
     branches: [main]
-    paths: [".github/workflows/first-td-backtest.yml"]
+    paths: [".github/workflows/first-td-backtest.yml", "scripts/fetch_first_td_odds.py"]
   workflow_dispatch:
     inputs:
       seasons:
@@ -25,7 +25,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install pandas numpy tabulate
+      - run: pip install pandas numpy tabulate requests
 
       - name: Fetch historical first-TD odds (resumable)
         env:

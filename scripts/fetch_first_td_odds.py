@@ -9,7 +9,8 @@ Cost: ~10 credits per game (1 market x 1 region) + 1 credit per weekly event lis
 
 Usage: ODDS_API_KEY=... python scripts/fetch_first_td_odds.py --seasons 2023 2024 2025 2026
 """
-import argparse, json, os, sys, time, urllib.parse, urllib.request
+import argparse, json, os, sys, time
+import requests
 from datetime import datetime, timedelta, timezone
 
 BASE = "https://api.the-odds-api.com/v4/historical/sports/americanfootball_nfl"
@@ -17,19 +18,19 @@ OUT = "data/first_td_odds/history.jsonl"
 
 
 def get(url, params):
-    q = urllib.parse.urlencode(params)
     for attempt in range(4):
-        try:
-            with urllib.request.urlopen(f"{url}?{q}", timeout=30) as r:
-                remaining = r.headers.get("x-requests-remaining")
-                return json.loads(r.read()), (float(remaining) if remaining else None)
-        except urllib.error.HTTPError as e:
-            if e.code == 422:  # no snapshot / bad date -> treat as empty
-                return {"data": None}, None
-            if e.code == 429 or e.code >= 500:
-                time.sleep(2 ** attempt)
-                continue
-            raise
+        r = requests.get(url, params=params, timeout=30)
+        remaining = r.headers.get("x-requests-remaining")
+        remaining = float(remaining) if remaining else None
+        if r.status_code == 200:
+            return r.json(), remaining
+        if r.status_code == 422:  # no snapshot / bad date -> treat as empty
+            print(f"  422 (no data) for {url.split('/v4/')[-1]}: {r.text[:200]}")
+            return {"data": None}, remaining
+        if r.status_code == 429 or r.status_code >= 500:
+            time.sleep(2 ** attempt)
+            continue
+        sys.exit(f"Odds API error {r.status_code} on {url.split('/v4/')[-1]}: {r.text[:300]}")
     raise RuntimeError(f"failed after retries: {url}")
 
 

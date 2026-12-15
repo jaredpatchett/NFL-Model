@@ -63,6 +63,14 @@ jobs:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
         run: python generate_player_predictions.py
 
+      - name: Grade TD plays for the Tracker tab (#2 SPOT results)
+        # Grades every completed week's #2 SPOT / OFFICIAL / DEGEN plays
+        # from player_td_log.jsonl against real box scores and writes
+        # data/td_tracker.json + .js. Runs right after Track A so this
+        # week's newly flagged plays show as "open" on the dashboard.
+        working-directory: scripts
+        run: python track_td_results.py
+
       - name: Generate fantasy point projections (Track C)
         # Baseline trailing-average projections + opponent-adjustment,
         # market-blended with live rec-yds/receptions/rush-yds prop odds
@@ -102,6 +110,7 @@ jobs:
           git add data/nfl_lines.json data/nfl_lines.js data/predictions_log.jsonl
           git add data/player_td.json data/player_td.js data/player_td_log.jsonl
           git add data/backtest_results.json data/backtest_results.js
+          git add data/td_tracker.json data/td_tracker.js
           git add data/fantasy_projections.json data/fantasy_projections.js data/fantasy_projections_log.jsonl
           if git diff --cached --quiet; then
             echo "No changes to predictions -- nothing to commit."

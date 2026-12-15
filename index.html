@@ -139,6 +139,25 @@
   .status-toppick{background:rgba(76,141,255,.16);color:var(--blue);box-shadow:0 0 10px rgba(76,141,255,.25);}
   .status-spot{background:rgba(186,128,255,.18);color:#c9a2ff;box-shadow:0 0 10px rgba(186,128,255,.3);}
   .status-stack{display:inline-flex;flex-direction:column;gap:3px;align-items:center;}
+
+  /* ---- Model results tracker (Tracker tab) ---- */
+  .grid-mr-status{grid-template-columns:1.3fr 1fr 1fr 1fr;}
+  .grid-mr-week{grid-template-columns:1fr 1fr 1fr 1fr;}
+  .grid-mr-open{grid-template-columns:1.6fr 80px 70px;}
+  .grid-mr-pick{grid-template-columns:1.6fr 50px 70px 70px 70px;}
+  .board-row.compact{padding-top:9px;padding-bottom:9px;}
+  .mr-two{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  .mr-two .board{margin-bottom:16px;}
+  .mr-chart-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px 8px;margin-bottom:16px;}
+  .mr-chart-title{font-size:9px;letter-spacing:.09em;color:var(--text-faint);margin-bottom:6px;}
+  .mr-chart-title span{color:var(--text-faint2);letter-spacing:0;}
+  #mr-chart svg{display:block;width:100%;height:auto;}
+  .mr-more{padding:10px 16px;text-align:center;border-top:1px solid var(--line);}
+  .mr-res{display:inline-block;min-width:26px;padding:2px 7px;border-radius:5px;font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:700;}
+  .mr-res.W{background:rgba(0,255,156,.14);color:var(--green);}
+  .mr-res.L{background:rgba(255,51,85,.12);color:var(--red);}
+  .mr-bf{font-size:8.5px;color:var(--text-faint2);font-family:'IBM Plex Mono',monospace;margin-left:4px;}
+  @media (max-width:860px){.mr-two{grid-template-columns:1fr;gap:0;}}
   .status-none{color:var(--text-faint2);font-family:'IBM Plex Mono',monospace;font-size:12px;}
   .board-footnote{padding:10px 16px 4px;font-size:10px;color:var(--text-faint2);font-family:'IBM Plex Mono',monospace;}
 
@@ -378,8 +397,8 @@
   @media (max-width:640px){
     .wrap,main{padding-left:14px !important;padding-right:14px !important;}
     .board-head,.board-row{column-gap:6px;padding-left:12px;padding-right:12px;}
-    .board-head > :first-child{display:none;}
-    .board-row > :first-child{grid-column:1 / -1;}
+    .board-head:not(.compact) > :first-child{display:none;}
+    .board-row:not(.compact) > :first-child{grid-column:1 / -1;}
     .board-row{padding-bottom:10px;row-gap:2px;}
     .row-inner{padding:10px 0 4px;}
     .matchup-main{white-space:normal;overflow:visible;font-size:14.5px;}
@@ -390,6 +409,10 @@
     .grid-fantasy{grid-template-columns:1fr 1fr 1fr;}
     .grid-fantasy > :nth-child(2){text-align:left;}
     .grid-tracker{grid-template-columns:1fr 1fr 1fr 1fr;}
+    .grid-mr-pick{grid-template-columns:repeat(4,1fr);}
+    .grid-mr-open{grid-template-columns:1fr 1fr;}
+    .board-row.compact,.board-head.compact{column-gap:4px;}
+    .board-head.titled > :first-child{display:block;grid-column:1 / -1;color:var(--text-dim);margin-bottom:4px;}
     .grid-tracker > :nth-child(2),.grid-tracker > :nth-child(3){text-align:left;}
 
     /* status pills: the edge % is already in its own column on phones */
@@ -535,6 +558,41 @@
   </div>
 
   <div class="view" id="view-tracker">
+    <!-- ---- Model results: auto-graded every run by scripts/track_td_results.py ---- -->
+    <div class="section-head">
+      <div class="section-title">
+        <span class="section-bar" style="background:#b980ff;box-shadow:0 0 10px rgba(186,128,255,.6)"></span>
+        <span class="section-label">MODEL RESULTS &mdash; #2 SPOT TD PLAYS</span>
+      </div>
+    </div>
+    <div id="mr-wrap">
+      <div class="stat-strip" id="mr-stats"></div>
+      <div class="mr-chart-card">
+        <div class="mr-chart-title mono">RUNNING UNITS BY WEEK <span id="mr-chart-sub"></span></div>
+        <div id="mr-chart"></div>
+      </div>
+      <div class="mr-two">
+        <div class="board">
+          <div class="board-head grid-mr-status compact"><div>STATUS</div><div class="col-r">RECORD</div><div class="col-r">UNITS</div><div class="col-r">ROI</div></div>
+          <div id="mr-status-body"></div>
+        </div>
+        <div class="board">
+          <div class="board-head grid-mr-week compact"><div>WEEK</div><div class="col-r">RECORD</div><div class="col-r">UNITS</div><div class="col-r">RUNNING</div></div>
+          <div id="mr-week-body"></div>
+        </div>
+      </div>
+      <div class="board" id="mr-open-board">
+        <div class="board-head grid-mr-open titled"><div>THIS WEEK'S #2 SPOT PLAYS</div><div class="col-r">PRICE</div><div class="col-r">ROLE</div></div>
+        <div id="mr-open-body"></div>
+      </div>
+      <div class="board">
+        <div class="board-head grid-mr-pick titled"><div>GRADED PLAYS</div><div class="col-r">WK</div><div class="col-r">PRICE</div><div class="col-c">RESULT</div><div class="col-r">UNITS</div></div>
+        <div id="mr-pick-body"></div>
+        <div class="mr-more"><button class="tracker-tool-btn" id="mr-more-btn">Show all</button></div>
+      </div>
+      <div class="board-footnote" id="mr-note" style="margin:-14px 0 26px;padding:0 2px;"></div>
+    </div>
+
     <div class="stat-strip" id="tracker-stats"></div>
 
     <div class="section-head">
@@ -687,6 +745,7 @@
 <script src="data/nfl_lines.js"></script>
 <script src="data/player_td.js"></script>
 <script src="data/fantasy_projections.js"></script>
+<script src="data/td_tracker.js"></script>
 <script>
 (function(){
   document.querySelectorAll('.tab-btn').forEach(btn => {
@@ -1552,6 +1611,115 @@
   } else {
     document.getElementById('fantasy-caveat').textContent = 'No data found -- run scripts/generate_fantasy_projections.py to produce data/fantasy_projections.js.';
   }
+
+  // ============================================================
+  // MODEL RESULTS -- auto-graded #2 SPOT record (plus OFFICIAL/DEGEN for
+  // comparison). Written each run by scripts/track_td_results.py into
+  // data/td_tracker.js (`const TD_TRACKER_DATA`). Read-only: unlike MY BETS
+  // below, nothing here is entered by hand.
+  // ============================================================
+  (function renderModelResults(){
+    const T = (typeof TD_TRACKER_DATA !== 'undefined') ? TD_TRACKER_DATA : null;
+    const wrap = document.getElementById('mr-wrap');
+    if(!T){ wrap.innerHTML = '<div class="caveat">No results yet -- the next model run writes data/td_tracker.js.</div>'; return; }
+    const u = x => x==null ? '—' : (x>=0?'+':'') + x.toFixed(1) + 'u';
+    const pct = x => x==null ? '—' : (x>=0?'+':'') + (x*100).toFixed(1) + '%';
+    const col = x => x==null ? 'var(--text-dim)' : (x>=0 ? 'var(--green)' : 'var(--red)');
+    const rec = s => `${s.wins}–${s.losses}`;
+    const S = T.statuses.spot;
+
+    document.getElementById('mr-stats').innerHTML = [
+      ['RECORD', rec(S)],
+      ['UNITS', u(S.units), `color:${col(S.units)}`],
+      ['ROI', pct(S.roi), `color:${col(S.roi)}`],
+      ['BETS', S.bets],
+      ['THROUGH', T.through_week!=null ? 'WK ' + T.through_week : '—', null, String(T.season)],
+      ['THIS WEEK', T.open_spots.length, 'color:#c9a2ff', 'open plays'],
+    ].map(([label,val,style,sub]) => `
+      <div class="stat-box">
+        <div class="stat-label mono">${label}</div>
+        <div class="stat-value" style="${style||''}">${val}</div>
+        ${sub?`<div style="font-size:9px;color:var(--text-faint2);margin-top:3px;font-family:'IBM Plex Mono',monospace">${sub}</div>`:''}
+      </div>`).join('');
+
+    // Running-units chart: weekly bars (green/red) + running total line.
+    const W = T.spot_weeks;
+    const chart = document.getElementById('mr-chart');
+    if(W.length){
+      const w = 640, h = 190, padL = 34, padR = 10, padT = 12, padB = 24;
+      const vals = W.map(d => d.running).concat(W.map(d => d.units), [0]);
+      const lo = Math.min(...vals), hi = Math.max(...vals);
+      const y = v => padT + (hi - v) / ((hi - lo) || 1) * (h - padT - padB);
+      const step = (w - padL - padR) / W.length;
+      const x = i => padL + step * (i + 0.5);
+      const ticks = [lo, 0, hi].filter((v,i,a) => a.indexOf(v) === i);
+      let svg = `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Running units by week">`;
+      ticks.forEach(t => { svg += `<line x1="${padL}" x2="${w-padR}" y1="${y(t)}" y2="${y(t)}" stroke="${t===0?'#3a3f4b':'#22262f'}" stroke-dasharray="${t===0?'':'3 4'}"/><text x="${padL-6}" y="${y(t)+3}" text-anchor="end" font-size="9" fill="#6b7280" font-family="IBM Plex Mono,monospace">${t>0?'+':''}${t.toFixed(0)}</text>`; });
+      W.forEach((d,i) => {
+        const top = Math.min(y(0), y(d.units)), bh = Math.max(1, Math.abs(y(d.units) - y(0)));
+        svg += `<rect x="${x(i)-step*0.28}" y="${top}" width="${step*0.56}" height="${bh}" rx="2" fill="${d.units>=0?'rgba(0,255,156,.35)':'rgba(255,51,85,.4)'}"><title>Week ${d.week}: ${d.wins}-${d.losses}, ${u(d.units)}</title></rect>`;
+        svg += `<text x="${x(i)}" y="${h-8}" text-anchor="middle" font-size="9" fill="#6b7280" font-family="IBM Plex Mono,monospace">${d.week}</text>`;
+      });
+      svg += `<polyline fill="none" stroke="#b980ff" stroke-width="2.2" stroke-linejoin="round" points="${W.map((d,i)=>`${x(i)},${y(d.running)}`).join(' ')}"/>`;
+      W.forEach((d,i) => { svg += `<circle cx="${x(i)}" cy="${y(d.running)}" r="3" fill="#b980ff"><title>Week ${d.week}: running ${u(d.running)}</title></circle>`; });
+      chart.innerHTML = svg + '</svg>';
+      document.getElementById('mr-chart-sub').textContent = '· bars = that week, line = season total';
+    } else {
+      chart.innerHTML = '<div class="status-none" style="padding:20px 0;text-align:center">No graded weeks yet.</div>';
+    }
+
+    const statusRows = [
+      ['<span class="status-pill status-spot">#2 SPOT</span>', T.statuses.spot],
+      ['<span class="status-pill status-official">OFFICIAL</span>', T.statuses.official],
+      ['<span class="status-pill status-degen">DEGEN</span>', T.statuses.degen],
+    ];
+    document.getElementById('mr-status-body').innerHTML = statusRows.map(([pill,s]) => `
+      <div class="board-row grid-mr-status compact">
+        <div>${pill}</div>
+        <div class="cell-num col-r">${rec(s)}</div>
+        <div class="cell-edge col-r" style="color:${col(s.units)}">${u(s.units)}</div>
+        <div class="cell-num col-r" style="color:${col(s.roi)}">${pct(s.roi)}</div>
+      </div>`).join('');
+
+    document.getElementById('mr-week-body').innerHTML = [...W].reverse().map(d => `
+      <div class="board-row grid-mr-week compact">
+        <div class="cell-num">Wk ${d.week}${d.backfilled?'<span class="mr-bf" title="Graded with the #2 SPOT rule applied after the fact -- the rule went live Dec 15, 2026">BF</span>':''}</div>
+        <div class="cell-num col-r">${d.wins}–${d.losses}</div>
+        <div class="cell-edge col-r" style="color:${col(d.units)}">${u(d.units)}</div>
+        <div class="cell-num col-r" style="color:${col(d.running)}">${u(d.running)}</div>
+      </div>`).join('') || '<div class="board-row compact"><div class="status-none">—</div></div>';
+
+    const open = T.open_spots;
+    document.getElementById('mr-open-body').innerHTML = open.length ? open.map(p => `
+      <div class="board-row grid-mr-open">
+        <div class="row-inner"><span class="team-bar" style="background:${teamColor(p.team)}"></span>
+          <div class="matchup-block"><div class="matchup-main">${p.player}</div>
+          <div class="matchup-sub">${p.position} · ${p.team} vs ${p.opponent} · wk ${p.week}</div></div></div>
+        <div class="cell-num col-r">${p.price!=null?fmtOdds(p.price):'<span title="No live price yet">no price</span>'}</div>
+        <div class="cell-num col-r">#${p.role_rank ?? '—'}</div>
+      </div>`).join('') : '<div class="board-row"><div class="status-none" style="padding:12px 0">No #2 SPOT plays flagged yet this week.</div></div>';
+
+    let showAll = false;
+    function renderPicks(){
+      const picks = showAll ? T.spot_picks : T.spot_picks.slice(0, 25);
+      document.getElementById('mr-pick-body').innerHTML = picks.map(p => `
+        <div class="board-row grid-mr-pick">
+          <div class="row-inner"><span class="team-bar" style="background:${teamColor(p.team)}"></span>
+            <div class="matchup-block"><div class="matchup-main">${p.player}</div>
+            <div class="matchup-sub">${p.position} · ${p.team} vs ${p.opponent}</div></div></div>
+          <div class="cell-num col-r">${p.week}</div>
+          <div class="cell-num col-r">${fmtOdds(p.price)}</div>
+          <div class="col-c"><span class="mr-res ${p.result}">${p.result}</span></div>
+          <div class="cell-edge col-r" style="color:${col(p.units)}">${u(p.units)}</div>
+        </div>`).join('') || '<div class="board-row"><div class="status-none" style="padding:12px 0">No graded plays yet.</div></div>';
+      const btn = document.getElementById('mr-more-btn');
+      btn.parentElement.style.display = T.spot_picks.length > 25 ? '' : 'none';
+      btn.textContent = showAll ? 'Show fewer' : `Show all ${T.spot_picks.length}`;
+    }
+    document.getElementById('mr-more-btn').addEventListener('click', () => { showAll = !showAll; renderPicks(); });
+    renderPicks();
+    document.getElementById('mr-note').textContent = T.notes + ' Updated ' + new Date(T.generated_at).toLocaleString() + '.';
+  })();
 
   // ============================================================
   // BET TRACKER -- personal log, entirely separate from linesData/

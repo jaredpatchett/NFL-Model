@@ -1,0 +1,42 @@
+name: First TD backtest (fetch odds + ROI)
+
+on:
+  workflow_dispatch:
+    inputs:
+      seasons:
+        description: "Seasons to fetch odds for (space separated)"
+        default: "2023 2024 2025 2026"
+      reserve:
+        description: "Stop fetching if Odds API credits fall below this"
+        default: "1000"
+
+permissions:
+  contents: write
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pandas numpy tabulate
+
+      - name: Fetch historical first-TD odds (resumable)
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python scripts/fetch_first_td_odds.py --seasons ${{ inputs.seasons }} --reserve ${{ inputs.reserve }}
+
+      - name: ROI / units backtest
+        run: python scripts/backtest_first_td_roi.py
+
+      - name: Commit odds + results
+        if: always()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add data/first_td_odds results/first_td_roi.md results/first_td_bets.csv || true
+          git commit -m "First TD backtest: odds + ROI results" || echo "nothing to commit"
+          git push

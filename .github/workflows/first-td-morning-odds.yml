@@ -1,0 +1,44 @@
+name: First TD morning odds fetch
+
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/first-td-morning-odds.yml", "scripts/fetch_first_td_odds_morning.py"]
+  workflow_dispatch:
+    inputs:
+      reserve:
+        description: "Stop if Odds API credits fall below this"
+        default: "4000"
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+      - name: Fetch morning-of first-TD odds
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: |
+          mkdir -p results
+          set -o pipefail
+          python -u scripts/fetch_first_td_odds_morning.py --reserve ${{ inputs.reserve || '4000' }} 2>&1 | tee results/first_td_morning_fetch_log.txt
+      - name: Commit
+        if: always()
+        run: |
+          set +e
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          for f in data/first_td_odds/history_morning.jsonl results/first_td_morning_fetch_log.txt; do
+            [ -e "$f" ] && git add -f "$f"
+          done
+          git commit -m "First TD morning odds [skip ci]" || exit 0
+          git pull --rebase origin main
+          git push

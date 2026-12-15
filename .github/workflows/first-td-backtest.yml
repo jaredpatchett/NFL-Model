@@ -41,9 +41,12 @@ jobs:
       - name: Commit odds + results
         if: always()
         run: |
+          set +e
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add data/first_td_odds results/first_td_fetch_log.txt results/first_td_roi.md results/first_td_bets.csv 2>/dev/null; git add results/first_td_fetch_log.txt || true
-          git commit -m "First TD backtest: odds + ROI results" || echo "nothing to commit"
+          for f in data/first_td_odds results/first_td_fetch_log.txt results/first_td_roi.md results/first_td_bets.csv; do
+            [ -e "$f" ] && git add -f "$f"
+          done
+          git commit -m "First TD backtest: odds + ROI results [skip ci]" || exit 0
           git pull --rebase origin main
           git push

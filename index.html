@@ -158,6 +158,12 @@
   .mr-res.L{background:rgba(255,51,85,.12);color:var(--red);}
   .mr-bf{font-size:8.5px;color:var(--text-faint2);font-family:'IBM Plex Mono',monospace;margin-left:4px;}
   @media (max-width:860px){.mr-two{grid-template-columns:1fr;gap:0;}}
+  .grid-hm{grid-template-columns:1.6fr 70px 70px;}
+  .hm-two{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  .hm-summary{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--text-dim);margin:-6px 0 12px;}
+  .hm-summary b{color:var(--text);}
+  .hm-bf{font-size:9.5px;color:var(--text-faint2);margin-left:8px;}
+  @media (max-width:860px){.hm-two{grid-template-columns:1fr;gap:0;}}
   .status-none{color:var(--text-faint2);font-family:'IBM Plex Mono',monospace;font-size:12px;}
   .board-footnote{padding:10px 16px 4px;font-size:10px;color:var(--text-faint2);font-family:'IBM Plex Mono',monospace;}
 
@@ -411,6 +417,7 @@
     .grid-tracker{grid-template-columns:1fr 1fr 1fr 1fr;}
     .grid-mr-pick{grid-template-columns:repeat(4,1fr);}
     .grid-mr-open{grid-template-columns:1fr 1fr;}
+    .grid-hm{grid-template-columns:1fr 1fr;}
     .board-row.compact,.board-head.compact{column-gap:4px;}
     .board-head.titled > :first-child{display:block;grid-column:1 / -1;color:var(--text-dim);margin-bottom:4px;}
     .grid-tracker > :nth-child(2),.grid-tracker > :nth-child(3){text-align:left;}
@@ -530,6 +537,26 @@
       </div>
       <div id="props-body"></div>
       <div class="board-footnote">MODEL = model's own probability of scoring anytime. MODEL ODDS = that probability expressed as fair American odds, for a quick side-by-side against BEST PRICE (the actual sportsbook line) — informational only, edge/EV are computed from the real probability, not this conversion. BOOK % = BEST PRICE converted back to an implied probability. RAW EDGE = MODEL minus BOOK % — the full model's disagreement with the market. IMP TOT = Vegas-implied point total for this player's team in this game, real market data set before kickoff, not a trailing stat. MU = opponent's position-specific TD-rate-allowed vs league average (real play-by-play, not points allowed) — 1.00 = league average, informational only, not yet a hard qualifier. STATUS requires REAL USAGE ROLE FIRST (passes the blueprint's hard filters — min 70% snap share, min 5% red-zone role, min 30% model probability — added back after a live case where Travis Hunter, now primarily a defensive player, got flagged OFFICIAL off a 21% model probability purely from long-shot-odds math) THEN an edge threshold on top: OFFICIAL requires edge ≥6%, DEGEN any positive edge under 6%. The historical figures these thresholds were originally chosen from (59.3% / +10.3%, n=27) came from scripts/backtest_td_profitability.py, which had a look-ahead leak (it only graded players who touched the ball) and are not valid; actual 2026 results are OFFICIAL 19-21 (−1.4%) and DEGEN 27-51 (−27.8%). #2 SPOT is a separate, model-independent rule (scripts/role_spot.py), validated leak-free on 2024-25 historical odds and the 2026 live log (scripts/backtest_td_clean.py); it shows alongside any other status. The exact edge % is shown next to the pill. TOP PICK is the single highest model-confidence player that already clears every real qualification filter but has no live price yet to verify an edge against. No pill at all means either the usage-role checks fail (the common case — most players don't have a real role) or there's no live price.</div>
+    </div>
+
+    <!-- ---- #2 SPOT hits & misses by week (data/td_tracker.js) ---- -->
+    <div class="section-head">
+      <div class="section-title">
+        <span class="section-bar" style="background:#b980ff;box-shadow:0 0 10px rgba(186,128,255,.6)"></span>
+        <span class="section-label">#2 SPOT RESULTS &mdash; HITS &amp; MISSES</span>
+      </div>
+    </div>
+    <div class="filters" id="hm-weeks"></div>
+    <div class="hm-summary" id="hm-summary"></div>
+    <div class="hm-two">
+      <div class="board">
+        <div class="board-head grid-hm titled"><div style="color:var(--green)">HIT &mdash; SCORED A TD</div><div class="col-r">PRICE</div><div class="col-r">UNITS</div></div>
+        <div id="hm-hit"></div>
+      </div>
+      <div class="board">
+        <div class="board-head grid-hm titled"><div style="color:var(--red)">MISSED &mdash; NO TD</div><div class="col-r">PRICE</div><div class="col-r">UNITS</div></div>
+        <div id="hm-miss"></div>
+      </div>
     </div>
   </div>
 
@@ -1620,6 +1647,48 @@
   } else {
     document.getElementById('fantasy-caveat').textContent = 'No data found -- run scripts/generate_fantasy_projections.py to produce data/fantasy_projections.js.';
   }
+
+  // ============================================================
+  // #2 SPOT HITS & MISSES (TD Props tab) -- pick a week, see which
+  // flagged plays scored and which didn't. Same graded data as the
+  // Tracker tab (data/td_tracker.js).
+  // ============================================================
+  (function renderHitsMisses(){
+    const T = (typeof TD_TRACKER_DATA !== 'undefined') ? TD_TRACKER_DATA : null;
+    const weeksEl = document.getElementById('hm-weeks');
+    if(!T || !T.spot_weeks.length){
+      document.getElementById('hm-summary').textContent = 'No graded #2 SPOT plays yet.';
+      return;
+    }
+    const weeks = T.spot_weeks.map(w => w.week);
+    let sel = weeks[weeks.length - 1];   // latest graded week first
+    const u = x => (x>=0?'+':'') + x.toFixed(1) + 'u';
+    const row = p => `
+      <div class="board-row grid-hm">
+        <div class="row-inner"><span class="team-bar" style="background:${teamColor(p.team)}"></span>
+          <div class="matchup-block"><div class="matchup-main">${p.player}</div>
+          <div class="matchup-sub">${p.position} \u00B7 ${p.team} vs ${p.opponent}${p.role_rank?' \u00B7 #'+p.role_rank+' option':''}</div></div></div>
+        <div class="cell-num col-r">${fmtOdds(p.price)}</div>
+        <div class="cell-edge col-r" style="color:${p.units>=0?'var(--green)':'var(--red)'}">${u(p.units)}</div>
+      </div>`;
+    const empty = t => `<div class="board-row"><div class="status-none" style="padding:12px 0">${t}</div></div>`;
+    function render(){
+      weeksEl.innerHTML = [...weeks].reverse().map(w =>
+        `<button class="filter-btn ${w===sel?'active':''}" data-week="${w}">WK ${w}</button>`).join('');
+      weeksEl.querySelectorAll('.filter-btn').forEach(b => b.addEventListener('click', () => { sel = +b.dataset.week; render(); }));
+      const wk = T.spot_weeks.find(w => w.week === sel);
+      const picks = T.spot_picks.filter(p => p.week === sel);
+      const hits = picks.filter(p => p.result === 'W').sort((a,b) => b.price - a.price);
+      const misses = picks.filter(p => p.result === 'L').sort((a,b) => a.price - b.price);
+      document.getElementById('hm-summary').innerHTML =
+        `Week ${sel}: <b>${wk.wins} hit</b>, <b>${wk.losses} missed</b> \u00B7 ` +
+        `<b style="color:${wk.units>=0?'var(--green)':'var(--red)'}">${u(wk.units)}</b> that week \u00B7 season ${u(wk.running)} through week ${sel}` +
+        (wk.backfilled ? '<span class="hm-bf" title="Graded with the #2 SPOT rule applied after the fact -- the rule went live Dec 15, 2026">backfilled</span>' : '');
+      document.getElementById('hm-hit').innerHTML = hits.map(row).join('') || empty('No hits this week.');
+      document.getElementById('hm-miss').innerHTML = misses.map(row).join('') || empty('No misses this week.');
+    }
+    render();
+  })();
 
   // ============================================================
   // MODEL RESULTS -- auto-graded #2 SPOT record (plus OFFICIAL/DEGEN for

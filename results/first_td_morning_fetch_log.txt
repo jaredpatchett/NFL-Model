@@ -1,0 +1,23 @@
+1054 games, already have 0
+  50 games, credits remaining 16043.0
+  100 games, credits remaining 15543.0
+  150 games, credits remaining 15043.0
+  200 games, credits remaining 14543.0
+  250 games, credits remaining 14073.0
+  300 games, credits remaining 13573.0
+  350 games, credits remaining 13073.0
+  400 games, credits remaining 12573.0
+  450 games, credits remaining 12073.0
+  500 games, credits remaining 11573.0
+  550 games, credits remaining 11073.0
+  600 games, credits remaining 10573.0
+  650 games, credits remaining 10073.0
+  700 games, credits remaining 9573.0
+  750 games, credits remaining 9073.0
+  800 games, credits remaining 8593.0
+  850 games, credits remaining 8093.0
+  900 games, credits remaining 7593.0
+  950 games, credits remaining 7093.0
+  1000 games, credits remaining 6593.0
+  1050 games, credits remaining 6093.0
+done: 1054 new games, credits remaining 6053.0

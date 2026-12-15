@@ -68,7 +68,9 @@ def main():
             ev, remaining = get(f"{BASE}/events", {
                 "apiKey": key, "date": iso(t),
                 "commenceTimeFrom": iso(t), "commenceTimeTo": iso(t2)})
-            for e in (ev.get("data") or []):
+            evs = ev.get("data") or []
+            print(f"week of {iso(t)[:10]}: {len(evs)} events, credits remaining {remaining}")
+            for e in evs:
                 if e["id"] in done:
                     continue
                 ko = datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00"))

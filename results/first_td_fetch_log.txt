@@ -1,33 +1,122 @@
-already have 0 games
-week of 2023-09-01: 1 events, credits remaining 27144.0
-week of 2023-09-08: 16 events, credits remaining 27133.0
-week of 2023-09-15: 16 events, credits remaining 26972.0
-  fetched 25 games, credits remaining 26892.0
-week of 2023-09-22: 16 events, credits remaining 26811.0
-week of 2023-09-29: 16 events, credits remaining 26650.0
-  fetched 50 games, credits remaining 26640.0
-week of 2023-10-06: 14 events, credits remaining 26489.0
-  fetched 75 games, credits remaining 26389.0
-week of 2023-10-13: 15 events, credits remaining 26348.0
-week of 2023-10-20: 13 events, credits remaining 26197.0
-  fetched 100 games, credits remaining 26137.0
-week of 2023-10-27: 16 events, credits remaining 26066.0
-week of 2023-11-03: 14 events, credits remaining 25905.0
-  fetched 125 games, credits remaining 25885.0
-week of 2023-11-10: 14 events, credits remaining 25764.0
-  fetched 150 games, credits remaining 25634.0
-week of 2023-11-17: 16 events, credits remaining 25623.0
-week of 2023-11-24: 13 events, credits remaining 25462.0
-  fetched 175 games, credits remaining 25382.0
-week of 2023-12-01: 13 events, credits remaining 25331.0
-week of 2023-12-08: 15 events, credits remaining 25200.0
-  fetched 200 games, credits remaining 25130.0
-week of 2023-12-15: 16 events, credits remaining 25049.0
-week of 2023-12-22: 16 events, credits remaining 24888.0
-  fetched 225 games, credits remaining 24878.0
-week of 2023-12-29: 15 events, credits remaining 24727.0
-  fetched 250 games, credits remaining 24627.0
-week of 2024-01-05: 16 events, credits remaining 24576.0
-week of 2024-01-12: 6 events, credits remaining 24415.0
-Odds API error 404 on historical/sports/americanfootball_nfl/events/2bebe84a9caf7b75cadb4242058b916a/odds: {"message":"Event not found. The event may have expired or the event id is invalid.","error_code":"EVENT_NOT_FOUND","details_url":"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#event-not-found"}
-
+already have 273 games
+week of 2023-09-01: 1 events, credits remaining 24394.0
+week of 2023-09-08: 16 events, credits remaining 24393.0
+week of 2023-09-15: 16 events, credits remaining 24392.0
+week of 2023-09-22: 16 events, credits remaining 24391.0
+week of 2023-09-29: 16 events, credits remaining 24390.0
+week of 2023-10-06: 14 events, credits remaining 24389.0
+week of 2023-10-13: 15 events, credits remaining 24388.0
+week of 2023-10-20: 13 events, credits remaining 24387.0
+week of 2023-10-27: 16 events, credits remaining 24386.0
+week of 2023-11-03: 14 events, credits remaining 24385.0
+week of 2023-11-10: 14 events, credits remaining 24384.0
+week of 2023-11-17: 16 events, credits remaining 24383.0
+week of 2023-11-24: 13 events, credits remaining 24382.0
+week of 2023-12-01: 13 events, credits remaining 24381.0
+week of 2023-12-08: 15 events, credits remaining 24380.0
+week of 2023-12-15: 16 events, credits remaining 24379.0
+week of 2023-12-22: 16 events, credits remaining 24378.0
+week of 2023-12-29: 15 events, credits remaining 24377.0
+week of 2024-01-05: 16 events, credits remaining 24376.0
+week of 2024-01-12: 6 events, credits remaining 24375.0
+  422 (no data) for historical/sports/americanfootball_nfl/events/2bebe84a9caf7b75cadb4242058b916a/odds: {"message":"Event not found. The event may have expired or the event id is invalid.","error_code":"EVENT_NOT_FOUND","details_url":"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#event
+  422 (no data) for historical/sports/americanfootball_nfl/events/9ff192208ec1d91f43c90c9c67503558/odds: {"message":"Event not found. The event may have expired or the event id is invalid.","error_code":"EVENT_NOT_FOUND","details_url":"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#event
+week of 2024-01-19: 4 events, credits remaining 24354.0
+week of 2024-01-26: 2 events, credits remaining 24313.0
+week of 2024-02-02: 0 events, credits remaining 24293.0
+week of 2024-02-09: 1 events, credits remaining 24292.0
+week of 2024-09-01: 2 events, credits remaining 24281.0
+week of 2024-09-08: 15 events, credits remaining 24260.0
+  fetched 25 games, credits remaining 24140.0
+week of 2024-09-15: 16 events, credits remaining 24109.0
+week of 2024-09-22: 16 events, credits remaining 23948.0
+  fetched 50 games, credits remaining 23888.0
+week of 2024-09-29: 16 events, credits remaining 23787.0
+  fetched 75 games, credits remaining 23637.0
+week of 2024-10-06: 14 events, credits remaining 23626.0
+week of 2024-10-13: 14 events, credits remaining 23485.0
+  fetched 100 games, credits remaining 23385.0
+week of 2024-10-20: 15 events, credits remaining 23344.0
+week of 2024-10-27: 16 events, credits remaining 23193.0
+  fetched 125 games, credits remaining 23133.0
+week of 2024-11-03: 15 events, credits remaining 23032.0
+  fetched 150 games, credits remaining 22882.0
+week of 2024-11-10: 14 events, credits remaining 22881.0
+week of 2024-11-17: 14 events, credits remaining 22740.0
+  fetched 175 games, credits remaining 22630.0
+week of 2024-11-24: 16 events, credits remaining 22599.0
+week of 2024-12-01: 13 events, credits remaining 22438.0
+  fetched 200 games, credits remaining 22378.0
+week of 2024-12-08: 13 events, credits remaining 22307.0
+week of 2024-12-15: 18 events, credits remaining 22176.0
+  fetched 225 games, credits remaining 22126.0
+week of 2024-12-22: 19 events, credits remaining 21995.0
+  fetched 250 games, credits remaining 21875.0
+week of 2024-12-29: 10 events, credits remaining 21804.0
+week of 2025-01-05: 14 events, credits remaining 21703.0
+  fetched 275 games, credits remaining 21623.0
+week of 2025-01-12: 4 events, credits remaining 21562.0
+week of 2025-01-19: 2 events, credits remaining 21521.0
+week of 2025-01-26: 2 events, credits remaining 21500.0
+week of 2025-02-02: 0 events, credits remaining 21480.0
+week of 2025-02-09: 1 events, credits remaining 21479.0
+week of 2025-09-01: 15 events, credits remaining 21468.0
+  fetched 300 games, credits remaining 21368.0
+week of 2025-09-08: 15 events, credits remaining 21317.0
+week of 2025-09-15: 17 events, credits remaining 21166.0
+  fetched 325 games, credits remaining 21116.0
+week of 2025-09-22: 15 events, credits remaining 20995.0
+  fetched 350 games, credits remaining 20865.0
+week of 2025-09-29: 15 events, credits remaining 20844.0
+week of 2025-10-06: 14 events, credits remaining 20693.0
+  fetched 375 games, credits remaining 20613.0
+week of 2025-10-13: 15 events, credits remaining 20562.0
+week of 2025-10-20: 14 events, credits remaining 20411.0
+  fetched 400 games, credits remaining 20371.0
+week of 2025-10-27: 14 events, credits remaining 20270.0
+week of 2025-11-03: 14 events, credits remaining 20129.0
+  fetched 425 games, credits remaining 20119.0
+week of 2025-11-10: 15 events, credits remaining 19988.0
+  fetched 450 games, credits remaining 19868.0
+week of 2025-11-17: 14 events, credits remaining 19837.0
+week of 2025-11-24: 16 events, credits remaining 19696.0
+  fetched 475 games, credits remaining 19616.0
+week of 2025-12-01: 14 events, credits remaining 19535.0
+week of 2025-12-08: 16 events, credits remaining 19394.0
+  fetched 500 games, credits remaining 19364.0
+week of 2025-12-15: 16 events, credits remaining 19233.0
+  fetched 525 games, credits remaining 19113.0
+week of 2025-12-22: 16 events, credits remaining 19072.0
+week of 2025-12-29: 17 events, credits remaining 18911.0
+  fetched 550 games, credits remaining 18861.0
+week of 2026-01-05: 5 events, credits remaining 18750.0
+week of 2026-01-12: 4 events, credits remaining 18699.0
+week of 2026-01-19: 2 events, credits remaining 18658.0
+week of 2026-01-26: 0 events, credits remaining 18638.0
+week of 2026-02-02: 1 events, credits remaining 18637.0
+week of 2026-02-09: 0 events, credits remaining 18627.0
+week of 2026-09-01: 0 events, credits remaining 18627.0
+week of 2026-09-08: 16 events, credits remaining 18626.0
+  fetched 575 games, credits remaining 18616.0
+week of 2026-09-15: 16 events, credits remaining 18465.0
+  fetched 600 games, credits remaining 18365.0
+week of 2026-09-22: 16 events, credits remaining 18304.0
+week of 2026-09-29: 16 events, credits remaining 18143.0
+  fetched 625 games, credits remaining 18113.0
+week of 2026-10-06: 15 events, credits remaining 17982.0
+  fetched 650 games, credits remaining 17862.0
+week of 2026-10-13: 14 events, credits remaining 17831.0
+week of 2026-10-20: 14 events, credits remaining 17690.0
+  fetched 675 games, credits remaining 17610.0
+week of 2026-10-27: 14 events, credits remaining 17549.0
+week of 2026-11-03: 15 events, credits remaining 17408.0
+  fetched 700 games, credits remaining 17358.0
+week of 2026-11-10: 14 events, credits remaining 17257.0
+week of 2026-11-17: 13 events, credits remaining 17116.0
+  fetched 725 games, credits remaining 17106.0
+week of 2026-11-24: 16 events, credits remaining 16985.0
+  fetched 750 games, credits remaining 16855.0
+week of 2026-12-01: 14 events, credits remaining 16824.0
+week of 2026-12-08: 15 events, credits remaining 16683.0
+  fetched 775 games, credits remaining 16603.0
+done: fetched 781 new games, total 1054, credits remaining 16543.0

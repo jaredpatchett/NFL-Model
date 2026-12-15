@@ -364,6 +364,49 @@
     .pr-head,.pr-row{grid-template-columns:28px 1.3fr 60px 70px;}
     .pr-bar-col{display:none;}
     .proj-wf-row{grid-template-columns:110px 1fr 48px;font-size:10.5px;}
+    /* fantasy had no tablet override: 7 desktop tracks for 4 visible cells */
+    .grid-fantasy{grid-template-columns:1.4fr 50px 70px 70px;}
+  }
+
+  /* ---- Phone layout (<=640px) ----
+     Desktop boards are one row of many columns; at phone width the name
+     column collapsed to ~0px. Here every board row becomes a small card:
+     the name / matchup cell spans the full width on top, and the numbers
+     sit in equal columns underneath. Header labels use the same grid, so
+     they stay aligned with the numbers (their first label is hidden since
+     the name line needs no label). */
+  @media (max-width:640px){
+    .wrap,main{padding-left:14px !important;padding-right:14px !important;}
+    .board-head,.board-row{column-gap:6px;padding-left:12px;padding-right:12px;}
+    .board-head > :first-child{display:none;}
+    .board-row > :first-child{grid-column:1 / -1;}
+    .board-row{padding-bottom:10px;row-gap:2px;}
+    .row-inner{padding:10px 0 4px;}
+    .matchup-main{white-space:normal;overflow:visible;font-size:14.5px;}
+    .cell-num,.cell-model,.cell-edge{font-size:13px;}
+
+    .grid-lines{grid-template-columns:1fr 1fr 1fr 1.5fr 40px;}
+    .grid-props{grid-template-columns:1fr 1fr 1fr 1.7fr;}
+    .grid-fantasy{grid-template-columns:1fr 1fr 1fr;}
+    .grid-fantasy > :nth-child(2){text-align:left;}
+    .grid-tracker{grid-template-columns:1fr 1fr 1fr 1fr;}
+    .grid-tracker > :nth-child(2),.grid-tracker > :nth-child(3){text-align:left;}
+
+    /* status pills: the edge % is already in its own column on phones */
+    .status-pill{min-width:0;padding:3px 7px;font-size:9px;}
+    .status-pill > span{display:none;}
+    .status-key-item .status-pill{min-width:64px;}
+
+    .stat-strip{grid-template-columns:repeat(2,1fr);}
+    .stat-box{padding:11px 12px;}
+    .filters{flex-wrap:wrap;}
+
+    .tracker-form{grid-template-columns:1fr 1fr;}
+    .tracker-form > :first-child{grid-column:1 / -1;}
+    .tracker-add-btn{grid-column:1 / -1;padding:12px;width:100%;}
+    .tracker-field{min-width:0;}
+    .tracker-field input,.tracker-field select{font-size:16px;width:100%;min-width:0;box-sizing:border-box;} /* 16px stops iOS zoom-on-focus */
+    .board-footnote{font-size:9.5px;line-height:1.5;}
   }
 </style>
 </head>

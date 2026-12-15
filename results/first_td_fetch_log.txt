@@ -1,0 +1,33 @@
+already have 0 games
+week of 2023-09-01: 1 events, credits remaining 27144.0
+week of 2023-09-08: 16 events, credits remaining 27133.0
+week of 2023-09-15: 16 events, credits remaining 26972.0
+  fetched 25 games, credits remaining 26892.0
+week of 2023-09-22: 16 events, credits remaining 26811.0
+week of 2023-09-29: 16 events, credits remaining 26650.0
+  fetched 50 games, credits remaining 26640.0
+week of 2023-10-06: 14 events, credits remaining 26489.0
+  fetched 75 games, credits remaining 26389.0
+week of 2023-10-13: 15 events, credits remaining 26348.0
+week of 2023-10-20: 13 events, credits remaining 26197.0
+  fetched 100 games, credits remaining 26137.0
+week of 2023-10-27: 16 events, credits remaining 26066.0
+week of 2023-11-03: 14 events, credits remaining 25905.0
+  fetched 125 games, credits remaining 25885.0
+week of 2023-11-10: 14 events, credits remaining 25764.0
+  fetched 150 games, credits remaining 25634.0
+week of 2023-11-17: 16 events, credits remaining 25623.0
+week of 2023-11-24: 13 events, credits remaining 25462.0
+  fetched 175 games, credits remaining 25382.0
+week of 2023-12-01: 13 events, credits remaining 25331.0
+week of 2023-12-08: 15 events, credits remaining 25200.0
+  fetched 200 games, credits remaining 25130.0
+week of 2023-12-15: 16 events, credits remaining 25049.0
+week of 2023-12-22: 16 events, credits remaining 24888.0
+  fetched 225 games, credits remaining 24878.0
+week of 2023-12-29: 15 events, credits remaining 24727.0
+  fetched 250 games, credits remaining 24627.0
+week of 2024-01-05: 16 events, credits remaining 24576.0
+week of 2024-01-12: 6 events, credits remaining 24415.0
+Odds API error 404 on historical/sports/americanfootball_nfl/events/2bebe84a9caf7b75cadb4242058b916a/odds: {"message":"Event not found. The event may have expired or the event id is invalid.","error_code":"EVENT_NOT_FOUND","details_url":"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#event-not-found"}
+

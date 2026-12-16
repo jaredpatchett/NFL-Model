@@ -143,7 +143,11 @@
   /* ---- Model results tracker (Tracker tab) ---- */
   .grid-mr-status{grid-template-columns:1.3fr 1fr 1fr 1fr;}
   .grid-mr-week{grid-template-columns:1fr 1fr 1fr 1fr;}
-  .grid-mr-open{grid-template-columns:1.6fr 80px 70px;}
+  .grid-mr-open{grid-template-columns:1.6fr 80px 90px 60px;}
+  .grid-mr-split{grid-template-columns:1.3fr 1fr 1fr;}
+  .mr-split-cell{font-family:'IBM Plex Mono',monospace;font-size:12px;text-align:right;line-height:1.35;}
+  .mr-split-cell small{display:block;font-size:10px;color:var(--text-faint);}
+  .edge-star{display:inline-block;margin-left:5px;padding:1px 5px;border-radius:4px;font-size:8.5px;font-family:'IBM Plex Mono',monospace;font-weight:700;letter-spacing:.04em;background:rgba(255,196,0,.13);color:#ffc94d;vertical-align:middle;}
   .grid-mr-pick{grid-template-columns:1.6fr 50px 70px 70px 70px;}
   .board-row.compact{padding-top:9px;padding-bottom:9px;}
   .mr-two{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
@@ -416,7 +420,7 @@
     .grid-fantasy > :nth-child(2){text-align:left;}
     .grid-tracker{grid-template-columns:1fr 1fr 1fr 1fr;}
     .grid-mr-pick{grid-template-columns:repeat(4,1fr);}
-    .grid-mr-open{grid-template-columns:1fr 1fr;}
+    .grid-mr-open{grid-template-columns:1fr 1fr 1fr;}
     .grid-hm{grid-template-columns:1fr 1fr;}
     .board-row.compact,.board-head.compact{column-gap:4px;}
     .board-head.titled > :first-child{display:block;grid-column:1 / -1;color:var(--text-dim);margin-bottom:4px;}
@@ -608,8 +612,13 @@
           <div id="mr-week-body"></div>
         </div>
       </div>
+      <div class="board" id="mr-split-board">
+        <div class="board-head grid-mr-split titled"><div>EDGE SPLIT TEST &mdash; #2 SPOT ONLY</div><div class="col-r">WK 1&ndash;14 (FOUND)</div><div class="col-r" id="mr-split-test-head">WK 15+ (LIVE TEST)</div></div>
+        <div id="mr-split-body"></div>
+        <div class="board-footnote" id="mr-split-note"></div>
+      </div>
       <div class="board" id="mr-open-board">
-        <div class="board-head grid-mr-open titled"><div>THIS WEEK'S #2 SPOT PLAYS</div><div class="col-r">PRICE</div><div class="col-r">ROLE</div></div>
+        <div class="board-head grid-mr-open titled"><div>THIS WEEK'S #2 SPOT PLAYS</div><div class="col-r">PRICE</div><div class="col-r">EDGE</div><div class="col-r">ROLE</div></div>
         <div id="mr-open-body"></div>
       </div>
       <div class="board">
@@ -1332,7 +1341,10 @@
           if(rs.game_total!=null && rs.game_total <= 41) why.push(`game total ${rs.game_total}`);
           if(rs.team_spread!=null && rs.team_spread <= -7) why.push(`${Math.abs(rs.team_spread)}-pt underdog`);
           const tip = `#2 SPOT: #${rs.role_rank} option on his team by touches over his last 4 games (${rs.l4_touches} touches), ${why.join(' and ')}. Backtest 2024-26: 109-228, +28.5% ROI, positive every season (scripts/backtest_td_clean.py). Expect less going forward -- small stakes.`;
-          const spotPill = `<span class="status-pill status-spot" title="${tip}">#2 SPOT</span>`;
+          const e = p.market ? p.market.edge : null;
+          const focus = e!=null && ((e >= -0.05 && e < 0) || (e >= 0.03 && e < 0.06));   // same ranges as scripts/track_td_results.py
+          const spotPill = `<span class="status-pill status-spot" title="${tip}">#2 SPOT</span>` +
+            (focus ? `<span class="edge-star" title="Raw edge in the -5% to 0% or +3% to +6% range -- the edge-split test group (see Tracker tab)">EDGE</span>` : '');
           statusHTML = statusHTML.includes('status-none') ? spotPill : `<span class="status-stack">${spotPill}${statusHTML}</span>`;
         }
         const mu = p.usage.matchup_rating;
@@ -1667,7 +1679,7 @@
       <div class="board-row grid-hm">
         <div class="row-inner"><span class="team-bar" style="background:${teamColor(p.team)}"></span>
           <div class="matchup-block"><div class="matchup-main">${p.player}</div>
-          <div class="matchup-sub">${p.position} \u00B7 ${p.team} vs ${p.opponent}${p.role_rank?' \u00B7 #'+p.role_rank+' option':''}</div></div></div>
+          <div class="matchup-sub">${p.position} \u00B7 ${p.team} vs ${p.opponent}${p.role_rank?' \u00B7 #'+p.role_rank+' option':''}${p.edge!=null?' \u00B7 edge '+(p.edge>=0?'+':'')+(p.edge*100).toFixed(1)+'%':''}${p.focus?'<span class="edge-star">EDGE</span>':''}</div></div></div>
         <div class="cell-num col-r">${fmtOdds(p.price)}</div>
         <div class="cell-edge col-r" style="color:${p.units>=0?'var(--green)':'var(--red)'}">${u(p.units)}</div>
       </div>`;
@@ -1767,6 +1779,22 @@
         <div class="cell-num col-r" style="color:${col(d.running)}">${u(d.running)}</div>
       </div>`).join('') || '<div class="board-row compact"><div class="status-none">—</div></div>';
 
+    const ES = T.edge_split;
+    if(ES){
+      const cell = r => r.bets ? `<div class="mr-split-cell" style="color:${col(r.units)}">${u(r.units)}<small>${r.wins}\u2013${r.losses} \u00B7 ${pct(r.roi)}</small></div>`
+                               : `<div class="mr-split-cell" style="color:var(--text-faint)">\u2014<small>no graded plays yet</small></div>`;
+      document.getElementById('mr-split-test-head').textContent = `WK ${ES.start_week}+ (LIVE TEST)`;
+      document.getElementById('mr-split-body').innerHTML = ES.groups.map(g => `
+        <div class="board-row grid-mr-split compact">
+          <div class="cell-num">${g.key==='focus'?'<span class="edge-star" style="margin:0 6px 0 0">EDGE</span>':''}${g.label}</div>
+          ${cell(g.found)}${cell(g.test)}
+        </div>`).join('');
+      const note = document.getElementById('mr-split-note');
+      note.textContent = `In weeks 1\u2013${ES.start_week-1}, #2 SPOT plays with raw edge -5% to 0% or +3% to +6% did much better than the rest \u2014 but that pattern was found by slicing those same results, so it only counts if it keeps holding from week ${ES.start_week} on. Plan: bet every #2 SPOT; optional extra on EDGE-tagged plays.`;
+      note.style.cssText = 'border-top:1px solid var(--line);margin:0;padding:10px 16px;';
+    } else {
+      document.getElementById('mr-split-board').style.display = 'none';
+    }
     const open = T.open_spots;
     document.getElementById('mr-open-body').innerHTML = open.length ? open.map(p => `
       <div class="board-row grid-mr-open">
@@ -1774,6 +1802,7 @@
           <div class="matchup-block"><div class="matchup-main">${p.player}</div>
           <div class="matchup-sub">${p.position} · ${p.team} vs ${p.opponent} · wk ${p.week}</div></div></div>
         <div class="cell-num col-r">${p.price!=null?fmtOdds(p.price):'<span title="No live price yet">no price</span>'}</div>
+        <div class="cell-num col-r">${p.edge!=null?((p.edge>=0?'+':'')+(p.edge*100).toFixed(1)+'%'):'—'}${p.focus?'<span class="edge-star" title="Raw edge in the -5% to 0% or +3% to +6% range -- the edge-split test group">EDGE</span>':''}</div>
         <div class="cell-num col-r">#${p.role_rank ?? '—'}</div>
       </div>`).join('') : '<div class="board-row"><div class="status-none" style="padding:12px 0">No #2 SPOT plays flagged yet this week.</div></div>';
 

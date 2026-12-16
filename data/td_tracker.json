@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:11:46.864002+00:00",
+  "generated_at": "2026-12-16T14:05:20.909828+00:00",
   "season": 2026,
   "through_week": 14,
   "statuses": {
@@ -167,6 +167,48 @@
       "backfilled": true
     }
   ],
+  "edge_split": {
+    "start_week": 15,
+    "ranges": "raw edge -5% to 0% or +3% to +6%",
+    "groups": [
+      {
+        "key": "focus",
+        "label": "Edge -5\u20130% or +3\u20136%",
+        "found": {
+          "bets": 97,
+          "wins": 36,
+          "losses": 61,
+          "units": 75.4,
+          "roi": 0.7773
+        },
+        "test": {
+          "bets": 0,
+          "wins": 0,
+          "losses": 0,
+          "units": 0.0,
+          "roi": null
+        }
+      },
+      {
+        "key": "other",
+        "label": "All other edges",
+        "found": {
+          "bets": 122,
+          "wins": 29,
+          "losses": 93,
+          "units": -15.8,
+          "roi": -0.1295
+        },
+        "test": {
+          "bets": 0,
+          "wins": 0,
+          "losses": 0,
+          "units": 0.0,
+          "roi": null
+        }
+      }
+    ]
+  },
   "spot_picks": [
     {
       "week": 14,
@@ -178,7 +220,9 @@
       "result": "W",
       "units": 1.6,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0962,
+      "focus": false
     },
     {
       "week": 14,
@@ -190,7 +234,9 @@
       "result": "W",
       "units": 1.75,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0788,
+      "focus": false
     },
     {
       "week": 14,
@@ -202,7 +248,9 @@
       "result": "W",
       "units": 2.7,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0034,
+      "focus": false
     },
     {
       "week": 14,
@@ -214,7 +262,9 @@
       "result": "W",
       "units": 3.05,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0104,
+      "focus": true
     },
     {
       "week": 14,
@@ -226,7 +276,9 @@
       "result": "W",
       "units": 3.2,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.158,
+      "focus": false
     },
     {
       "week": 14,
@@ -238,7 +290,9 @@
       "result": "W",
       "units": 3.2,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0105,
+      "focus": true
     },
     {
       "week": 14,
@@ -250,7 +304,9 @@
       "result": "W",
       "units": 4.3,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0146,
+      "focus": true
     },
     {
       "week": 14,
@@ -262,7 +318,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0401,
+      "focus": true
     },
     {
       "week": 14,
@@ -274,7 +332,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0092,
+      "focus": false
     },
     {
       "week": 14,
@@ -286,7 +346,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.1764,
+      "focus": false
     },
     {
       "week": 14,
@@ -298,7 +360,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.097,
+      "focus": false
     },
     {
       "week": 14,
@@ -310,7 +374,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0683,
+      "focus": false
     },
     {
       "week": 14,
@@ -322,7 +388,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0026,
+      "focus": true
     },
     {
       "week": 14,
@@ -334,7 +402,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0444,
+      "focus": true
     },
     {
       "week": 14,
@@ -346,7 +416,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.1736,
+      "focus": false
     },
     {
       "week": 14,
@@ -358,7 +430,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0185,
+      "focus": false
     },
     {
       "week": 14,
@@ -370,7 +444,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0382,
+      "focus": true
     },
     {
       "week": 14,
@@ -382,7 +458,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0265,
+      "focus": false
     },
     {
       "week": 14,
@@ -394,7 +472,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0013,
+      "focus": false
     },
     {
       "week": 13,
@@ -406,7 +486,9 @@
       "result": "W",
       "units": 1.4,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.2483,
+      "focus": false
     },
     {
       "week": 13,
@@ -418,7 +500,9 @@
       "result": "W",
       "units": 1.6,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0404,
+      "focus": true
     },
     {
       "week": 13,
@@ -430,7 +514,9 @@
       "result": "W",
       "units": 2.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0265,
+      "focus": true
     },
     {
       "week": 13,
@@ -442,7 +528,9 @@
       "result": "W",
       "units": 2.15,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0304,
+      "focus": true
     },
     {
       "week": 13,
@@ -454,7 +542,9 @@
       "result": "W",
       "units": 4.3,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0705,
+      "focus": false
     },
     {
       "week": 13,
@@ -466,7 +556,9 @@
       "result": "W",
       "units": 6.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0267,
+      "focus": false
     },
     {
       "week": 13,
@@ -478,7 +570,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0879,
+      "focus": false
     },
     {
       "week": 13,
@@ -490,7 +584,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0124,
+      "focus": true
     },
     {
       "week": 13,
@@ -502,7 +598,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.1144,
+      "focus": false
     },
     {
       "week": 13,
@@ -514,7 +612,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.011,
+      "focus": true
     },
     {
       "week": 13,
@@ -526,7 +626,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0367,
+      "focus": true
     },
     {
       "week": 13,
@@ -538,7 +640,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0435,
+      "focus": true
     },
     {
       "week": 13,
@@ -550,7 +654,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0134,
+      "focus": true
     },
     {
       "week": 13,
@@ -562,7 +668,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0337,
+      "focus": true
     },
     {
       "week": 13,
@@ -574,7 +682,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0208,
+      "focus": false
     },
     {
       "week": 13,
@@ -586,7 +696,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0037,
+      "focus": false
     },
     {
       "week": 13,
@@ -598,7 +710,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0415,
+      "focus": true
     },
     {
       "week": 13,
@@ -610,7 +724,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0106,
+      "focus": false
     },
     {
       "week": 12,
@@ -622,7 +738,9 @@
       "result": "W",
       "units": 2.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0447,
+      "focus": true
     },
     {
       "week": 12,
@@ -634,7 +752,9 @@
       "result": "W",
       "units": 4.25,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0557,
+      "focus": true
     },
     {
       "week": 12,
@@ -646,7 +766,9 @@
       "result": "W",
       "units": 4.75,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0304,
+      "focus": true
     },
     {
       "week": 12,
@@ -658,7 +780,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0344,
+      "focus": true
     },
     {
       "week": 12,
@@ -670,7 +794,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0421,
+      "focus": true
     },
     {
       "week": 12,
@@ -682,7 +808,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.069,
+      "focus": false
     },
     {
       "week": 12,
@@ -694,7 +822,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0665,
+      "focus": false
     },
     {
       "week": 12,
@@ -706,7 +836,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0366,
+      "focus": true
     },
     {
       "week": 12,
@@ -718,7 +850,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0692,
+      "focus": false
     },
     {
       "week": 12,
@@ -730,7 +864,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0201,
+      "focus": true
     },
     {
       "week": 12,
@@ -742,7 +878,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0807,
+      "focus": false
     },
     {
       "week": 12,
@@ -754,7 +892,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0255,
+      "focus": true
     },
     {
       "week": 12,
@@ -766,7 +906,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0054,
+      "focus": false
     },
     {
       "week": 12,
@@ -778,7 +920,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.01,
+      "focus": true
     },
     {
       "week": 12,
@@ -790,7 +934,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0239,
+      "focus": false
     },
     {
       "week": 12,
@@ -802,7 +948,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0165,
+      "focus": false
     },
     {
       "week": 12,
@@ -814,7 +962,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.019,
+      "focus": false
     },
     {
       "week": 12,
@@ -826,7 +976,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0751,
+      "focus": false
     },
     {
       "week": 12,
@@ -838,7 +990,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0759,
+      "focus": false
     },
     {
       "week": 12,
@@ -850,7 +1004,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0161,
+      "focus": false
     },
     {
       "week": 12,
@@ -862,7 +1018,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0033,
+      "focus": false
     },
     {
       "week": 12,
@@ -874,7 +1032,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.039,
+      "focus": true
     },
     {
       "week": 12,
@@ -886,7 +1046,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0046,
+      "focus": false
     },
     {
       "week": 11,
@@ -898,7 +1060,9 @@
       "result": "W",
       "units": 1.85,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0961,
+      "focus": false
     },
     {
       "week": 11,
@@ -910,7 +1074,9 @@
       "result": "W",
       "units": 1.95,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0357,
+      "focus": true
     },
     {
       "week": 11,
@@ -922,7 +1088,9 @@
       "result": "W",
       "units": 4.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0392,
+      "focus": true
     },
     {
       "week": 11,
@@ -934,7 +1102,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0925,
+      "focus": false
     },
     {
       "week": 11,
@@ -946,7 +1116,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0959,
+      "focus": false
     },
     {
       "week": 11,
@@ -958,7 +1130,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0062,
+      "focus": false
     },
     {
       "week": 11,
@@ -970,7 +1144,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0605,
+      "focus": false
     },
     {
       "week": 11,
@@ -982,7 +1158,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.053,
+      "focus": false
     },
     {
       "week": 11,
@@ -994,7 +1172,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0042,
+      "focus": true
     },
     {
       "week": 11,
@@ -1006,7 +1186,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0026,
+      "focus": true
     },
     {
       "week": 11,
@@ -1018,7 +1200,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0871,
+      "focus": false
     },
     {
       "week": 11,
@@ -1030,7 +1214,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0643,
+      "focus": false
     },
     {
       "week": 11,
@@ -1042,7 +1228,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0438,
+      "focus": true
     },
     {
       "week": 11,
@@ -1054,7 +1242,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0107,
+      "focus": true
     },
     {
       "week": 11,
@@ -1066,7 +1256,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0745,
+      "focus": false
     },
     {
       "week": 11,
@@ -1078,7 +1270,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0073,
+      "focus": true
     },
     {
       "week": 10,
@@ -1090,7 +1284,9 @@
       "result": "W",
       "units": 1.7,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.1348,
+      "focus": false
     },
     {
       "week": 10,
@@ -1102,7 +1298,9 @@
       "result": "W",
       "units": 1.95,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.144,
+      "focus": false
     },
     {
       "week": 10,
@@ -1114,7 +1312,9 @@
       "result": "W",
       "units": 2.1,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0407,
+      "focus": true
     },
     {
       "week": 10,
@@ -1126,7 +1326,9 @@
       "result": "W",
       "units": 2.6,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0642,
+      "focus": false
     },
     {
       "week": 10,
@@ -1138,7 +1340,9 @@
       "result": "W",
       "units": 3.3,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.021,
+      "focus": true
     },
     {
       "week": 10,
@@ -1150,7 +1354,9 @@
       "result": "W",
       "units": 4.2,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.046,
+      "focus": true
     },
     {
       "week": 10,
@@ -1162,7 +1368,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0586,
+      "focus": false
     },
     {
       "week": 10,
@@ -1174,7 +1382,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0368,
+      "focus": true
     },
     {
       "week": 10,
@@ -1186,7 +1396,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0297,
+      "focus": false
     },
     {
       "week": 10,
@@ -1198,7 +1410,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0166,
+      "focus": true
     },
     {
       "week": 10,
@@ -1210,7 +1424,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0238,
+      "focus": false
     },
     {
       "week": 10,
@@ -1222,7 +1438,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0468,
+      "focus": true
     },
     {
       "week": 10,
@@ -1234,7 +1452,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0182,
+      "focus": true
     },
     {
       "week": 10,
@@ -1246,7 +1466,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.1019,
+      "focus": false
     },
     {
       "week": 10,
@@ -1258,7 +1480,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0015,
+      "focus": true
     },
     {
       "week": 10,
@@ -1270,7 +1494,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0083,
+      "focus": false
     },
     {
       "week": 10,
@@ -1282,7 +1508,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0298,
+      "focus": false
     },
     {
       "week": 10,
@@ -1294,7 +1522,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0182,
+      "focus": true
     },
     {
       "week": 10,
@@ -1306,7 +1536,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0282,
+      "focus": true
     },
     {
       "week": 10,
@@ -1318,7 +1550,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0433,
+      "focus": true
     },
     {
       "week": 10,
@@ -1330,7 +1564,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0124,
+      "focus": false
     },
     {
       "week": 9,
@@ -1342,7 +1578,9 @@
       "result": "W",
       "units": 1.07,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.2787,
+      "focus": false
     },
     {
       "week": 9,
@@ -1354,7 +1592,9 @@
       "result": "W",
       "units": 1.2,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.1044,
+      "focus": false
     },
     {
       "week": 9,
@@ -1366,7 +1606,9 @@
       "result": "W",
       "units": 1.5,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.1492,
+      "focus": false
     },
     {
       "week": 9,
@@ -1378,7 +1620,9 @@
       "result": "W",
       "units": 1.65,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0345,
+      "focus": true
     },
     {
       "week": 9,
@@ -1390,7 +1634,9 @@
       "result": "W",
       "units": 2.3,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0291,
+      "focus": false
     },
     {
       "week": 9,
@@ -1402,7 +1648,9 @@
       "result": "W",
       "units": 5.5,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0151,
+      "focus": true
     },
     {
       "week": 9,
@@ -1414,7 +1662,9 @@
       "result": "W",
       "units": 5.5,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.065,
+      "focus": false
     },
     {
       "week": 9,
@@ -1426,7 +1676,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.1609,
+      "focus": false
     },
     {
       "week": 9,
@@ -1438,7 +1690,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.1613,
+      "focus": false
     },
     {
       "week": 9,
@@ -1450,7 +1704,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0094,
+      "focus": true
     },
     {
       "week": 9,
@@ -1462,7 +1718,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.119,
+      "focus": false
     },
     {
       "week": 9,
@@ -1474,7 +1732,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0016,
+      "focus": false
     },
     {
       "week": 9,
@@ -1486,7 +1746,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0796,
+      "focus": false
     },
     {
       "week": 9,
@@ -1498,7 +1760,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0092,
+      "focus": true
     },
     {
       "week": 9,
@@ -1510,7 +1774,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0481,
+      "focus": true
     },
     {
       "week": 9,
@@ -1522,7 +1788,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0048,
+      "focus": false
     },
     {
       "week": 9,
@@ -1534,7 +1802,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0283,
+      "focus": false
     },
     {
       "week": 9,
@@ -1546,7 +1816,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0865,
+      "focus": false
     },
     {
       "week": 8,
@@ -1558,7 +1830,9 @@
       "result": "W",
       "units": 0.95,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0794,
+      "focus": false
     },
     {
       "week": 8,
@@ -1570,7 +1844,9 @@
       "result": "W",
       "units": 1.28,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.2534,
+      "focus": false
     },
     {
       "week": 8,
@@ -1582,7 +1858,9 @@
       "result": "W",
       "units": 1.85,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0062,
+      "focus": true
     },
     {
       "week": 8,
@@ -1594,7 +1872,9 @@
       "result": "W",
       "units": 2.3,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0079,
+      "focus": true
     },
     {
       "week": 8,
@@ -1606,7 +1886,9 @@
       "result": "W",
       "units": 3.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0496,
+      "focus": true
     },
     {
       "week": 8,
@@ -1618,7 +1900,9 @@
       "result": "W",
       "units": 3.7,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0584,
+      "focus": true
     },
     {
       "week": 8,
@@ -1630,7 +1914,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0133,
+      "focus": true
     },
     {
       "week": 8,
@@ -1642,7 +1928,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0729,
+      "focus": false
     },
     {
       "week": 8,
@@ -1654,7 +1942,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0336,
+      "focus": true
     },
     {
       "week": 8,
@@ -1666,7 +1956,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0401,
+      "focus": true
     },
     {
       "week": 8,
@@ -1678,7 +1970,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0288,
+      "focus": true
     },
     {
       "week": 8,
@@ -1690,7 +1984,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0911,
+      "focus": false
     },
     {
       "week": 8,
@@ -1702,7 +1998,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0157,
+      "focus": false
     },
     {
       "week": 8,
@@ -1714,7 +2012,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.005,
+      "focus": false
     },
     {
       "week": 8,
@@ -1726,7 +2026,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0339,
+      "focus": true
     },
     {
       "week": 8,
@@ -1738,7 +2040,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0079,
+      "focus": false
     },
     {
       "week": 7,
@@ -1750,7 +2054,9 @@
       "result": "W",
       "units": 4.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0205,
+      "focus": true
     },
     {
       "week": 7,
@@ -1762,7 +2068,9 @@
       "result": "W",
       "units": 4.2,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0224,
+      "focus": true
     },
     {
       "week": 7,
@@ -1774,7 +2082,9 @@
       "result": "W",
       "units": 4.75,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0021,
+      "focus": true
     },
     {
       "week": 7,
@@ -1786,7 +2096,9 @@
       "result": "W",
       "units": 7.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0072,
+      "focus": false
     },
     {
       "week": 7,
@@ -1798,7 +2110,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0112,
+      "focus": false
     },
     {
       "week": 7,
@@ -1810,7 +2124,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0117,
+      "focus": false
     },
     {
       "week": 7,
@@ -1822,7 +2138,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0081,
+      "focus": false
     },
     {
       "week": 7,
@@ -1834,7 +2152,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0678,
+      "focus": false
     },
     {
       "week": 7,
@@ -1846,7 +2166,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0544,
+      "focus": true
     },
     {
       "week": 7,
@@ -1858,7 +2180,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0328,
+      "focus": true
     },
     {
       "week": 7,
@@ -1870,7 +2194,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0195,
+      "focus": false
     },
     {
       "week": 7,
@@ -1882,7 +2208,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0054,
+      "focus": true
     },
     {
       "week": 6,
@@ -1894,7 +2222,9 @@
       "result": "W",
       "units": 1.2,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.2302,
+      "focus": false
     },
     {
       "week": 6,
@@ -1906,7 +2236,9 @@
       "result": "W",
       "units": 2.25,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0553,
+      "focus": false
     },
     {
       "week": 6,
@@ -1918,7 +2250,9 @@
       "result": "W",
       "units": 2.6,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0051,
+      "focus": false
     },
     {
       "week": 6,
@@ -1930,7 +2264,9 @@
       "result": "W",
       "units": 3.1,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0454,
+      "focus": true
     },
     {
       "week": 6,
@@ -1942,7 +2278,9 @@
       "result": "W",
       "units": 3.1,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0212,
+      "focus": false
     },
     {
       "week": 6,
@@ -1954,7 +2292,9 @@
       "result": "W",
       "units": 5.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0092,
+      "focus": false
     },
     {
       "week": 6,
@@ -1966,7 +2306,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0624,
+      "focus": false
     },
     {
       "week": 6,
@@ -1978,7 +2320,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0064,
+      "focus": true
     },
     {
       "week": 6,
@@ -1990,7 +2334,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0087,
+      "focus": false
     },
     {
       "week": 6,
@@ -2002,7 +2348,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0486,
+      "focus": true
     },
     {
       "week": 6,
@@ -2014,7 +2362,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0725,
+      "focus": false
     },
     {
       "week": 6,
@@ -2026,7 +2376,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.059,
+      "focus": false
     },
     {
       "week": 6,
@@ -2038,7 +2390,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0278,
+      "focus": false
     },
     {
       "week": 6,
@@ -2050,7 +2404,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0163,
+      "focus": true
     },
     {
       "week": 6,
@@ -2062,7 +2418,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0083,
+      "focus": true
     },
     {
       "week": 6,
@@ -2074,7 +2432,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0351,
+      "focus": true
     },
     {
       "week": 6,
@@ -2086,7 +2446,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0196,
+      "focus": false
     },
     {
       "week": 6,
@@ -2098,7 +2460,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0564,
+      "focus": false
     },
     {
       "week": 6,
@@ -2110,7 +2474,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0347,
+      "focus": true
     },
     {
       "week": 6,
@@ -2122,7 +2488,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0434,
+      "focus": true
     },
     {
       "week": 6,
@@ -2134,7 +2502,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0131,
+      "focus": true
     },
     {
       "week": 6,
@@ -2146,7 +2516,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0002,
+      "focus": false
     },
     {
       "week": 6,
@@ -2158,7 +2530,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0121,
+      "focus": false
     },
     {
       "week": 6,
@@ -2170,7 +2544,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0466,
+      "focus": true
     },
     {
       "week": 6,
@@ -2182,7 +2558,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0463,
+      "focus": true
     },
     {
       "week": 5,
@@ -2194,7 +2572,9 @@
       "result": "W",
       "units": 1.5,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0283,
+      "focus": true
     },
     {
       "week": 5,
@@ -2206,7 +2586,9 @@
       "result": "W",
       "units": 2.9,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0331,
+      "focus": true
     },
     {
       "week": 5,
@@ -2218,7 +2600,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.1362,
+      "focus": false
     },
     {
       "week": 5,
@@ -2230,7 +2614,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0592,
+      "focus": false
     },
     {
       "week": 5,
@@ -2242,7 +2628,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.1299,
+      "focus": false
     },
     {
       "week": 5,
@@ -2254,7 +2642,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0717,
+      "focus": false
     },
     {
       "week": 5,
@@ -2266,7 +2656,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0501,
+      "focus": true
     },
     {
       "week": 5,
@@ -2278,7 +2670,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0627,
+      "focus": false
     },
     {
       "week": 5,
@@ -2290,7 +2684,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0444,
+      "focus": true
     },
     {
       "week": 5,
@@ -2302,7 +2698,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0066,
+      "focus": false
     },
     {
       "week": 5,
@@ -2314,7 +2712,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0201,
+      "focus": false
     },
     {
       "week": 5,
@@ -2326,7 +2726,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0104,
+      "focus": false
     },
     {
       "week": 4,
@@ -2338,7 +2740,9 @@
       "result": "W",
       "units": 1.55,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0441,
+      "focus": true
     },
     {
       "week": 4,
@@ -2350,7 +2754,9 @@
       "result": "W",
       "units": 2.25,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0676,
+      "focus": false
     },
     {
       "week": 4,
@@ -2362,7 +2768,9 @@
       "result": "W",
       "units": 3.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0932,
+      "focus": false
     },
     {
       "week": 4,
@@ -2374,7 +2782,9 @@
       "result": "W",
       "units": 5.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0492,
+      "focus": true
     },
     {
       "week": 4,
@@ -2386,7 +2796,9 @@
       "result": "W",
       "units": 20.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0503,
+      "focus": true
     },
     {
       "week": 4,
@@ -2398,7 +2810,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.1386,
+      "focus": false
     },
     {
       "week": 4,
@@ -2410,7 +2824,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0811,
+      "focus": false
     },
     {
       "week": 4,
@@ -2422,7 +2838,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0246,
+      "focus": true
     },
     {
       "week": 4,
@@ -2434,7 +2852,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0463,
+      "focus": true
     },
     {
       "week": 4,
@@ -2446,7 +2866,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0119,
+      "focus": false
     },
     {
       "week": 4,
@@ -2458,7 +2880,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0448,
+      "focus": true
     },
     {
       "week": 4,
@@ -2470,7 +2894,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0502,
+      "focus": true
     },
     {
       "week": 4,
@@ -2482,7 +2908,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0218,
+      "focus": true
     },
     {
       "week": 4,
@@ -2494,7 +2922,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0157,
+      "focus": false
     },
     {
       "week": 3,
@@ -2506,7 +2936,9 @@
       "result": "W",
       "units": 3.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0565,
+      "focus": true
     },
     {
       "week": 3,
@@ -2518,7 +2950,9 @@
       "result": "W",
       "units": 3.7,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0451,
+      "focus": true
     },
     {
       "week": 3,
@@ -2530,7 +2964,9 @@
       "result": "W",
       "units": 4.6,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0383,
+      "focus": true
     },
     {
       "week": 3,
@@ -2542,7 +2978,9 @@
       "result": "W",
       "units": 6.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0106,
+      "focus": true
     },
     {
       "week": 3,
@@ -2554,7 +2992,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.1723,
+      "focus": false
     },
     {
       "week": 3,
@@ -2566,7 +3006,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.117,
+      "focus": false
     },
     {
       "week": 3,
@@ -2578,7 +3020,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0509,
+      "focus": false
     },
     {
       "week": 3,
@@ -2590,7 +3034,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0928,
+      "focus": false
     },
     {
       "week": 3,
@@ -2602,7 +3048,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0426,
+      "focus": true
     },
     {
       "week": 3,
@@ -2614,7 +3062,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0971,
+      "focus": false
     },
     {
       "week": 3,
@@ -2626,7 +3076,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0106,
+      "focus": false
     },
     {
       "week": 3,
@@ -2638,7 +3090,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.2157,
+      "focus": false
     },
     {
       "week": 2,
@@ -2650,7 +3104,9 @@
       "result": "W",
       "units": 1.8,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0337,
+      "focus": true
     },
     {
       "week": 2,
@@ -2662,7 +3118,9 @@
       "result": "W",
       "units": 6.75,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0348,
+      "focus": true
     },
     {
       "week": 2,
@@ -2674,7 +3132,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.2196,
+      "focus": false
     },
     {
       "week": 2,
@@ -2686,7 +3146,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.1225,
+      "focus": false
     },
     {
       "week": 2,
@@ -2698,7 +3160,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0347,
+      "focus": true
     },
     {
       "week": 1,
@@ -2710,7 +3174,9 @@
       "result": "W",
       "units": 2.15,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.1011,
+      "focus": false
     },
     {
       "week": 1,
@@ -2722,7 +3188,9 @@
       "result": "W",
       "units": 2.6,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.071,
+      "focus": false
     },
     {
       "week": 1,
@@ -2734,7 +3202,9 @@
       "result": "W",
       "units": 2.7,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0127,
+      "focus": true
     },
     {
       "week": 1,
@@ -2746,7 +3216,9 @@
       "result": "W",
       "units": 3.2,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0871,
+      "focus": false
     },
     {
       "week": 1,
@@ -2758,7 +3230,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.0754,
+      "focus": false
     },
     {
       "week": 1,
@@ -2770,7 +3244,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": -0.1282,
+      "focus": false
     },
     {
       "week": 1,
@@ -2782,7 +3258,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 3,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0189,
+      "focus": false
     },
     {
       "week": 1,
@@ -2794,7 +3272,9 @@
       "result": "L",
       "units": -1.0,
       "role_rank": 2,
-      "backfilled": true
+      "backfilled": true,
+      "edge": 0.0163,
+      "focus": false
     }
   ],
   "open_spots": [
@@ -2805,7 +3285,9 @@
       "team": "SEA",
       "opponent": "PHI",
       "price": null,
-      "role_rank": 3
+      "role_rank": 3,
+      "edge": null,
+      "focus": false
     },
     {
       "week": 15,
@@ -2814,7 +3296,9 @@
       "team": "KC",
       "opponent": "NE",
       "price": 475,
-      "role_rank": 2
+      "role_rank": 2,
+      "edge": 0.1768,
+      "focus": false
     },
     {
       "week": 15,
@@ -2823,7 +3307,9 @@
       "team": "KC",
       "opponent": "NE",
       "price": 230,
-      "role_rank": 3
+      "role_rank": 3,
+      "edge": 0.0418,
+      "focus": true
     },
     {
       "week": 15,
@@ -2832,7 +3318,9 @@
       "team": "SEA",
       "opponent": "PHI",
       "price": 475,
-      "role_rank": 2
+      "role_rank": 2,
+      "edge": 0.1085,
+      "focus": false
     },
     {
       "week": 15,
@@ -2841,7 +3329,9 @@
       "team": "BAL",
       "opponent": "PIT",
       "price": 215,
-      "role_rank": 3
+      "role_rank": 3,
+      "edge": -0.0479,
+      "focus": true
     },
     {
       "week": 15,
@@ -2850,7 +3340,9 @@
       "team": "PIT",
       "opponent": "BAL",
       "price": 260,
-      "role_rank": 3
+      "role_rank": 3,
+      "edge": -0.0126,
+      "focus": true
     },
     {
       "week": 15,
@@ -2859,7 +3351,9 @@
       "team": "LAC",
       "opponent": "SF",
       "price": 210,
-      "role_rank": 2
+      "role_rank": 2,
+      "edge": -0.058,
+      "focus": false
     },
     {
       "week": 15,
@@ -2868,7 +3362,9 @@
       "team": "PHI",
       "opponent": "SEA",
       "price": 300,
-      "role_rank": 2
+      "role_rank": 2,
+      "edge": 0.0122,
+      "focus": false
     },
     {
       "week": 15,
@@ -2877,7 +3373,9 @@
       "team": "BAL",
       "opponent": "PIT",
       "price": 400,
-      "role_rank": 2
+      "role_rank": 2,
+      "edge": 0.0231,
+      "focus": false
     },
     {
       "week": 15,
@@ -2886,7 +3384,9 @@
       "team": "LAC",
       "opponent": "SF",
       "price": 525,
-      "role_rank": 3
+      "role_rank": 3,
+      "edge": 0.0365,
+      "focus": true
     },
     {
       "week": 15,
@@ -2895,7 +3395,9 @@
       "team": "PIT",
       "opponent": "BAL",
       "price": 370,
-      "role_rank": 2
+      "role_rank": 2,
+      "edge": -0.0312,
+      "focus": true
     },
     {
       "week": 15,
@@ -2904,7 +3406,9 @@
       "team": "LAC",
       "opponent": "SF",
       "price": 650,
-      "role_rank": 2
+      "role_rank": 2,
+      "edge": 0.0326,
+      "focus": true
     },
     {
       "week": 15,
@@ -2913,7 +3417,9 @@
       "team": "NE",
       "opponent": "KC",
       "price": 700,
-      "role_rank": 3
+      "role_rank": 3,
+      "edge": 0.0399,
+      "focus": true
     },
     {
       "week": 15,
@@ -2922,7 +3428,9 @@
       "team": "NE",
       "opponent": "KC",
       "price": null,
-      "role_rank": 3
+      "role_rank": 3,
+      "edge": null,
+      "focus": false
     },
     {
       "week": 15,
@@ -2931,7 +3439,9 @@
       "team": "PHI",
       "opponent": "SEA",
       "price": 1200,
-      "role_rank": 3
+      "role_rank": 3,
+      "edge": 0.0479,
+      "focus": true
     },
     {
       "week": 15,
@@ -2940,7 +3450,9 @@
       "team": "NE",
       "opponent": "KC",
       "price": null,
-      "role_rank": 2
+      "role_rank": 2,
+      "edge": null,
+      "focus": false
     },
     {
       "week": 15,
@@ -2949,7 +3461,9 @@
       "team": "NE",
       "opponent": "KC",
       "price": 600,
-      "role_rank": 2
+      "role_rank": 2,
+      "edge": -0.0529,
+      "focus": false
     }
   ],
   "notes": "1 unit flat at the last price logged before kickoff (best book). Inactive players void; players who suited up but never touched the ball count as losses. Weeks marked backfilled were graded with the #2 SPOT rule applied after the fact (the rule went live Dec 15, 2026)."

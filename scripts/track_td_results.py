@@ -45,6 +45,20 @@ OUT_JSON = "../data/td_tracker.json"
 OUT_JS = "../data/td_tracker.js"
 OFFICIAL_EDGE = 0.06  # same thresholds as the board (index.html)
 
+# Edge-split FORWARD TEST (added Dec 16, 2026). In weeks 1-14 of 2026, #2 SPOT
+# plays with raw edge in [-5%, 0%) or [+3%, +6%) made +75u while the rest lost
+# ~16u. That pattern was found by slicing the same data it's measured on, so
+# only weeks >= EDGE_SPLIT_START_WEEK count as a real test.
+EDGE_FOCUS_RANGES = [(-0.05, 0.0), (0.03, 0.06)]
+EDGE_SPLIT_SEASON = 2026
+EDGE_SPLIT_START_WEEK = 15
+
+
+def in_edge_focus(edge) -> bool:
+    if edge is None or pd.isna(edge):
+        return False
+    return any(lo <= float(edge) < hi for lo, hi in EDGE_FOCUS_RANGES)
+
 
 def _kickoffs(sched: pd.DataFrame) -> dict:
     k = pd.to_datetime(sched["gameday"] + " " + sched["gametime"].fillna("13:00"))
@@ -139,6 +153,19 @@ def main():
     G["degen"] = eligible & (edge >= 0) & (edge < OFFICIAL_EDGE)
 
     S = G[G["spot"]].sort_values(["week", "price"])
+    S["focus"] = [in_edge_focus(e) for e in S["edge"]]
+    split_start = EDGE_SPLIT_START_WEEK if season == EDGE_SPLIT_SEASON else 1
+    live = S["week"] >= split_start
+    edge_split = {
+        "start_week": split_start,
+        "ranges": "raw edge -5% to 0% or +3% to +6%",
+        "groups": [
+            {"key": "focus", "label": "Edge -5–0% or +3–6%",
+             "found": _record(S[S["focus"] & ~live]), "test": _record(S[S["focus"] & live])},
+            {"key": "other", "label": "All other edges",
+             "found": _record(S[~S["focus"] & ~live]), "test": _record(S[~S["focus"] & live])},
+        ],
+    }
     weeks = []
     running = 0.0
     for wk, d in S.groupby("week"):
@@ -153,6 +180,7 @@ def main():
         "price": int(r["price"]), "result": "W" if r["y"] == 1 else "L",
         "units": round(float(r["units"]), 2), "role_rank": None if pd.isna(r.get("role_rank")) else int(r["role_rank"]),
         "backfilled": bool(r["backfilled"]),
+        "edge": None if pd.isna(r.get("edge")) else round(float(r["edge"]), 4), "focus": bool(r["focus"]),
     } for _, r in S.sort_values(["week", "y"], ascending=[False, False]).iterrows()]
 
     open_spots = []
@@ -164,7 +192,8 @@ def main():
                 m = p.get("market") or {}
                 open_spots.append({"week": cur_board.get("week"), "player": p["player_name"], "position": p["position"],
                                    "team": p["team"], "opponent": p["opponent"],
-                                   "price": m.get("anytime_td_price"), "role_rank": rs.get("role_rank")})
+                                   "price": m.get("anytime_td_price"), "role_rank": rs.get("role_rank"),
+                                   "edge": m.get("edge"), "focus": in_edge_focus(m.get("edge"))})
 
     out = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
@@ -176,6 +205,7 @@ def main():
             "degen": _record(G[G["degen"]]),
         },
         "spot_weeks": weeks,
+        "edge_split": edge_split,
         "spot_picks": picks,
         "open_spots": open_spots,
         "notes": "1 unit flat at the last price logged before kickoff (best book). Inactive players void; "

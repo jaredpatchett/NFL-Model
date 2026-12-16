@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:05:20.909828+00:00",
+  "generated_at": "2026-12-16T21:27:52.051887+00:00",
   "season": 2026,
   "through_week": 14,
   "statuses": {
@@ -954,20 +954,6 @@
     },
     {
       "week": 12,
-      "player": "Mike Washington Jr.",
-      "position": "RB",
-      "team": "LV",
-      "opponent": "CLE",
-      "price": 500,
-      "result": "L",
-      "units": -1.0,
-      "role_rank": 2,
-      "backfilled": true,
-      "edge": 0.019,
-      "focus": false
-    },
-    {
-      "week": 12,
       "player": "Alvin Kamara",
       "position": "RB",
       "team": "NO",
@@ -992,6 +978,20 @@
       "role_rank": 2,
       "backfilled": true,
       "edge": 0.0759,
+      "focus": false
+    },
+    {
+      "week": 12,
+      "player": "Mike Washington Jr.",
+      "position": "RB",
+      "team": "LV",
+      "opponent": "CLE",
+      "price": 500,
+      "result": "L",
+      "units": -1.0,
+      "role_rank": 2,
+      "backfilled": true,
+      "edge": 0.019,
       "focus": false
     },
     {
@@ -3295,9 +3295,9 @@
       "position": "RB",
       "team": "KC",
       "opponent": "NE",
-      "price": 475,
+      "price": 500,
       "role_rank": 2,
-      "edge": 0.1768,
+      "edge": 0.1776,
       "focus": false
     },
     {
@@ -3306,9 +3306,9 @@
       "position": "TE",
       "team": "KC",
       "opponent": "NE",
-      "price": 230,
+      "price": 250,
       "role_rank": 3,
-      "edge": 0.0418,
+      "edge": 0.0528,
       "focus": true
     },
     {
@@ -3317,9 +3317,9 @@
       "position": "RB",
       "team": "SEA",
       "opponent": "PHI",
-      "price": 475,
+      "price": 500,
       "role_rank": 2,
-      "edge": 0.1085,
+      "edge": 0.1158,
       "focus": false
     },
     {
@@ -3328,9 +3328,9 @@
       "position": "WR",
       "team": "BAL",
       "opponent": "PIT",
-      "price": 215,
+      "price": 210,
       "role_rank": 3,
-      "edge": -0.0479,
+      "edge": -0.0474,
       "focus": true
     },
     {
@@ -3339,9 +3339,9 @@
       "position": "WR",
       "team": "PIT",
       "opponent": "BAL",
-      "price": 260,
+      "price": 255,
       "role_rank": 3,
-      "edge": -0.0126,
+      "edge": -0.0109,
       "focus": true
     },
     {
@@ -3361,9 +3361,20 @@
       "position": "WR",
       "team": "PHI",
       "opponent": "SEA",
-      "price": 300,
+      "price": 290,
       "role_rank": 2,
-      "edge": 0.0122,
+      "edge": 0.0058,
+      "focus": false
+    },
+    {
+      "week": 15,
+      "player": "B.Bowers",
+      "position": "TE",
+      "team": "LV",
+      "opponent": "DEN",
+      "price": 153,
+      "role_rank": 3,
+      "edge": -0.133,
       "focus": false
     },
     {
@@ -3374,7 +3385,7 @@
       "opponent": "PIT",
       "price": 400,
       "role_rank": 2,
-      "edge": 0.0231,
+      "edge": 0.028,
       "focus": false
     },
     {
@@ -3383,10 +3394,10 @@
       "position": "QB",
       "team": "LAC",
       "opponent": "SF",
-      "price": 525,
+      "price": 500,
       "role_rank": 3,
-      "edge": 0.0365,
-      "focus": true
+      "edge": 0.0299,
+      "focus": false
     },
     {
       "week": 15,
@@ -3394,9 +3405,9 @@
       "position": "RB",
       "team": "PIT",
       "opponent": "BAL",
-      "price": 370,
+      "price": 360,
       "role_rank": 2,
-      "edge": -0.0312,
+      "edge": -0.0316,
       "focus": true
     },
     {
@@ -3405,10 +3416,10 @@
       "position": "RB",
       "team": "LAC",
       "opponent": "SF",
-      "price": 650,
+      "price": null,
       "role_rank": 2,
-      "edge": 0.0326,
-      "focus": true
+      "edge": null,
+      "focus": false
     },
     {
       "week": 15,
@@ -3416,9 +3427,20 @@
       "position": "WR",
       "team": "NE",
       "opponent": "KC",
-      "price": 700,
+      "price": 650,
       "role_rank": 3,
-      "edge": 0.0399,
+      "edge": 0.0277,
+      "focus": false
+    },
+    {
+      "week": 15,
+      "player": "Mike Washington Jr.",
+      "position": "RB",
+      "team": "LV",
+      "opponent": "DEN",
+      "price": 550,
+      "role_rank": 2,
+      "edge": -0.003,
       "focus": true
     },
     {
@@ -3438,9 +3460,9 @@
       "position": "RB",
       "team": "PHI",
       "opponent": "SEA",
-      "price": 1200,
+      "price": 1250,
       "role_rank": 3,
-      "edge": 0.0479,
+      "edge": 0.0508,
       "focus": true
     },
     {
@@ -3460,10 +3482,10 @@
       "position": "RB",
       "team": "NE",
       "opponent": "KC",
-      "price": 600,
+      "price": 650,
       "role_rank": 2,
-      "edge": -0.0529,
-      "focus": false
+      "edge": -0.0456,
+      "focus": true
     }
   ],
   "notes": "1 unit flat at the last price logged before kickoff (best book). Inactive players void; players who suited up but never touched the ball count as losses. Weeks marked backfilled were graded with the #2 SPOT rule applied after the fact (the rule went live Dec 15, 2026)."

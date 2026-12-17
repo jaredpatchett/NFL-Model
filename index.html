@@ -550,6 +550,7 @@
         <span class="section-label">#2 SPOT RESULTS &mdash; HITS &amp; MISSES</span>
       </div>
     </div>
+    <div class="filters" id="hm-mode"></div>
     <div class="filters" id="hm-weeks"></div>
     <div class="hm-summary" id="hm-summary"></div>
     <div class="hm-two">
@@ -597,6 +598,7 @@
       </div>
     </div>
     <div id="mr-wrap">
+      <div class="filters" id="mr-mode"></div>
       <div class="stat-strip" id="mr-stats"></div>
       <div class="mr-chart-card">
         <div class="mr-chart-title mono">RUNNING UNITS BY WEEK <span id="mr-chart-sub"></span></div>
@@ -1669,6 +1671,27 @@
   // flagged plays scored and which didn't. Same graded data as the
   // Tracker tab (data/td_tracker.js).
   // ============================================================
+  // Rebuild weekly records from graded picks, optionally EDGE-only
+  // (picks carry the same `focus` flag scripts/track_td_results.py uses).
+  // Every graded week is kept so EDGE-only shows 0-0 weeks too.
+  function tdModePicks(T, mode){ return mode === 'edge' ? T.spot_picks.filter(p => p.focus) : T.spot_picks; }
+  function tdModeWeeks(T, mode){
+    const picks = tdModePicks(T, mode);
+    let running = 0;
+    return T.spot_weeks.map(sw => {
+      const wp = picks.filter(p => p.week === sw.week);
+      const wins = wp.filter(p => p.result === 'W').length, losses = wp.filter(p => p.result === 'L').length;
+      const units = Math.round(wp.reduce((a,p) => a + p.units, 0) * 100) / 100;
+      running = Math.round((running + units) * 100) / 100;
+      return {week: sw.week, bets: wins + losses, wins, losses, units, roi: (wins+losses) ? units/(wins+losses) : null, running, backfilled: sw.backfilled};
+    });
+  }
+  function tdModeButtons(el, mode, onPick){
+    el.innerHTML = [['spot','#2 SPOT'],['edge','EDGE ONLY']].map(([k,l]) =>
+      `<button class="filter-btn ${k===mode?'active':''}" data-mode="${k}">${l}</button>`).join('');
+    el.querySelectorAll('.filter-btn').forEach(b => b.addEventListener('click', () => onPick(b.dataset.mode)));
+  }
+
   (function renderHitsMisses(){
     const T = (typeof TD_TRACKER_DATA !== 'undefined') ? TD_TRACKER_DATA : null;
     const weeksEl = document.getElementById('hm-weeks');
@@ -1678,6 +1701,7 @@
     }
     const weeks = T.spot_weeks.map(w => w.week);
     let sel = weeks[weeks.length - 1];   // latest graded week first
+    let hmMode = 'spot';
     const u = x => (x>=0?'+':'') + x.toFixed(1) + 'u';
     const row = p => `
       <div class="board-row grid-hm">
@@ -1692,8 +1716,9 @@
       weeksEl.innerHTML = [...weeks].reverse().map(w =>
         `<button class="filter-btn ${w===sel?'active':''}" data-week="${w}">WK ${w}</button>`).join('');
       weeksEl.querySelectorAll('.filter-btn').forEach(b => b.addEventListener('click', () => { sel = +b.dataset.week; render(); }));
-      const wk = T.spot_weeks.find(w => w.week === sel);
-      const picks = T.spot_picks.filter(p => p.week === sel);
+      tdModeButtons(document.getElementById('hm-mode'), hmMode, m => { hmMode = m; render(); });
+      const wk = tdModeWeeks(T, hmMode).find(w => w.week === sel);
+      const picks = tdModePicks(T, hmMode).filter(p => p.week === sel);
       const hits = picks.filter(p => p.result === 'W').sort((a,b) => b.price - a.price);
       const misses = picks.filter(p => p.result === 'L').sort((a,b) => a.price - b.price);
       document.getElementById('hm-summary').innerHTML =
@@ -1720,7 +1745,15 @@
     const pct = x => x==null ? '—' : (x>=0?'+':'') + (x*100).toFixed(1) + '%';
     const col = x => x==null ? 'var(--text-dim)' : (x>=0 ? 'var(--green)' : 'var(--red)');
     const rec = s => `${s.wins}–${s.losses}`;
-    const S = T.statuses.spot;
+    let mrMode = 'spot';
+    let showAll = false;
+    function renderMode(){
+    tdModeButtons(document.getElementById('mr-mode'), mrMode, m => { mrMode = m; showAll = false; renderMode(); });
+    const W = tdModeWeeks(T, mrMode);
+    const S = (() => { const b = W.reduce((a,d) => ({wins:a.wins+d.wins, losses:a.losses+d.losses, units:a.units+d.units}), {wins:0,losses:0,units:0});
+      const bets = b.wins + b.losses; return {...b, bets, units: Math.round(b.units*10)/10, roi: bets ? b.units/bets : null}; })();
+    const label = mrMode === 'edge' ? 'EDGE ONLY' : '#2 SPOT';
+    document.querySelector('#view-tracker .section-label').innerHTML = 'MODEL RESULTS &mdash; ' + label + ' TD PLAYS';
 
     document.getElementById('mr-stats').innerHTML = [
       ['RECORD', rec(S)],
@@ -1728,7 +1761,7 @@
       ['ROI', pct(S.roi), `color:${col(S.roi)}`],
       ['BETS', S.bets],
       ['THROUGH', T.through_week!=null ? 'WK ' + T.through_week : '—', null, String(T.season)],
-      ['THIS WEEK', T.open_spots.length, 'color:#8CC0FF', 'open plays'],
+      ['THIS WEEK', mrMode==='edge' ? T.open_spots.filter(p=>p.focus).length : T.open_spots.length, 'color:#8CC0FF', 'open plays'],
     ].map(([label,val,style,sub]) => `
       <div class="stat-box">
         <div class="stat-label mono">${label}</div>
@@ -1737,7 +1770,6 @@
       </div>`).join('');
 
     // Running-units chart: weekly bars (green/red) + running total line.
-    const W = T.spot_weeks;
     const chart = document.getElementById('mr-chart');
     if(W.length){
       const w = 640, h = 190, padL = 34, padR = 10, padT = 12, padB = 24;
@@ -1783,6 +1815,8 @@
         <div class="cell-num col-r" style="color:${col(d.running)}">${u(d.running)}</div>
       </div>`).join('') || '<div class="board-row compact"><div class="status-none">—</div></div>';
 
+    renderPicks();
+    }
     const ES = T.edge_split;
     if(ES){
       const cell = r => r.bets ? `<div class="mr-split-cell" style="color:${col(r.units)}">${u(r.units)}<small>${r.wins}\u2013${r.losses} \u00B7 ${pct(r.roi)}</small></div>`
@@ -1810,25 +1844,25 @@
         <div class="cell-num col-r">#${p.role_rank ?? '—'}</div>
       </div>`).join('') : '<div class="board-row"><div class="status-none" style="padding:12px 0">No #2 SPOT plays flagged yet this week.</div></div>';
 
-    let showAll = false;
     function renderPicks(){
-      const picks = showAll ? T.spot_picks : T.spot_picks.slice(0, 25);
+      const all = tdModePicks(T, mrMode);
+      const picks = showAll ? all : all.slice(0, 25);
       document.getElementById('mr-pick-body').innerHTML = picks.map(p => `
         <div class="board-row grid-mr-pick">
           <div class="row-inner"><span class="team-bar" style="background:${teamColor(p.team)}"></span>
             <div class="matchup-block"><div class="matchup-main">${p.player}</div>
-            <div class="matchup-sub">${p.position} · ${p.team} vs ${p.opponent}</div></div></div>
+            <div class="matchup-sub">${p.position} · ${p.team} vs ${p.opponent}${p.focus?'<span class="edge-star">EDGE</span>':''}</div></div></div>
           <div class="cell-num col-r">${p.week}</div>
           <div class="cell-num col-r">${fmtOdds(p.price)}</div>
           <div class="col-c"><span class="mr-res ${p.result}">${p.result}</span></div>
           <div class="cell-edge col-r" style="color:${col(p.units)}">${u(p.units)}</div>
         </div>`).join('') || '<div class="board-row"><div class="status-none" style="padding:12px 0">No graded plays yet.</div></div>';
       const btn = document.getElementById('mr-more-btn');
-      btn.parentElement.style.display = T.spot_picks.length > 25 ? '' : 'none';
-      btn.textContent = showAll ? 'Show fewer' : `Show all ${T.spot_picks.length}`;
+      btn.parentElement.style.display = all.length > 25 ? '' : 'none';
+      btn.textContent = showAll ? 'Show fewer' : `Show all ${all.length}`;
     }
     document.getElementById('mr-more-btn').addEventListener('click', () => { showAll = !showAll; renderPicks(); });
-    renderPicks();
+    renderMode();
     document.getElementById('mr-note').textContent = T.notes + ' Updated ' + new Date(T.generated_at).toLocaleString() + '.';
   })();
 

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:27:52.051887+00:00",
+  "generated_at": "2026-12-17T18:08:12.925372+00:00",
   "season": 2026,
   "through_week": 14,
   "statuses": {
@@ -3295,9 +3295,9 @@
       "position": "RB",
       "team": "KC",
       "opponent": "NE",
-      "price": 500,
+      "price": 525,
       "role_rank": 2,
-      "edge": 0.1776,
+      "edge": 0.1843,
       "focus": false
     },
     {
@@ -3306,9 +3306,9 @@
       "position": "TE",
       "team": "KC",
       "opponent": "NE",
-      "price": 250,
+      "price": 230,
       "role_rank": 3,
-      "edge": 0.0528,
+      "edge": 0.0355,
       "focus": true
     },
     {
@@ -3317,9 +3317,9 @@
       "position": "RB",
       "team": "SEA",
       "opponent": "PHI",
-      "price": 500,
+      "price": 550,
       "role_rank": 2,
-      "edge": 0.1158,
+      "edge": 0.1229,
       "focus": false
     },
     {
@@ -3350,9 +3350,20 @@
       "position": "WR",
       "team": "LAC",
       "opponent": "SF",
-      "price": 210,
+      "price": 200,
       "role_rank": 2,
-      "edge": -0.058,
+      "edge": -0.066,
+      "focus": false
+    },
+    {
+      "week": 15,
+      "player": "B.Bowers",
+      "position": "TE",
+      "team": "LV",
+      "opponent": "DEN",
+      "price": 160,
+      "role_rank": 3,
+      "edge": -0.1224,
       "focus": false
     },
     {
@@ -3363,18 +3374,7 @@
       "opponent": "SEA",
       "price": 290,
       "role_rank": 2,
-      "edge": 0.0058,
-      "focus": false
-    },
-    {
-      "week": 15,
-      "player": "B.Bowers",
-      "position": "TE",
-      "team": "LV",
-      "opponent": "DEN",
-      "price": 153,
-      "role_rank": 3,
-      "edge": -0.133,
+      "edge": 0.0004,
       "focus": false
     },
     {
@@ -3394,9 +3394,9 @@
       "position": "QB",
       "team": "LAC",
       "opponent": "SF",
-      "price": 500,
+      "price": 480,
       "role_rank": 3,
-      "edge": 0.0299,
+      "edge": 0.0263,
       "focus": false
     },
     {
@@ -3405,10 +3405,10 @@
       "position": "RB",
       "team": "PIT",
       "opponent": "BAL",
-      "price": 360,
+      "price": 320,
       "role_rank": 2,
-      "edge": -0.0316,
-      "focus": true
+      "edge": -0.0523,
+      "focus": false
     },
     {
       "week": 15,
@@ -3427,9 +3427,9 @@
       "position": "WR",
       "team": "NE",
       "opponent": "KC",
-      "price": 650,
+      "price": 600,
       "role_rank": 3,
-      "edge": 0.0277,
+      "edge": 0.0182,
       "focus": false
     },
     {
@@ -3438,9 +3438,9 @@
       "position": "RB",
       "team": "LV",
       "opponent": "DEN",
-      "price": 550,
+      "price": 525,
       "role_rank": 2,
-      "edge": -0.003,
+      "edge": -0.0091,
       "focus": true
     },
     {
@@ -3462,7 +3462,7 @@
       "opponent": "SEA",
       "price": 1250,
       "role_rank": 3,
-      "edge": 0.0508,
+      "edge": 0.0477,
       "focus": true
     },
     {

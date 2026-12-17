@@ -9,25 +9,25 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#000000;
-    --panel:#0F0F13;
-    --panel-2:#08080A;
-    --panel-3:#17171D;
-    --line:#212129;
-    --line-2:#2E2E38;
-    --text:#FFFFFF;
-    --text-dim:#A9AFC0;
-    --text-dim2:#8890A2;
-    --text-faint:#5C6275;
-    --text-faint2:#454A5C;
-    --num:#D8DBE6;
-    --blue:#4C8DFF;
-    --blue-dim:#2A56B0;
-    --green:#00FF9C;
-    --green-dim:#00B36E;
-    --red:#FF3355;
-    --amber:#FFC93C;
-    --white-badge:#FFFFFF;
+    --bg:#0A0D12;
+    --panel:#101722;
+    --panel-2:#0C121B;
+    --panel-3:#161E28;
+    --line:#212B39;
+    --line-2:#2A3543;
+    --text:#EDF2F8;
+    --text-dim:#C4CFDC;
+    --text-dim2:#7E8C9E;
+    --text-faint:#61707F;
+    --text-faint2:#4E5C6D;
+    --num:#C4CFDC;
+    --blue:#2E7BFF;
+    --blue-dim:#1D4FA8;
+    --green:#17C26B;
+    --green-dim:#0F8A4C;
+    --red:#FF5252;
+    --amber:#E0B44A;
+    --white-badge:#EDF2F8;
   }
   *{box-sizing:border-box;}
   html,body{margin:0;padding:0;background:var(--bg);}
@@ -42,14 +42,14 @@
   header{
     padding:16px 22px;border-bottom:1px solid var(--line);
     display:flex;align-items:center;gap:18px;flex-wrap:wrap;
-    background:linear-gradient(180deg,#0D0F15,#0A0B0F);
+    background:linear-gradient(180deg,#101722,#0A0D12);
   }
   .brand{display:flex;align-items:center;gap:10px;}
   .brand-badge{
     width:34px;height:34px;border-radius:7px;background:var(--blue);
     display:flex;align-items:center;justify-content:center;
     font-weight:700;color:#fff;font-size:15px;letter-spacing:-.02em;
-    box-shadow:0 0 18px rgba(76,141,255,.55), 0 2px 6px rgba(0,0,0,.5);
+    box-shadow:0 0 18px rgba(46,123,255,.55), 0 2px 6px rgba(0,0,0,.5);
   }
   .brand-tag{
     font-size:11px;font-weight:700;letter-spacing:.04em;color:var(--blue);
@@ -69,7 +69,7 @@
 
   .header-spacer{flex:1;}
   .sync-pill{display:flex;align-items:center;gap:8px;padding:5px 11px;background:var(--panel-2);border:1px solid var(--line);border-radius:8px;}
-  .sync-dot{width:6px;height:6px;border-radius:50%;background:var(--green);animation:pulseDot 1.6s infinite;box-shadow:0 0 8px 1px rgba(0,255,156,.8);}
+  .sync-dot{width:6px;height:6px;border-radius:50%;background:var(--green);animation:pulseDot 1.6s infinite;box-shadow:0 0 8px 1px rgba(23,194,107,.8);}
   .sync-text{font-size:10.5px;color:var(--text-dim);}
   .clock{font-size:11.5px;color:var(--text-faint);min-width:150px;text-align:right;}
 
@@ -84,7 +84,7 @@
 
   .section-head{display:flex;align-items:center;justify-content:space-between;margin:0 0 12px;flex-wrap:wrap;gap:10px;}
   .section-title{display:flex;align-items:center;gap:9px;}
-  .section-bar{width:3px;height:16px;background:var(--blue);border-radius:2px;box-shadow:0 0 8px rgba(76,141,255,.7);}
+  .section-bar{width:3px;height:16px;background:var(--blue);border-radius:2px;box-shadow:0 0 8px rgba(46,123,255,.7);}
   .section-label{font-size:14px;font-weight:700;letter-spacing:.02em;}
 
   .market-tabs{display:flex;gap:2px;background:var(--panel-2);border:1px solid var(--line);border-radius:8px;padding:2px;}
@@ -93,7 +93,7 @@
     font-size:11px;font-weight:700;letter-spacing:.03em;color:var(--text-faint);
     padding:6px 13px;border-radius:6px;transition:background .12s,color .12s;
   }
-  .market-btn.active{background:var(--blue);color:#fff;box-shadow:0 0 14px rgba(76,141,255,.5);}
+  .market-btn.active{background:var(--blue);color:#fff;box-shadow:0 0 14px rgba(46,123,255,.5);}
 
   .caveat{
     background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--blue-dim);
@@ -105,7 +105,7 @@
     border:1px solid var(--line);cursor:pointer;font-family:'IBM Plex Mono',monospace;font-size:10.5px;font-weight:600;
     padding:5px 12px;border-radius:7px;background:var(--panel);color:var(--text-dim);transition:all .12s;
   }
-  .filter-btn.active{border-color:var(--blue);background:rgba(62,123,250,.12);color:var(--blue);}
+  .filter-btn.active{border-color:var(--blue);background:rgba(46,123,255,.12);color:var(--blue);}
 
   .board{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:26px;}
   .board-head{
@@ -125,8 +125,8 @@
   .cell-num{font-size:12.5px;color:var(--num);font-family:'IBM Plex Mono',monospace;}
   .cell-model{font-size:13px;font-weight:600;color:var(--text);font-family:'IBM Plex Mono',monospace;}
   .cell-edge{font-size:13px;font-weight:700;font-family:'IBM Plex Mono',monospace;}
-  .edge-pos{color:var(--green);text-shadow:0 0 12px rgba(0,255,156,.45);}
-  .edge-neg{color:var(--red);text-shadow:0 0 12px rgba(255,51,85,.4);}
+  .edge-pos{color:var(--green);text-shadow:0 0 12px rgba(23,194,107,.45);}
+  .edge-neg{color:var(--red);text-shadow:0 0 12px rgba(255,82,82,.4);}
   .edge-flat{color:var(--text-dim2);}
 
   .status-pill{
@@ -134,10 +134,10 @@
     border-radius:6px;font-family:'IBM Plex Mono',monospace;font-size:9.5px;font-weight:700;
     letter-spacing:.04em;cursor:default;flex:0 0 auto;white-space:nowrap;
   }
-  .status-official{background:rgba(0,255,156,.16);color:var(--green);box-shadow:0 0 10px rgba(0,255,156,.3);}
-  .status-degen,.status-lean{background:rgba(255,201,60,.16);color:var(--amber);}
-  .status-toppick{background:rgba(76,141,255,.16);color:var(--blue);box-shadow:0 0 10px rgba(76,141,255,.25);}
-  .status-spot{background:rgba(186,128,255,.18);color:#c9a2ff;box-shadow:0 0 10px rgba(186,128,255,.3);}
+  .status-official{background:rgba(23,194,107,.16);color:var(--green);box-shadow:0 0 10px rgba(23,194,107,.3);}
+  .status-degen,.status-lean{background:rgba(224,180,74,.16);color:var(--amber);}
+  .status-toppick{background:rgba(46,123,255,.16);color:var(--blue);box-shadow:0 0 10px rgba(46,123,255,.25);}
+  .status-spot{background:rgba(91,164,255,.18);color:#8CC0FF;box-shadow:0 0 10px rgba(91,164,255,.3);}
   .status-stack{display:inline-flex;flex-direction:column;gap:3px;align-items:center;}
 
   /* ---- Model results tracker (Tracker tab) ---- */
@@ -147,7 +147,7 @@
   .grid-mr-split{grid-template-columns:1.3fr 1fr 1fr;}
   .mr-split-cell{font-family:'IBM Plex Mono',monospace;font-size:12px;text-align:right;line-height:1.35;}
   .mr-split-cell small{display:block;font-size:10px;color:var(--text-faint);}
-  .edge-star{display:inline-block;margin-left:5px;padding:1px 5px;border-radius:4px;font-size:8.5px;font-family:'IBM Plex Mono',monospace;font-weight:700;letter-spacing:.04em;background:rgba(255,196,0,.13);color:#ffc94d;vertical-align:middle;}
+  .edge-star{display:inline-block;margin-left:5px;padding:1px 5px;border-radius:4px;font-size:8.5px;font-family:'IBM Plex Mono',monospace;font-weight:700;letter-spacing:.04em;background:rgba(224,180,74,.13);color:#E0B44A;vertical-align:middle;}
   .grid-mr-pick{grid-template-columns:1.6fr 50px 70px 70px 70px;}
   .board-row.compact{padding-top:9px;padding-bottom:9px;}
   .mr-two{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
@@ -158,8 +158,8 @@
   #mr-chart svg{display:block;width:100%;height:auto;}
   .mr-more{padding:10px 16px;text-align:center;border-top:1px solid var(--line);}
   .mr-res{display:inline-block;min-width:26px;padding:2px 7px;border-radius:5px;font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:700;}
-  .mr-res.W{background:rgba(0,255,156,.14);color:var(--green);}
-  .mr-res.L{background:rgba(255,51,85,.12);color:var(--red);}
+  .mr-res.W{background:rgba(23,194,107,.14);color:var(--green);}
+  .mr-res.L{background:rgba(255,82,82,.12);color:var(--red);}
   .mr-bf{font-size:8.5px;color:var(--text-faint2);font-family:'IBM Plex Mono',monospace;margin-left:4px;}
   @media (max-width:860px){.mr-two{grid-template-columns:1fr;gap:0;}}
   .grid-hm{grid-template-columns:1.6fr 70px 70px;}
@@ -235,9 +235,9 @@
   .tracker-add-btn{
     background:var(--blue);color:#fff;border:none;border-radius:6px;padding:9px 16px;
     font-family:'Space Grotesk',sans-serif;font-size:12.5px;font-weight:700;cursor:pointer;
-    box-shadow:0 0 14px rgba(76,141,255,.4);white-space:nowrap;
+    box-shadow:0 0 14px rgba(46,123,255,.4);white-space:nowrap;
   }
-  .tracker-add-btn:hover{background:#3d7ae0;}
+  .tracker-add-btn:hover{background:#5BA4FF;}
 
   .tracker-toolbar{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap;}
   .tracker-tool-btn{
@@ -254,9 +254,9 @@
     font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:700;cursor:pointer;border:none;
   }
   .result-pending{background:var(--panel-3);color:var(--text-faint);}
-  .result-win{background:rgba(0,255,156,.16);color:var(--green);}
-  .result-loss{background:rgba(255,51,85,.14);color:var(--red);}
-  .result-push{background:rgba(255,201,60,.16);color:var(--amber);}
+  .result-win{background:rgba(23,194,107,.16);color:var(--green);}
+  .result-loss{background:rgba(255,82,82,.14);color:var(--red);}
+  .result-push{background:rgba(224,180,74,.16);color:var(--amber);}
   .tracker-row-delete{background:none;border:none;color:var(--text-faint2);cursor:pointer;font-size:15px;line-height:1;}
   .tracker-row-delete:hover{color:var(--red);}
   .tracker-empty{padding:30px 16px;text-align:center;color:var(--text-faint);font-size:12px;font-family:'IBM Plex Mono',monospace;}
@@ -270,7 +270,7 @@
   /* ---- Matchup Projector modal ---- */
   .board-row.clickable{cursor:pointer;}
   .modal-backdrop{
-    display:none;position:fixed;inset:0;background:rgba(4,5,8,.72);
+    display:none;position:fixed;inset:0;background:rgba(6,9,14,.78);
     z-index:50;align-items:flex-start;justify-content:center;overflow-y:auto;padding:40px 16px;
   }
   .modal-backdrop.open{display:flex;}
@@ -297,7 +297,7 @@
   .pc-badges{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap;}
   .pc-badge{font-size:10px;font-family:'IBM Plex Mono',monospace;padding:3px 8px;border-radius:5px;background:var(--panel-3);border:1px solid var(--line);color:var(--text-dim);}
   .pc-badge-team{font-weight:600;}
-  .pc-badge-snap{color:var(--green);border-color:rgba(0,255,156,.3);background:rgba(0,255,156,.06);}
+  .pc-badge-snap{color:var(--green);border-color:rgba(23,194,107,.3);background:rgba(23,194,107,.06);}
   .pc-stat-strip{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:20px;}
   .pc-stat-box{background:var(--panel-2);padding:12px 8px;text-align:center;}
   .pc-stat-label{font-size:9px;color:var(--text-faint2);font-family:'IBM Plex Mono',monospace;letter-spacing:.04em;margin-bottom:6px;}
@@ -314,7 +314,7 @@
   .pc-gamelog td:first-child,.pc-gamelog td:nth-child(2){text-align:left;color:var(--text);}
   .pc-gamelog tr:last-child td{border-bottom:none;}
   .pc-gamelog tr:nth-child(even){background:rgba(255,255,255,.015);}
-  .pc-gamelog tr:hover td{background:rgba(76,141,255,.06);}
+  .pc-gamelog tr:hover td{background:rgba(46,123,255,.06);}
   .pc-def-soft{color:var(--green);font-weight:600;}
   .pc-def-tough{color:var(--red);font-weight:600;}
   .pc-td-cell{color:var(--amber);font-weight:600;}
@@ -337,7 +337,7 @@
   .proj-score-pair{font-family:'IBM Plex Mono',monospace;font-size:34px;font-weight:700;letter-spacing:-.01em;}
   .proj-score-away{color:var(--text-dim);}
   .proj-score-dash{color:var(--text-faint);margin:0 8px;}
-  .proj-score-home{color:var(--blue);text-shadow:0 0 16px rgba(76,141,255,.4);}
+  .proj-score-home{color:var(--blue);text-shadow:0 0 16px rgba(46,123,255,.4);}
   .proj-matchup-title{font-size:10px;color:var(--text-faint);font-family:'IBM Plex Mono',monospace;letter-spacing:.08em;margin-top:5px;}
 
   .proj-stats-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:22px;}
@@ -546,7 +546,7 @@
     <!-- ---- #2 SPOT hits & misses by week (data/td_tracker.js) ---- -->
     <div class="section-head">
       <div class="section-title">
-        <span class="section-bar" style="background:#b980ff;box-shadow:0 0 10px rgba(186,128,255,.6)"></span>
+        <span class="section-bar" style="background:#5BA4FF;box-shadow:0 0 10px rgba(91,164,255,.6)"></span>
         <span class="section-label">#2 SPOT RESULTS &mdash; HITS &amp; MISSES</span>
       </div>
     </div>
@@ -592,7 +592,7 @@
     <!-- ---- Model results: auto-graded every run by scripts/track_td_results.py ---- -->
     <div class="section-head">
       <div class="section-title">
-        <span class="section-bar" style="background:#b980ff;box-shadow:0 0 10px rgba(186,128,255,.6)"></span>
+        <span class="section-bar" style="background:#5BA4FF;box-shadow:0 0 10px rgba(91,164,255,.6)"></span>
         <span class="section-label">MODEL RESULTS &mdash; #2 SPOT TD PLAYS</span>
       </div>
     </div>
@@ -802,7 +802,7 @@
     PHI:'#004C54', PIT:'#FFB612', SF:'#AA0000', SEA:'#69BE28', TB:'#D50A0A',
     TEN:'#4B92DB', WAS:'#FFB612',
   };
-  function teamColor(t){ return TEAM_COLOR[t] || '#3E7BFA'; }
+  function teamColor(t){ return TEAM_COLOR[t] || '#2E7BFF'; }
 
   function fmtPct(x){ return x==null ? '\u2014' : (x*100).toFixed(0)+'%'; }
   function fmtSigned(x){ return x==null ? '\u2014' : (x>=0?'+':'')+(x*100).toFixed(1)+'%'; }
@@ -913,7 +913,7 @@
     const qualifying = games.filter(g => Math.abs(g.edges.spread_edge) >= 1.5).length;
     document.getElementById('lines-stats').innerHTML = [
       ['GAMES PRICED', games.length],
-      ['QUALIFYING EDGES', qualifying, 'color:var(--green);text-shadow:0 0 14px rgba(0,255,156,.5)'],
+      ['QUALIFYING EDGES', qualifying, 'color:var(--green);text-shadow:0 0 14px rgba(23,194,107,.5)'],
       ['MARGIN MODEL MAE', '10.27', null, 'baseline 11.30'],
       ['TOTAL MODEL MAE', '9.78', null, 'market-alone 9.77'],
       ['TRAINING GAMES', linesData.model_notes.training_games.toLocaleString()],
@@ -1230,6 +1230,10 @@
     // "#2 option" spot -- scripts/role_spot.py. Older data files have no
     // role_spot field, so guard every read.
     const isSpot = p => !!(p.role_spot && p.role_spot.flag);
+    // EDGE = #2 SPOT with raw edge -5% to 0% or +3% to +6% -- the edge-split
+    // test group (same ranges as scripts/track_td_results.py).
+    const isEdgeRange = e => e!=null && ((e >= -0.05 && e < 0) || (e >= 0.03 && e < 0.06));
+    const isEdge = p => isSpot(p) && !!p.market && isEdgeRange(p.market.edge);
     const spots = players.filter(isSpot);
     let avgEdgeTop10 = null;
     if(priced.length){
@@ -1245,13 +1249,13 @@
         const s = T.statuses.spot;
         const units = (s.units>=0?'+':'') + s.units.toFixed(1) + 'u';
         const roi = s.roi==null ? '' : ' · ' + (s.roi>=0?'+':'') + (s.roi*100).toFixed(1) + '% ROI';
-        const c = s.units>=0 ? 'color:var(--green);text-shadow:0 0 14px rgba(0,255,156,.5)' : 'color:var(--red)';
+        const c = s.units>=0 ? 'color:var(--green);text-shadow:0 0 14px rgba(23,194,107,.5)' : 'color:var(--red)';
         return [['#2 SPOT ' + T.season, units, c, `${s.wins}–${s.losses}${roi}`]];
       })(),
-      ['#2 SPOTS THIS WEEK', spots.length, 'color:#c9a2ff;text-shadow:0 0 14px rgba(186,128,255,.5)', spots.filter(p=>p.market).length + ' with a live price'],
-      ['PLAYERS PRICED', players.length],
-      ['QUALIFYING (A/B)', qualifying.length, 'color:var(--green);text-shadow:0 0 14px rgba(0,255,156,.5)', 'blueprint screen'],
-      ['AVG EDGE (TOP 10)', avgEdgeTop10!=null?fmtSigned(avgEdgeTop10):'\u2014', 'color:var(--blue);text-shadow:0 0 14px rgba(76,141,255,.5)'],
+      ['#2 SPOTS THIS WEEK', spots.length, 'color:#8CC0FF;text-shadow:0 0 14px rgba(91,164,255,.5)', spots.filter(p=>p.market).length + ' with a live price'],
+      ['EDGE PLAYS THIS WEEK', players.filter(isEdge).length, 'color:var(--amber);text-shadow:0 0 14px rgba(224,180,74,.45)', '#2 SPOT + edge −5–0% or +3–6%'],
+      ['QUALIFYING (A/B)', qualifying.length, 'color:var(--green);text-shadow:0 0 14px rgba(23,194,107,.5)', 'blueprint screen'],
+      ['AVG EDGE (TOP 10)', avgEdgeTop10!=null?fmtSigned(avgEdgeTop10):'\u2014', 'color:var(--blue);text-shadow:0 0 14px rgba(46,123,255,.5)'],
       ['LIVE PRICES', priced.length + ' / ' + players.length],
     ].map(([label,val,style,sub]) => `
       <div class="stat-box">
@@ -1261,7 +1265,7 @@
       </div>`).join('');
 
     let posFilter = 'ALL';
-    const positions = ['ALL','#2 SPOT','QB','RB','WR','TE'];
+    const positions = ['ALL','#2 SPOT','EDGE','QB','RB','WR','TE'];
     function renderFilters(){
       const el = document.getElementById('pos-filters');
       el.innerHTML = positions.map(p => `<button class="filter-btn ${p===posFilter?'active':''}" data-pos="${p}">${p}</button>`).join('');
@@ -1271,7 +1275,7 @@
     }
     function renderProps(){
       renderFilters();
-      const rows = players.filter(p => posFilter==='ALL' || (posFilter==='#2 SPOT' ? isSpot(p) : p.position===posFilter))
+      const rows = players.filter(p => posFilter==='ALL' || (posFilter==='#2 SPOT' ? isSpot(p) : posFilter==='EDGE' ? isEdge(p) : p.position===posFilter))
         .sort((a,b) => {
           // #2 SPOT plays first -- the only TD status with a leak-free,
           // every-season-positive backtest (see scripts/role_spot.py).
@@ -1342,7 +1346,7 @@
           if(rs.team_spread!=null && rs.team_spread <= -7) why.push(`${Math.abs(rs.team_spread)}-pt underdog`);
           const tip = `#2 SPOT: #${rs.role_rank} option on his team by touches over his last 4 games (${rs.l4_touches} touches), ${why.join(' and ')}. Backtest 2024-26: 109-228, +28.5% ROI, positive every season (scripts/backtest_td_clean.py). Expect less going forward -- small stakes.`;
           const e = p.market ? p.market.edge : null;
-          const focus = e!=null && ((e >= -0.05 && e < 0) || (e >= 0.03 && e < 0.06));   // same ranges as scripts/track_td_results.py
+          const focus = isEdgeRange(e);   // same ranges as scripts/track_td_results.py
           const spotPill = `<span class="status-pill status-spot" title="${tip}">#2 SPOT</span>` +
             (focus ? `<span class="edge-star" title="Raw edge in the -5% to 0% or +3% to +6% range -- the edge-split test group (see Tracker tab)">EDGE</span>` : '');
           statusHTML = statusHTML.includes('status-none') ? spotPill : `<span class="status-stack">${spotPill}${statusHTML}</span>`;
@@ -1411,8 +1415,8 @@
     const topProj = projected.length ? Math.max(...projected.map(p => p.proj_fantasy_pts)) : null;
     document.getElementById('fantasy-stats').innerHTML = [
       ['PLAYERS LISTED', fplayers.length],
-      ['WITH A PROJECTION', projected.length, 'color:var(--blue);text-shadow:0 0 14px rgba(76,141,255,.5)', 'needs 1+ prior game'],
-      ['TOP PROJECTION', topProj!=null?topProj.toFixed(1):'\u2014', 'color:var(--green);text-shadow:0 0 14px rgba(0,255,156,.5)'],
+      ['WITH A PROJECTION', projected.length, 'color:var(--blue);text-shadow:0 0 14px rgba(46,123,255,.5)', 'needs 1+ prior game'],
+      ['TOP PROJECTION', topProj!=null?topProj.toFixed(1):'\u2014', 'color:var(--green);text-shadow:0 0 14px rgba(23,194,107,.5)'],
       ['SEASON', fantasyData.season],
     ].map(([label,val,style,sub]) => `
       <div class="stat-box">
@@ -1479,10 +1483,10 @@
 
     function pctlColor(pctl){
       if(pctl==null) return {bg:'var(--panel-3)', fg:'var(--text-dim)', border:'var(--line)'};
-      if(pctl>=90) return {bg:'rgba(0,255,156,.12)', fg:'var(--green)', border:'rgba(0,255,156,.35)'};
-      if(pctl>=70) return {bg:'rgba(76,141,255,.12)', fg:'var(--blue)', border:'rgba(76,141,255,.35)'};
+      if(pctl>=90) return {bg:'rgba(23,194,107,.12)', fg:'var(--green)', border:'rgba(23,194,107,.35)'};
+      if(pctl>=70) return {bg:'rgba(46,123,255,.12)', fg:'var(--blue)', border:'rgba(46,123,255,.35)'};
       if(pctl>=40) return {bg:'var(--panel-3)', fg:'var(--text-dim)', border:'var(--line)'};
-      return {bg:'rgba(255,90,90,.1)', fg:'var(--red)', border:'rgba(255,90,90,.3)'};
+      return {bg:'rgba(255,82,82,.1)', fg:'var(--red)', border:'rgba(255,82,82,.3)'};
     }
 
     function openPlayerCard(p){
@@ -1724,7 +1728,7 @@
       ['ROI', pct(S.roi), `color:${col(S.roi)}`],
       ['BETS', S.bets],
       ['THROUGH', T.through_week!=null ? 'WK ' + T.through_week : '—', null, String(T.season)],
-      ['THIS WEEK', T.open_spots.length, 'color:#c9a2ff', 'open plays'],
+      ['THIS WEEK', T.open_spots.length, 'color:#8CC0FF', 'open plays'],
     ].map(([label,val,style,sub]) => `
       <div class="stat-box">
         <div class="stat-label mono">${label}</div>
@@ -1744,14 +1748,14 @@
       const x = i => padL + step * (i + 0.5);
       const ticks = [lo, 0, hi].filter((v,i,a) => a.indexOf(v) === i);
       let svg = `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Running units by week">`;
-      ticks.forEach(t => { svg += `<line x1="${padL}" x2="${w-padR}" y1="${y(t)}" y2="${y(t)}" stroke="${t===0?'#3a3f4b':'#22262f'}" stroke-dasharray="${t===0?'':'3 4'}"/><text x="${padL-6}" y="${y(t)+3}" text-anchor="end" font-size="9" fill="#6b7280" font-family="IBM Plex Mono,monospace">${t>0?'+':''}${t.toFixed(0)}</text>`; });
+      ticks.forEach(t => { svg += `<line x1="${padL}" x2="${w-padR}" y1="${y(t)}" y2="${y(t)}" stroke="${t===0?'#2A3543':'#1A222E'}" stroke-dasharray="${t===0?'':'3 4'}"/><text x="${padL-6}" y="${y(t)+3}" text-anchor="end" font-size="9" fill="#61707F" font-family="IBM Plex Mono,monospace">${t>0?'+':''}${t.toFixed(0)}</text>`; });
       W.forEach((d,i) => {
         const top = Math.min(y(0), y(d.units)), bh = Math.max(1, Math.abs(y(d.units) - y(0)));
-        svg += `<rect x="${x(i)-step*0.28}" y="${top}" width="${step*0.56}" height="${bh}" rx="2" fill="${d.units>=0?'rgba(0,255,156,.35)':'rgba(255,51,85,.4)'}"><title>Week ${d.week}: ${d.wins}-${d.losses}, ${u(d.units)}</title></rect>`;
-        svg += `<text x="${x(i)}" y="${h-8}" text-anchor="middle" font-size="9" fill="#6b7280" font-family="IBM Plex Mono,monospace">${d.week}</text>`;
+        svg += `<rect x="${x(i)-step*0.28}" y="${top}" width="${step*0.56}" height="${bh}" rx="2" fill="${d.units>=0?'rgba(23,194,107,.35)':'rgba(255,82,82,.4)'}"><title>Week ${d.week}: ${d.wins}-${d.losses}, ${u(d.units)}</title></rect>`;
+        svg += `<text x="${x(i)}" y="${h-8}" text-anchor="middle" font-size="9" fill="#61707F" font-family="IBM Plex Mono,monospace">${d.week}</text>`;
       });
-      svg += `<polyline fill="none" stroke="#b980ff" stroke-width="2.2" stroke-linejoin="round" points="${W.map((d,i)=>`${x(i)},${y(d.running)}`).join(' ')}"/>`;
-      W.forEach((d,i) => { svg += `<circle cx="${x(i)}" cy="${y(d.running)}" r="3" fill="#b980ff"><title>Week ${d.week}: running ${u(d.running)}</title></circle>`; });
+      svg += `<polyline fill="none" stroke="#5BA4FF" stroke-width="2.2" stroke-linejoin="round" points="${W.map((d,i)=>`${x(i)},${y(d.running)}`).join(' ')}"/>`;
+      W.forEach((d,i) => { svg += `<circle cx="${x(i)}" cy="${y(d.running)}" r="3" fill="#5BA4FF"><title>Week ${d.week}: running ${u(d.running)}</title></circle>`; });
       chart.innerHTML = svg + '</svg>';
       document.getElementById('mr-chart-sub').textContent = '· bars = that week, line = season total';
     } else {
@@ -1891,7 +1895,7 @@
         ['RECORD', `${wins}-${losses}${pushes ? '-' + pushes : ''}`],
         ['PENDING', pending],
         ['TOTAL STAKED', `$${totalStaked.toFixed(2)}`],
-        ['PROFIT / LOSS', fmtMoney(totalProfit), totalProfit > 0 ? 'color:var(--green);text-shadow:0 0 14px rgba(0,255,156,.5)' : totalProfit < 0 ? 'color:var(--red)' : ''],
+        ['PROFIT / LOSS', fmtMoney(totalProfit), totalProfit > 0 ? 'color:var(--green);text-shadow:0 0 14px rgba(23,194,107,.5)' : totalProfit < 0 ? 'color:var(--red)' : ''],
         ['ROI', roi != null ? `${roi >= 0 ? '+' : ''}${roi.toFixed(1)}%` : '\u2014', roi > 0 ? 'color:var(--green)' : roi < 0 ? 'color:var(--red)' : ''],
         ['TOTAL BETS', bets.length],
       ].map(([label, val, style]) => `

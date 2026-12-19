@@ -54,6 +54,50 @@ EDGE_SPLIT_SEASON = 2026
 EDGE_SPLIT_START_WEEK = 15
 
 
+# Spot breakdowns (added Dec 19, 2026): the season's #2 SPOT record split
+# by each dimension, so the dashboard can show which kinds of #2 SPOT plays
+# have made the most money and attach the matching records to this week's
+# open plays. Buckets are descriptive only -- they slice the same sample,
+# so a hot bucket is a lead, not a proven sub-edge.
+PRICE_BANDS = [(None, 200, "Under +200"), (200, 300, "+200 to +299"), (300, 400, "+300 to +399"),
+               (400, 600, "+400 to +599"), (600, None, "+600 or longer")]
+EDGE_BANDS = [(None, -0.05, "Edge below -5%"), (-0.05, 0.0, "Edge -5% to 0%"), (0.0, 0.03, "Edge 0% to +3%"),
+              (0.03, 0.06, "Edge +3% to +6%"), (0.06, None, "Edge +6% or more")]
+
+
+def _band(x, bands):
+    if x is None or pd.isna(x):
+        return None
+    for lo, hi, label in bands:
+        if (lo is None or x >= lo) and (hi is None or x < hi):
+            return label
+    return None
+
+
+def spot_dims(position, price, role_rank, game_total, team_spread, edge) -> dict:
+    """Which bucket a #2 SPOT play falls in, for each breakdown dimension."""
+    low = pd.notna(game_total) and float(game_total) <= role_spot.MAX_GAME_TOTAL
+    dog = pd.notna(team_spread) and float(team_spread) <= -role_spot.MIN_DOG_POINTS
+    ctx = "Low total + big dog" if (low and dog) else "Low total" if low else "Big underdog" if dog else None
+    return {
+        "position": position if position in ("RB", "WR", "TE", "QB") else None,
+        "price": _band(price, PRICE_BANDS),
+        "rank": None if role_rank is None or pd.isna(role_rank) else f"#{int(role_rank)} option",
+        "context": ctx,
+        "edge": _band(edge, EDGE_BANDS),
+    }
+
+
+DIM_LABELS = {"position": "Position", "price": "Price", "rank": "Role", "context": "Game", "edge": "Model edge"}
+DIM_ORDER = {
+    "position": ["RB", "WR", "TE", "QB"],
+    "price": [b[2] for b in PRICE_BANDS],
+    "rank": ["#2 option", "#3 option"],
+    "context": ["Low total", "Big underdog", "Low total + big dog"],
+    "edge": [b[2] for b in EDGE_BANDS],
+}
+
+
 def in_edge_focus(edge) -> bool:
     if edge is None or pd.isna(edge):
         return False
@@ -166,6 +210,20 @@ def main():
              "found": _record(S[~S["focus"] & ~live]), "test": _record(S[~S["focus"] & live])},
         ],
     }
+    dims = [spot_dims(r["position"], r["price"], r.get("role_rank"), r.get("game_total"),
+                      r.get("team_spread"), r.get("edge")) for _, r in S.iterrows()]
+    for k in DIM_LABELS:
+        S[f"dim_{k}"] = [d[k] for d in dims]
+    breakdowns = []
+    for k, label in DIM_LABELS.items():
+        rows = []
+        for b in DIM_ORDER[k]:
+            rec = _record(S[S[f"dim_{k}"] == b])
+            if rec["bets"]:
+                rows.append({"bucket": b, **rec})
+        breakdowns.append({"dim": k, "label": label, "rows": rows})
+    lookup = {(k, row["bucket"]): row for bd in breakdowns for k in [bd["dim"]] for row in bd["rows"]}
+
     weeks = []
     running = 0.0
     for wk, d in S.groupby("week"):
@@ -190,10 +248,17 @@ def main():
             rs = p.get("role_spot") or {}
             if rs.get("flag"):
                 m = p.get("market") or {}
+                d = spot_dims(p["position"], m.get("anytime_td_price"), rs.get("role_rank"),
+                              rs.get("game_total"), rs.get("team_spread"), m.get("edge"))
+                spot_records = [{"dim": k, "label": DIM_LABELS[k], "bucket": d[k], **lookup[(k, d[k])]}
+                                for k in DIM_LABELS if (k, d[k]) in lookup]
                 open_spots.append({"week": cur_board.get("week"), "player": p["player_name"], "position": p["position"],
                                    "team": p["team"], "opponent": p["opponent"],
                                    "price": m.get("anytime_td_price"), "role_rank": rs.get("role_rank"),
-                                   "edge": m.get("edge"), "focus": in_edge_focus(m.get("edge"))})
+                                   "game_total": rs.get("game_total"), "team_spread": rs.get("team_spread"),
+                                   "model_prob": (p.get("model") or {}).get("anytime_td_prob"),
+                                   "edge": m.get("edge"), "focus": in_edge_focus(m.get("edge")),
+                                   "spot_records": spot_records})
 
     out = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
@@ -207,6 +272,7 @@ def main():
         "spot_weeks": weeks,
         "edge_split": edge_split,
         "spot_picks": picks,
+        "spot_breakdowns": breakdowns,
         "open_spots": open_spots,
         "notes": "1 unit flat at the last price logged before kickoff (best book). Inactive players void; "
                  "players who suited up but never touched the ball count as losses. Weeks marked backfilled "

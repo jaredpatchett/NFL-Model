@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-19T19:52:02.632712+00:00",
+  "generated_at": "2026-12-22T19:44:25.627008+00:00",
   "season": 2026,
   "through_week": 15,
   "statuses": {
     "spot": {
-      "bets": 221,
-      "wins": 65,
-      "losses": 156,
-      "units": 57.6,
-      "roi": 0.2606
+      "bets": 240,
+      "wins": 66,
+      "losses": 174,
+      "units": 42.45,
+      "roi": 0.1769
     },
     "official": {
-      "bets": 40,
-      "wins": 19,
+      "bets": 41,
+      "wins": 20,
       "losses": 21,
-      "units": -0.55,
-      "roi": -0.0136
+      "units": -0.1,
+      "roi": -0.0025
     },
     "degen": {
-      "bets": 78,
-      "wins": 27,
-      "losses": 51,
-      "units": -21.67,
-      "roi": -0.2778
+      "bets": 82,
+      "wins": 29,
+      "losses": 53,
+      "units": -21.56,
+      "roi": -0.2629
     }
   },
   "spot_weeks": [
@@ -168,12 +168,12 @@
     },
     {
       "week": 15,
-      "bets": 2,
-      "wins": 0,
-      "losses": 2,
-      "units": -2.0,
-      "roi": -1.0,
-      "running": 57.6,
+      "bets": 21,
+      "wins": 1,
+      "losses": 20,
+      "units": -17.15,
+      "roi": -0.8167,
+      "running": 42.45,
       "backfilled": false
     }
   ],
@@ -192,11 +192,11 @@
           "roi": 0.7773
         },
         "test": {
-          "bets": 0,
-          "wins": 0,
-          "losses": 0,
-          "units": 0.0,
-          "roi": null
+          "bets": 3,
+          "wins": 1,
+          "losses": 2,
+          "units": 0.85,
+          "roi": 0.2833
         }
       },
       {
@@ -210,16 +210,58 @@
           "roi": -0.1295
         },
         "test": {
-          "bets": 2,
+          "bets": 18,
           "wins": 0,
-          "losses": 2,
-          "units": -2.0,
+          "losses": 18,
+          "units": -18.0,
           "roi": -1.0
         }
       }
     ]
   },
   "spot_picks": [
+    {
+      "week": 15,
+      "player": "DeVonta Smith",
+      "position": "WR",
+      "team": "PHI",
+      "opponent": "SEA",
+      "price": 285,
+      "result": "W",
+      "units": 2.85,
+      "role_rank": 2,
+      "backfilled": false,
+      "edge": -0.0004,
+      "focus": true
+    },
+    {
+      "week": 15,
+      "player": "Brock Bowers",
+      "position": "TE",
+      "team": "LV",
+      "opponent": "DEN",
+      "price": 155,
+      "result": "L",
+      "units": -1.0,
+      "role_rank": 3,
+      "backfilled": false,
+      "edge": -0.1286,
+      "focus": false
+    },
+    {
+      "week": 15,
+      "player": "Nico Collins",
+      "position": "WR",
+      "team": "HOU",
+      "opponent": "JAX",
+      "price": 160,
+      "result": "L",
+      "units": -1.0,
+      "role_rank": 3,
+      "backfilled": false,
+      "edge": -0.1045,
+      "focus": false
+    },
     {
       "week": 15,
       "player": "Ladd McConkey",
@@ -236,6 +278,132 @@
     },
     {
       "week": 15,
+      "player": "Zay Flowers",
+      "position": "WR",
+      "team": "BAL",
+      "opponent": "PIT",
+      "price": 200,
+      "result": "L",
+      "units": -1.0,
+      "role_rank": 3,
+      "backfilled": false,
+      "edge": -0.058,
+      "focus": false
+    },
+    {
+      "week": 15,
+      "player": "Travis Kelce",
+      "position": "TE",
+      "team": "KC",
+      "opponent": "NE",
+      "price": 220,
+      "result": "L",
+      "units": -1.0,
+      "role_rank": 3,
+      "backfilled": false,
+      "edge": 0.0279,
+      "focus": false
+    },
+    {
+      "week": 15,
+      "player": "DK Metcalf",
+      "position": "WR",
+      "team": "PIT",
+      "opponent": "BAL",
+      "price": 275,
+      "result": "L",
+      "units": -1.0,
+      "role_rank": 3,
+      "backfilled": false,
+      "edge": 0.0045,
+      "focus": false
+    },
+    {
+      "week": 15,
+      "player": "Parker Washington",
+      "position": "WR",
+      "team": "JAX",
+      "opponent": "HOU",
+      "price": 300,
+      "result": "L",
+      "units": -1.0,
+      "role_rank": 2,
+      "backfilled": false,
+      "edge": 0.0129,
+      "focus": false
+    },
+    {
+      "week": 15,
+      "player": "Rico Dowdle",
+      "position": "RB",
+      "team": "PIT",
+      "opponent": "BAL",
+      "price": 320,
+      "result": "L",
+      "units": -1.0,
+      "role_rank": 2,
+      "backfilled": false,
+      "edge": -0.0528,
+      "focus": false
+    },
+    {
+      "week": 15,
+      "player": "Justice Hill",
+      "position": "RB",
+      "team": "BAL",
+      "opponent": "PIT",
+      "price": 380,
+      "result": "L",
+      "units": -1.0,
+      "role_rank": 2,
+      "backfilled": false,
+      "edge": 0.0196,
+      "focus": false
+    },
+    {
+      "week": 15,
+      "player": "Jawhar Jordan",
+      "position": "RB",
+      "team": "HOU",
+      "opponent": "JAX",
+      "price": 390,
+      "result": "L",
+      "units": -1.0,
+      "role_rank": 2,
+      "backfilled": false,
+      "edge": -0.0646,
+      "focus": false
+    },
+    {
+      "week": 15,
+      "player": "Jakobi Meyers",
+      "position": "WR",
+      "team": "JAX",
+      "opponent": "HOU",
+      "price": 400,
+      "result": "L",
+      "units": -1.0,
+      "role_rank": 2,
+      "backfilled": false,
+      "edge": 0.0794,
+      "focus": false
+    },
+    {
+      "week": 15,
+      "player": "Emanuel Wilson",
+      "position": "RB",
+      "team": "SEA",
+      "opponent": "PHI",
+      "price": 440,
+      "result": "L",
+      "units": -1.0,
+      "role_rank": 2,
+      "backfilled": false,
+      "edge": 0.0977,
+      "focus": false
+    },
+    {
+      "week": 15,
       "player": "Justin Herbert",
       "position": "QB",
       "team": "LAC",
@@ -246,6 +414,104 @@
       "role_rank": 3,
       "backfilled": false,
       "edge": 0.0263,
+      "focus": false
+    },
+    {
+      "week": 15,
+      "player": "Mike Washington Jr.",
+      "position": "RB",
+      "team": "LV",
+      "opponent": "DEN",
+      "price": 500,
+      "result": "L",
+      "units": -1.0,
+      "role_rank": 2,
+      "backfilled": false,
+      "edge": -0.016,
+      "focus": true
+    },
+    {
+      "week": 15,
+      "player": "Emmett Johnson",
+      "position": "RB",
+      "team": "KC",
+      "opponent": "NE",
+      "price": 500,
+      "result": "L",
+      "units": -1.0,
+      "role_rank": 2,
+      "backfilled": false,
+      "edge": 0.1811,
+      "focus": false
+    },
+    {
+      "week": 15,
+      "player": "Corey Kiner",
+      "position": "RB",
+      "team": "NE",
+      "opponent": "KC",
+      "price": 550,
+      "result": "L",
+      "units": -1.0,
+      "role_rank": 2,
+      "backfilled": false,
+      "edge": -0.0658,
+      "focus": false
+    },
+    {
+      "week": 15,
+      "player": "Mack Hollins",
+      "position": "WR",
+      "team": "NE",
+      "opponent": "KC",
+      "price": 600,
+      "result": "L",
+      "units": -1.0,
+      "role_rank": 3,
+      "backfilled": false,
+      "edge": 0.0175,
+      "focus": false
+    },
+    {
+      "week": 15,
+      "player": "Josh Cameron",
+      "position": "WR",
+      "team": "JAX",
+      "opponent": "HOU",
+      "price": 1050,
+      "result": "L",
+      "units": -1.0,
+      "role_rank": 3,
+      "backfilled": false,
+      "edge": 0.0734,
+      "focus": false
+    },
+    {
+      "week": 15,
+      "player": "Tank Bigsby",
+      "position": "RB",
+      "team": "PHI",
+      "opponent": "SEA",
+      "price": 1200,
+      "result": "L",
+      "units": -1.0,
+      "role_rank": 3,
+      "backfilled": false,
+      "edge": 0.0505,
+      "focus": true
+    },
+    {
+      "week": 15,
+      "player": "Chris Rodriguez Jr.",
+      "position": "RB",
+      "team": "JAX",
+      "opponent": "HOU",
+      "price": 2200,
+      "result": "L",
+      "units": -1.0,
+      "role_rank": 3,
+      "backfilled": false,
+      "edge": 0.1424,
       "focus": false
     },
     {
@@ -3322,27 +3588,27 @@
       "rows": [
         {
           "bucket": "RB",
-          "bets": 77,
+          "bets": 86,
           "wins": 21,
-          "losses": 56,
-          "units": 35.15,
-          "roi": 0.4565
+          "losses": 65,
+          "units": 26.15,
+          "roi": 0.3041
         },
         {
           "bucket": "WR",
-          "bets": 101,
-          "wins": 31,
-          "losses": 70,
-          "units": 16.95,
-          "roi": 0.1678
+          "bets": 109,
+          "wins": 32,
+          "losses": 77,
+          "units": 12.8,
+          "roi": 0.1174
         },
         {
           "bucket": "TE",
-          "bets": 31,
+          "bets": 33,
           "wins": 10,
-          "losses": 21,
-          "units": 3.1,
-          "roi": 0.1001
+          "losses": 23,
+          "units": 1.1,
+          "roi": 0.0334
         },
         {
           "bucket": "QB",
@@ -3360,43 +3626,43 @@
       "rows": [
         {
           "bucket": "Under +200",
-          "bets": 40,
+          "bets": 42,
           "wins": 19,
-          "losses": 21,
-          "units": 8.35,
-          "roi": 0.2088
+          "losses": 23,
+          "units": 6.35,
+          "roi": 0.1512
         },
         {
           "bucket": "+200 to +299",
-          "bets": 49,
-          "wins": 15,
-          "losses": 34,
-          "units": 1.6,
-          "roi": 0.0327
+          "bets": 53,
+          "wins": 16,
+          "losses": 37,
+          "units": 1.45,
+          "roi": 0.0274
         },
         {
           "bucket": "+300 to +399",
-          "bets": 56,
+          "bets": 60,
           "wins": 12,
-          "losses": 44,
-          "units": -5.45,
-          "roi": -0.0973
+          "losses": 48,
+          "units": -9.45,
+          "roi": -0.1575
         },
         {
           "bucket": "+400 to +599",
-          "bets": 50,
+          "bets": 55,
           "wins": 14,
-          "losses": 36,
-          "units": 28.35,
-          "roi": 0.567
+          "losses": 41,
+          "units": 23.35,
+          "roi": 0.4245
         },
         {
           "bucket": "+600 or longer",
-          "bets": 26,
+          "bets": 30,
           "wins": 5,
-          "losses": 21,
-          "units": 24.75,
-          "roi": 0.9519
+          "losses": 25,
+          "units": 20.75,
+          "roi": 0.6917
         }
       ]
     },
@@ -3406,19 +3672,19 @@
       "rows": [
         {
           "bucket": "#2 option",
-          "bets": 111,
-          "wins": 34,
-          "losses": 77,
-          "units": 13.9,
-          "roi": 0.1252
+          "bets": 121,
+          "wins": 35,
+          "losses": 86,
+          "units": 7.75,
+          "roi": 0.0641
         },
         {
           "bucket": "#3 option",
-          "bets": 110,
+          "bets": 119,
           "wins": 31,
-          "losses": 79,
-          "units": 43.7,
-          "roi": 0.3973
+          "losses": 88,
+          "units": 34.7,
+          "roi": 0.2916
         }
       ]
     },
@@ -3428,11 +3694,11 @@
       "rows": [
         {
           "bucket": "Low total",
-          "bets": 134,
+          "bets": 147,
           "wins": 37,
-          "losses": 97,
-          "units": 26.85,
-          "roi": 0.2004
+          "losses": 110,
+          "units": 13.85,
+          "roi": 0.0942
         },
         {
           "bucket": "Big underdog",
@@ -3444,11 +3710,11 @@
         },
         {
           "bucket": "Low total + big dog",
-          "bets": 17,
-          "wins": 7,
-          "losses": 10,
-          "units": 18.9,
-          "roi": 1.1118
+          "bets": 21,
+          "wins": 8,
+          "losses": 13,
+          "units": 18.75,
+          "roi": 0.8929
         }
       ]
     },
@@ -3458,59 +3724,59 @@
       "rows": [
         {
           "bucket": "Edge below -5%",
-          "bets": 62,
+          "bets": 68,
           "wins": 19,
-          "losses": 43,
-          "units": -6.45,
-          "roi": -0.104
+          "losses": 49,
+          "units": -12.45,
+          "roi": -0.1831
         },
         {
           "bucket": "Edge -5% to 0%",
-          "bets": 70,
-          "wins": 26,
-          "losses": 44,
-          "units": 34.8,
-          "roi": 0.4971
+          "bets": 72,
+          "wins": 27,
+          "losses": 45,
+          "units": 36.65,
+          "roi": 0.509
         },
         {
           "bucket": "Edge 0% to +3%",
-          "bets": 51,
+          "bets": 56,
           "wins": 7,
-          "losses": 44,
-          "units": -15.3,
-          "roi": -0.3
+          "losses": 49,
+          "units": -20.3,
+          "roi": -0.3625
         },
         {
           "bucket": "Edge +3% to +6%",
-          "bets": 27,
+          "bets": 28,
           "wins": 10,
-          "losses": 17,
-          "units": 40.6,
-          "roi": 1.5037
+          "losses": 18,
+          "units": 39.6,
+          "roi": 1.4143
         },
         {
           "bucket": "Edge +6% or more",
-          "bets": 11,
+          "bets": 16,
           "wins": 3,
-          "losses": 8,
-          "units": 3.95,
-          "roi": 0.3591
+          "losses": 13,
+          "units": -1.05,
+          "roi": -0.0656
         }
       ]
     }
   ],
   "open_spots": [
     {
-      "week": 15,
+      "week": 16,
       "player": "J.Smith-Njigba",
       "position": "WR",
       "team": "SEA",
-      "opponent": "PHI",
+      "opponent": "LA",
       "price": null,
       "role_rank": 3,
-      "game_total": 39.5,
-      "team_spread": 11.5,
-      "model_prob": 0.5087,
+      "game_total": 40.5,
+      "team_spread": 3.5,
+      "model_prob": 0.4831,
       "edge": null,
       "focus": false,
       "spot_records": [
@@ -3518,818 +3784,686 @@
           "dim": "position",
           "label": "Position",
           "bucket": "WR",
-          "bets": 101,
-          "wins": 31,
-          "losses": 70,
-          "units": 16.95,
-          "roi": 0.1678
+          "bets": 109,
+          "wins": 32,
+          "losses": 77,
+          "units": 12.8,
+          "roi": 0.1174
         },
         {
           "dim": "rank",
           "label": "Role",
           "bucket": "#3 option",
-          "bets": 110,
+          "bets": 119,
           "wins": 31,
-          "losses": 79,
-          "units": 43.7,
-          "roi": 0.3973
+          "losses": 88,
+          "units": 34.7,
+          "roi": 0.2916
         },
         {
           "dim": "context",
           "label": "Game",
           "bucket": "Low total",
-          "bets": 134,
+          "bets": 147,
           "wins": 37,
-          "losses": 97,
-          "units": 26.85,
-          "roi": 0.2004
+          "losses": 110,
+          "units": 13.85,
+          "roi": 0.0942
         }
       ]
     },
     {
-      "week": 15,
-      "player": "Emmett Johnson",
-      "position": "RB",
-      "team": "KC",
-      "opponent": "NE",
-      "price": 500,
-      "role_rank": 2,
-      "game_total": 37.5,
-      "team_spread": 10.5,
-      "model_prob": 0.3478,
-      "edge": 0.1811,
-      "focus": false,
-      "spot_records": [
-        {
-          "dim": "position",
-          "label": "Position",
-          "bucket": "RB",
-          "bets": 77,
-          "wins": 21,
-          "losses": 56,
-          "units": 35.15,
-          "roi": 0.4565
-        },
-        {
-          "dim": "price",
-          "label": "Price",
-          "bucket": "+400 to +599",
-          "bets": 50,
-          "wins": 14,
-          "losses": 36,
-          "units": 28.35,
-          "roi": 0.567
-        },
-        {
-          "dim": "rank",
-          "label": "Role",
-          "bucket": "#2 option",
-          "bets": 111,
-          "wins": 34,
-          "losses": 77,
-          "units": 13.9,
-          "roi": 0.1252
-        },
-        {
-          "dim": "context",
-          "label": "Game",
-          "bucket": "Low total",
-          "bets": 134,
-          "wins": 37,
-          "losses": 97,
-          "units": 26.85,
-          "roi": 0.2004
-        },
-        {
-          "dim": "edge",
-          "label": "Model edge",
-          "bucket": "Edge +6% or more",
-          "bets": 11,
-          "wins": 3,
-          "losses": 8,
-          "units": 3.95,
-          "roi": 0.3591
-        }
-      ]
-    },
-    {
-      "week": 15,
-      "player": "T.Kelce",
-      "position": "TE",
-      "team": "KC",
-      "opponent": "NE",
-      "price": 220,
-      "role_rank": 3,
-      "game_total": 37.5,
-      "team_spread": 10.5,
-      "model_prob": 0.3404,
-      "edge": 0.0279,
-      "focus": false,
-      "spot_records": [
-        {
-          "dim": "position",
-          "label": "Position",
-          "bucket": "TE",
-          "bets": 31,
-          "wins": 10,
-          "losses": 21,
-          "units": 3.1,
-          "roi": 0.1001
-        },
-        {
-          "dim": "price",
-          "label": "Price",
-          "bucket": "+200 to +299",
-          "bets": 49,
-          "wins": 15,
-          "losses": 34,
-          "units": 1.6,
-          "roi": 0.0327
-        },
-        {
-          "dim": "rank",
-          "label": "Role",
-          "bucket": "#3 option",
-          "bets": 110,
-          "wins": 31,
-          "losses": 79,
-          "units": 43.7,
-          "roi": 0.3973
-        },
-        {
-          "dim": "context",
-          "label": "Game",
-          "bucket": "Low total",
-          "bets": 134,
-          "wins": 37,
-          "losses": 97,
-          "units": 26.85,
-          "roi": 0.2004
-        },
-        {
-          "dim": "edge",
-          "label": "Model edge",
-          "bucket": "Edge 0% to +3%",
-          "bets": 51,
-          "wins": 7,
-          "losses": 44,
-          "units": -15.3,
-          "roi": -0.3
-        }
-      ]
-    },
-    {
-      "week": 15,
-      "player": "E.Wilson",
-      "position": "RB",
-      "team": "SEA",
-      "opponent": "PHI",
-      "price": 440,
-      "role_rank": 2,
-      "game_total": 39.5,
-      "team_spread": 11.5,
-      "model_prob": 0.2828,
-      "edge": 0.0977,
-      "focus": false,
-      "spot_records": [
-        {
-          "dim": "position",
-          "label": "Position",
-          "bucket": "RB",
-          "bets": 77,
-          "wins": 21,
-          "losses": 56,
-          "units": 35.15,
-          "roi": 0.4565
-        },
-        {
-          "dim": "price",
-          "label": "Price",
-          "bucket": "+400 to +599",
-          "bets": 50,
-          "wins": 14,
-          "losses": 36,
-          "units": 28.35,
-          "roi": 0.567
-        },
-        {
-          "dim": "rank",
-          "label": "Role",
-          "bucket": "#2 option",
-          "bets": 111,
-          "wins": 34,
-          "losses": 77,
-          "units": 13.9,
-          "roi": 0.1252
-        },
-        {
-          "dim": "context",
-          "label": "Game",
-          "bucket": "Low total",
-          "bets": 134,
-          "wins": 37,
-          "losses": 97,
-          "units": 26.85,
-          "roi": 0.2004
-        },
-        {
-          "dim": "edge",
-          "label": "Model edge",
-          "bucket": "Edge +6% or more",
-          "bets": 11,
-          "wins": 3,
-          "losses": 8,
-          "units": 3.95,
-          "roi": 0.3591
-        }
-      ]
-    },
-    {
-      "week": 15,
-      "player": "N.Collins",
-      "position": "WR",
-      "team": "HOU",
-      "opponent": "JAX",
-      "price": 160,
-      "role_rank": 3,
-      "game_total": 40.5,
-      "team_spread": 4.5,
-      "model_prob": 0.2801,
-      "edge": -0.1045,
-      "focus": false,
-      "spot_records": [
-        {
-          "dim": "position",
-          "label": "Position",
-          "bucket": "WR",
-          "bets": 101,
-          "wins": 31,
-          "losses": 70,
-          "units": 16.95,
-          "roi": 0.1678
-        },
-        {
-          "dim": "price",
-          "label": "Price",
-          "bucket": "Under +200",
-          "bets": 40,
-          "wins": 19,
-          "losses": 21,
-          "units": 8.35,
-          "roi": 0.2088
-        },
-        {
-          "dim": "rank",
-          "label": "Role",
-          "bucket": "#3 option",
-          "bets": 110,
-          "wins": 31,
-          "losses": 79,
-          "units": 43.7,
-          "roi": 0.3973
-        },
-        {
-          "dim": "context",
-          "label": "Game",
-          "bucket": "Low total",
-          "bets": 134,
-          "wins": 37,
-          "losses": 97,
-          "units": 26.85,
-          "roi": 0.2004
-        },
-        {
-          "dim": "edge",
-          "label": "Model edge",
-          "bucket": "Edge below -5%",
-          "bets": 62,
-          "wins": 19,
-          "losses": 43,
-          "units": -6.45,
-          "roi": -0.104
-        }
-      ]
-    },
-    {
-      "week": 15,
-      "player": "J.Meyers",
-      "position": "WR",
-      "team": "JAX",
-      "opponent": "HOU",
-      "price": 400,
-      "role_rank": 2,
-      "game_total": 40.5,
-      "team_spread": -4.5,
-      "model_prob": 0.2794,
-      "edge": 0.0794,
-      "focus": false,
-      "spot_records": [
-        {
-          "dim": "position",
-          "label": "Position",
-          "bucket": "WR",
-          "bets": 101,
-          "wins": 31,
-          "losses": 70,
-          "units": 16.95,
-          "roi": 0.1678
-        },
-        {
-          "dim": "price",
-          "label": "Price",
-          "bucket": "+400 to +599",
-          "bets": 50,
-          "wins": 14,
-          "losses": 36,
-          "units": 28.35,
-          "roi": 0.567
-        },
-        {
-          "dim": "rank",
-          "label": "Role",
-          "bucket": "#2 option",
-          "bets": 111,
-          "wins": 34,
-          "losses": 77,
-          "units": 13.9,
-          "roi": 0.1252
-        },
-        {
-          "dim": "context",
-          "label": "Game",
-          "bucket": "Low total",
-          "bets": 134,
-          "wins": 37,
-          "losses": 97,
-          "units": 26.85,
-          "roi": 0.2004
-        },
-        {
-          "dim": "edge",
-          "label": "Model edge",
-          "bucket": "Edge +6% or more",
-          "bets": 11,
-          "wins": 3,
-          "losses": 8,
-          "units": 3.95,
-          "roi": 0.3591
-        }
-      ]
-    },
-    {
-      "week": 15,
+      "week": 16,
       "player": "Z.Flowers",
       "position": "WR",
       "team": "BAL",
-      "opponent": "PIT",
-      "price": 200,
+      "opponent": "CLE",
+      "price": 165,
       "role_rank": 3,
-      "game_total": 39.5,
-      "team_spread": -2.5,
-      "model_prob": 0.2753,
-      "edge": -0.058,
-      "focus": false,
-      "spot_records": [
-        {
-          "dim": "position",
-          "label": "Position",
-          "bucket": "WR",
-          "bets": 101,
-          "wins": 31,
-          "losses": 70,
-          "units": 16.95,
-          "roi": 0.1678
-        },
-        {
-          "dim": "price",
-          "label": "Price",
-          "bucket": "+200 to +299",
-          "bets": 49,
-          "wins": 15,
-          "losses": 34,
-          "units": 1.6,
-          "roi": 0.0327
-        },
-        {
-          "dim": "rank",
-          "label": "Role",
-          "bucket": "#3 option",
-          "bets": 110,
-          "wins": 31,
-          "losses": 79,
-          "units": 43.7,
-          "roi": 0.3973
-        },
-        {
-          "dim": "context",
-          "label": "Game",
-          "bucket": "Low total",
-          "bets": 134,
-          "wins": 37,
-          "losses": 97,
-          "units": 26.85,
-          "roi": 0.2004
-        },
-        {
-          "dim": "edge",
-          "label": "Model edge",
-          "bucket": "Edge below -5%",
-          "bets": 62,
-          "wins": 19,
-          "losses": 43,
-          "units": -6.45,
-          "roi": -0.104
-        }
-      ]
-    },
-    {
-      "week": 15,
-      "player": "D.Metcalf",
-      "position": "WR",
-      "team": "PIT",
-      "opponent": "BAL",
-      "price": 275,
-      "role_rank": 3,
-      "game_total": 39.5,
-      "team_spread": 2.5,
-      "model_prob": 0.2711,
-      "edge": 0.0045,
-      "focus": false,
-      "spot_records": [
-        {
-          "dim": "position",
-          "label": "Position",
-          "bucket": "WR",
-          "bets": 101,
-          "wins": 31,
-          "losses": 70,
-          "units": 16.95,
-          "roi": 0.1678
-        },
-        {
-          "dim": "price",
-          "label": "Price",
-          "bucket": "+200 to +299",
-          "bets": 49,
-          "wins": 15,
-          "losses": 34,
-          "units": 1.6,
-          "roi": 0.0327
-        },
-        {
-          "dim": "rank",
-          "label": "Role",
-          "bucket": "#3 option",
-          "bets": 110,
-          "wins": 31,
-          "losses": 79,
-          "units": 43.7,
-          "roi": 0.3973
-        },
-        {
-          "dim": "context",
-          "label": "Game",
-          "bucket": "Low total",
-          "bets": 134,
-          "wins": 37,
-          "losses": 97,
-          "units": 26.85,
-          "roi": 0.2004
-        },
-        {
-          "dim": "edge",
-          "label": "Model edge",
-          "bucket": "Edge 0% to +3%",
-          "bets": 51,
-          "wins": 7,
-          "losses": 44,
-          "units": -15.3,
-          "roi": -0.3
-        }
-      ]
-    },
-    {
-      "week": 15,
-      "player": "L.McConkey",
-      "position": "WR",
-      "team": "LAC",
-      "opponent": "SF",
-      "price": null,
-      "role_rank": 2,
-      "game_total": 50.5,
-      "team_spread": -9.5,
-      "model_prob": 0.2705,
-      "edge": null,
-      "focus": false,
-      "spot_records": [
-        {
-          "dim": "position",
-          "label": "Position",
-          "bucket": "WR",
-          "bets": 101,
-          "wins": 31,
-          "losses": 70,
-          "units": 16.95,
-          "roi": 0.1678
-        },
-        {
-          "dim": "rank",
-          "label": "Role",
-          "bucket": "#2 option",
-          "bets": 111,
-          "wins": 34,
-          "losses": 77,
-          "units": 13.9,
-          "roi": 0.1252
-        },
-        {
-          "dim": "context",
-          "label": "Game",
-          "bucket": "Big underdog",
-          "bets": 70,
-          "wins": 21,
-          "losses": 49,
-          "units": 11.85,
-          "roi": 0.1693
-        }
-      ]
-    },
-    {
-      "week": 15,
-      "player": "B.Bowers",
-      "position": "TE",
-      "team": "LV",
-      "opponent": "DEN",
-      "price": 155,
-      "role_rank": 3,
-      "game_total": 45.5,
-      "team_spread": -7.0,
-      "model_prob": 0.2636,
-      "edge": -0.1286,
-      "focus": false,
-      "spot_records": [
-        {
-          "dim": "position",
-          "label": "Position",
-          "bucket": "TE",
-          "bets": 31,
-          "wins": 10,
-          "losses": 21,
-          "units": 3.1,
-          "roi": 0.1001
-        },
-        {
-          "dim": "price",
-          "label": "Price",
-          "bucket": "Under +200",
-          "bets": 40,
-          "wins": 19,
-          "losses": 21,
-          "units": 8.35,
-          "roi": 0.2088
-        },
-        {
-          "dim": "rank",
-          "label": "Role",
-          "bucket": "#3 option",
-          "bets": 110,
-          "wins": 31,
-          "losses": 79,
-          "units": 43.7,
-          "roi": 0.3973
-        },
-        {
-          "dim": "context",
-          "label": "Game",
-          "bucket": "Big underdog",
-          "bets": 70,
-          "wins": 21,
-          "losses": 49,
-          "units": 11.85,
-          "roi": 0.1693
-        },
-        {
-          "dim": "edge",
-          "label": "Model edge",
-          "bucket": "Edge below -5%",
-          "bets": 62,
-          "wins": 19,
-          "losses": 43,
-          "units": -6.45,
-          "roi": -0.104
-        }
-      ]
-    },
-    {
-      "week": 15,
-      "player": "P.Washington",
-      "position": "WR",
-      "team": "JAX",
-      "opponent": "HOU",
-      "price": 300,
-      "role_rank": 2,
       "game_total": 40.5,
-      "team_spread": -4.5,
-      "model_prob": 0.2629,
-      "edge": 0.0129,
-      "focus": false,
-      "spot_records": [
-        {
-          "dim": "position",
-          "label": "Position",
-          "bucket": "WR",
-          "bets": 101,
-          "wins": 31,
-          "losses": 70,
-          "units": 16.95,
-          "roi": 0.1678
-        },
-        {
-          "dim": "price",
-          "label": "Price",
-          "bucket": "+300 to +399",
-          "bets": 56,
-          "wins": 12,
-          "losses": 44,
-          "units": -5.45,
-          "roi": -0.0973
-        },
-        {
-          "dim": "rank",
-          "label": "Role",
-          "bucket": "#2 option",
-          "bets": 111,
-          "wins": 34,
-          "losses": 77,
-          "units": 13.9,
-          "roi": 0.1252
-        },
-        {
-          "dim": "context",
-          "label": "Game",
-          "bucket": "Low total",
-          "bets": 134,
-          "wins": 37,
-          "losses": 97,
-          "units": 26.85,
-          "roi": 0.2004
-        },
-        {
-          "dim": "edge",
-          "label": "Model edge",
-          "bucket": "Edge 0% to +3%",
-          "bets": 51,
-          "wins": 7,
-          "losses": 44,
-          "units": -15.3,
-          "roi": -0.3
-        }
-      ]
-    },
-    {
-      "week": 15,
-      "player": "D.Smith",
-      "position": "WR",
-      "team": "PHI",
-      "opponent": "SEA",
-      "price": 285,
-      "role_rank": 2,
-      "game_total": 39.5,
-      "team_spread": -11.5,
-      "model_prob": 0.2593,
-      "edge": -0.0004,
+      "team_spread": 3.0,
+      "model_prob": 0.3427,
+      "edge": -0.0347,
       "focus": true,
       "spot_records": [
         {
           "dim": "position",
           "label": "Position",
           "bucket": "WR",
-          "bets": 101,
-          "wins": 31,
-          "losses": 70,
-          "units": 16.95,
-          "roi": 0.1678
+          "bets": 109,
+          "wins": 32,
+          "losses": 77,
+          "units": 12.8,
+          "roi": 0.1174
         },
         {
           "dim": "price",
           "label": "Price",
-          "bucket": "+200 to +299",
-          "bets": 49,
-          "wins": 15,
-          "losses": 34,
-          "units": 1.6,
-          "roi": 0.0327
+          "bucket": "Under +200",
+          "bets": 42,
+          "wins": 19,
+          "losses": 23,
+          "units": 6.35,
+          "roi": 0.1512
         },
         {
           "dim": "rank",
           "label": "Role",
-          "bucket": "#2 option",
-          "bets": 111,
-          "wins": 34,
-          "losses": 77,
-          "units": 13.9,
-          "roi": 0.1252
+          "bucket": "#3 option",
+          "bets": 119,
+          "wins": 31,
+          "losses": 88,
+          "units": 34.7,
+          "roi": 0.2916
         },
         {
           "dim": "context",
           "label": "Game",
-          "bucket": "Low total + big dog",
-          "bets": 17,
-          "wins": 7,
-          "losses": 10,
-          "units": 18.9,
-          "roi": 1.1118
+          "bucket": "Low total",
+          "bets": 147,
+          "wins": 37,
+          "losses": 110,
+          "units": 13.85,
+          "roi": 0.0942
         },
         {
           "dim": "edge",
           "label": "Model edge",
           "bucket": "Edge -5% to 0%",
-          "bets": 70,
-          "wins": 26,
-          "losses": 44,
-          "units": 34.8,
-          "roi": 0.4971
+          "bets": 72,
+          "wins": 27,
+          "losses": 45,
+          "units": 36.65,
+          "roi": 0.509
         }
       ]
     },
     {
-      "week": 15,
-      "player": "J.Hill",
+      "week": 16,
+      "player": "B.Hall",
       "position": "RB",
-      "team": "BAL",
-      "opponent": "PIT",
-      "price": 380,
+      "team": "NYJ",
+      "opponent": "NE",
+      "price": 120,
       "role_rank": 2,
-      "game_total": 39.5,
-      "team_spread": -2.5,
-      "model_prob": 0.2279,
-      "edge": 0.0196,
+      "game_total": 40.5,
+      "team_spread": 2.5,
+      "model_prob": 0.3071,
+      "edge": -0.1474,
       "focus": false,
       "spot_records": [
         {
           "dim": "position",
           "label": "Position",
           "bucket": "RB",
-          "bets": 77,
+          "bets": 86,
           "wins": 21,
-          "losses": 56,
-          "units": 35.15,
-          "roi": 0.4565
+          "losses": 65,
+          "units": 26.15,
+          "roi": 0.3041
         },
         {
           "dim": "price",
           "label": "Price",
-          "bucket": "+300 to +399",
-          "bets": 56,
-          "wins": 12,
-          "losses": 44,
-          "units": -5.45,
-          "roi": -0.0973
+          "bucket": "Under +200",
+          "bets": 42,
+          "wins": 19,
+          "losses": 23,
+          "units": 6.35,
+          "roi": 0.1512
         },
         {
           "dim": "rank",
           "label": "Role",
           "bucket": "#2 option",
-          "bets": 111,
-          "wins": 34,
-          "losses": 77,
-          "units": 13.9,
-          "roi": 0.1252
+          "bets": 121,
+          "wins": 35,
+          "losses": 86,
+          "units": 7.75,
+          "roi": 0.0641
         },
         {
           "dim": "context",
           "label": "Game",
           "bucket": "Low total",
-          "bets": 134,
+          "bets": 147,
           "wins": 37,
-          "losses": 97,
-          "units": 26.85,
-          "roi": 0.2004
+          "losses": 110,
+          "units": 13.85,
+          "roi": 0.0942
+        },
+        {
+          "dim": "edge",
+          "label": "Model edge",
+          "bucket": "Edge below -5%",
+          "bets": 68,
+          "wins": 19,
+          "losses": 49,
+          "units": -12.45,
+          "roi": -0.1831
+        }
+      ]
+    },
+    {
+      "week": 16,
+      "player": "G.Wilson",
+      "position": "WR",
+      "team": "NYJ",
+      "opponent": "NE",
+      "price": 210,
+      "role_rank": 3,
+      "game_total": 40.5,
+      "team_spread": 2.5,
+      "model_prob": 0.3067,
+      "edge": -0.0159,
+      "focus": true,
+      "spot_records": [
+        {
+          "dim": "position",
+          "label": "Position",
+          "bucket": "WR",
+          "bets": 109,
+          "wins": 32,
+          "losses": 77,
+          "units": 12.8,
+          "roi": 0.1174
+        },
+        {
+          "dim": "price",
+          "label": "Price",
+          "bucket": "+200 to +299",
+          "bets": 53,
+          "wins": 16,
+          "losses": 37,
+          "units": 1.45,
+          "roi": 0.0274
+        },
+        {
+          "dim": "rank",
+          "label": "Role",
+          "bucket": "#3 option",
+          "bets": 119,
+          "wins": 31,
+          "losses": 88,
+          "units": 34.7,
+          "roi": 0.2916
+        },
+        {
+          "dim": "context",
+          "label": "Game",
+          "bucket": "Low total",
+          "bets": 147,
+          "wins": 37,
+          "losses": 110,
+          "units": 13.85,
+          "roi": 0.0942
+        },
+        {
+          "dim": "edge",
+          "label": "Model edge",
+          "bucket": "Edge -5% to 0%",
+          "bets": 72,
+          "wins": 27,
+          "losses": 45,
+          "units": 36.65,
+          "roi": 0.509
+        }
+      ]
+    },
+    {
+      "week": 16,
+      "player": "Tyler Warren",
+      "position": "TE",
+      "team": "IND",
+      "opponent": "CIN",
+      "price": 220,
+      "role_rank": 3,
+      "game_total": 53.5,
+      "team_spread": -7.0,
+      "model_prob": 0.296,
+      "edge": -0.0165,
+      "focus": true,
+      "spot_records": [
+        {
+          "dim": "position",
+          "label": "Position",
+          "bucket": "TE",
+          "bets": 33,
+          "wins": 10,
+          "losses": 23,
+          "units": 1.1,
+          "roi": 0.0334
+        },
+        {
+          "dim": "price",
+          "label": "Price",
+          "bucket": "+200 to +299",
+          "bets": 53,
+          "wins": 16,
+          "losses": 37,
+          "units": 1.45,
+          "roi": 0.0274
+        },
+        {
+          "dim": "rank",
+          "label": "Role",
+          "bucket": "#3 option",
+          "bets": 119,
+          "wins": 31,
+          "losses": 88,
+          "units": 34.7,
+          "roi": 0.2916
+        },
+        {
+          "dim": "context",
+          "label": "Game",
+          "bucket": "Big underdog",
+          "bets": 70,
+          "wins": 21,
+          "losses": 49,
+          "units": 11.85,
+          "roi": 0.1693
+        },
+        {
+          "dim": "edge",
+          "label": "Model edge",
+          "bucket": "Edge -5% to 0%",
+          "bets": 72,
+          "wins": 27,
+          "losses": 45,
+          "units": 36.65,
+          "roi": 0.509
+        }
+      ]
+    },
+    {
+      "week": 16,
+      "player": "J.Hill",
+      "position": "RB",
+      "team": "BAL",
+      "opponent": "CLE",
+      "price": 310,
+      "role_rank": 2,
+      "game_total": 40.5,
+      "team_spread": 3.0,
+      "model_prob": 0.2804,
+      "edge": 0.0365,
+      "focus": true,
+      "spot_records": [
+        {
+          "dim": "position",
+          "label": "Position",
+          "bucket": "RB",
+          "bets": 86,
+          "wins": 21,
+          "losses": 65,
+          "units": 26.15,
+          "roi": 0.3041
+        },
+        {
+          "dim": "price",
+          "label": "Price",
+          "bucket": "+300 to +399",
+          "bets": 60,
+          "wins": 12,
+          "losses": 48,
+          "units": -9.45,
+          "roi": -0.1575
+        },
+        {
+          "dim": "rank",
+          "label": "Role",
+          "bucket": "#2 option",
+          "bets": 121,
+          "wins": 35,
+          "losses": 86,
+          "units": 7.75,
+          "roi": 0.0641
+        },
+        {
+          "dim": "context",
+          "label": "Game",
+          "bucket": "Low total",
+          "bets": 147,
+          "wins": 37,
+          "losses": 110,
+          "units": 13.85,
+          "roi": 0.0942
+        },
+        {
+          "dim": "edge",
+          "label": "Model edge",
+          "bucket": "Edge +3% to +6%",
+          "bets": 28,
+          "wins": 10,
+          "losses": 18,
+          "units": 39.6,
+          "roi": 1.4143
+        }
+      ]
+    },
+    {
+      "week": 16,
+      "player": "D.Smith",
+      "position": "WR",
+      "team": "PHI",
+      "opponent": "HOU",
+      "price": 240,
+      "role_rank": 2,
+      "game_total": 36.5,
+      "team_spread": -7.0,
+      "model_prob": 0.2754,
+      "edge": -0.0187,
+      "focus": true,
+      "spot_records": [
+        {
+          "dim": "position",
+          "label": "Position",
+          "bucket": "WR",
+          "bets": 109,
+          "wins": 32,
+          "losses": 77,
+          "units": 12.8,
+          "roi": 0.1174
+        },
+        {
+          "dim": "price",
+          "label": "Price",
+          "bucket": "+200 to +299",
+          "bets": 53,
+          "wins": 16,
+          "losses": 37,
+          "units": 1.45,
+          "roi": 0.0274
+        },
+        {
+          "dim": "rank",
+          "label": "Role",
+          "bucket": "#2 option",
+          "bets": 121,
+          "wins": 35,
+          "losses": 86,
+          "units": 7.75,
+          "roi": 0.0641
+        },
+        {
+          "dim": "context",
+          "label": "Game",
+          "bucket": "Low total + big dog",
+          "bets": 21,
+          "wins": 8,
+          "losses": 13,
+          "units": 18.75,
+          "roi": 0.8929
+        },
+        {
+          "dim": "edge",
+          "label": "Model edge",
+          "bucket": "Edge -5% to 0%",
+          "bets": 72,
+          "wins": 27,
+          "losses": 45,
+          "units": 36.65,
+          "roi": 0.509
+        }
+      ]
+    },
+    {
+      "week": 16,
+      "player": "N.Collins",
+      "position": "WR",
+      "team": "HOU",
+      "opponent": "PHI",
+      "price": 175,
+      "role_rank": 3,
+      "game_total": 36.5,
+      "team_spread": 7.0,
+      "model_prob": 0.2534,
+      "edge": -0.1102,
+      "focus": false,
+      "spot_records": [
+        {
+          "dim": "position",
+          "label": "Position",
+          "bucket": "WR",
+          "bets": 109,
+          "wins": 32,
+          "losses": 77,
+          "units": 12.8,
+          "roi": 0.1174
+        },
+        {
+          "dim": "price",
+          "label": "Price",
+          "bucket": "Under +200",
+          "bets": 42,
+          "wins": 19,
+          "losses": 23,
+          "units": 6.35,
+          "roi": 0.1512
+        },
+        {
+          "dim": "rank",
+          "label": "Role",
+          "bucket": "#3 option",
+          "bets": 119,
+          "wins": 31,
+          "losses": 88,
+          "units": 34.7,
+          "roi": 0.2916
+        },
+        {
+          "dim": "context",
+          "label": "Game",
+          "bucket": "Low total",
+          "bets": 147,
+          "wins": 37,
+          "losses": 110,
+          "units": 13.85,
+          "roi": 0.0942
+        },
+        {
+          "dim": "edge",
+          "label": "Model edge",
+          "bucket": "Edge below -5%",
+          "bets": 68,
+          "wins": 19,
+          "losses": 49,
+          "units": -12.45,
+          "roi": -0.1831
+        }
+      ]
+    },
+    {
+      "week": 16,
+      "player": "E.Wilson",
+      "position": "RB",
+      "team": "SEA",
+      "opponent": "LA",
+      "price": null,
+      "role_rank": 2,
+      "game_total": 40.5,
+      "team_spread": 3.5,
+      "model_prob": 0.2527,
+      "edge": null,
+      "focus": false,
+      "spot_records": [
+        {
+          "dim": "position",
+          "label": "Position",
+          "bucket": "RB",
+          "bets": 86,
+          "wins": 21,
+          "losses": 65,
+          "units": 26.15,
+          "roi": 0.3041
+        },
+        {
+          "dim": "rank",
+          "label": "Role",
+          "bucket": "#2 option",
+          "bets": 121,
+          "wins": 35,
+          "losses": 86,
+          "units": 7.75,
+          "roi": 0.0641
+        },
+        {
+          "dim": "context",
+          "label": "Game",
+          "bucket": "Low total",
+          "bets": 147,
+          "wins": 37,
+          "losses": 110,
+          "units": 13.85,
+          "roi": 0.0942
+        }
+      ]
+    },
+    {
+      "week": 16,
+      "player": "Harold Fannin",
+      "position": "TE",
+      "team": "CLE",
+      "opponent": "BAL",
+      "price": 220,
+      "role_rank": 3,
+      "game_total": 40.5,
+      "team_spread": -3.0,
+      "model_prob": 0.2504,
+      "edge": -0.0621,
+      "focus": false,
+      "spot_records": [
+        {
+          "dim": "position",
+          "label": "Position",
+          "bucket": "TE",
+          "bets": 33,
+          "wins": 10,
+          "losses": 23,
+          "units": 1.1,
+          "roi": 0.0334
+        },
+        {
+          "dim": "price",
+          "label": "Price",
+          "bucket": "+200 to +299",
+          "bets": 53,
+          "wins": 16,
+          "losses": 37,
+          "units": 1.45,
+          "roi": 0.0274
+        },
+        {
+          "dim": "rank",
+          "label": "Role",
+          "bucket": "#3 option",
+          "bets": 119,
+          "wins": 31,
+          "losses": 88,
+          "units": 34.7,
+          "roi": 0.2916
+        },
+        {
+          "dim": "context",
+          "label": "Game",
+          "bucket": "Low total",
+          "bets": 147,
+          "wins": 37,
+          "losses": 110,
+          "units": 13.85,
+          "roi": 0.0942
+        },
+        {
+          "dim": "edge",
+          "label": "Model edge",
+          "bucket": "Edge below -5%",
+          "bets": 68,
+          "wins": 19,
+          "losses": 49,
+          "units": -12.45,
+          "roi": -0.1831
+        }
+      ]
+    },
+    {
+      "week": 16,
+      "player": "M.Hollins",
+      "position": "WR",
+      "team": "NE",
+      "opponent": "NYJ",
+      "price": 380,
+      "role_rank": 2,
+      "game_total": 40.5,
+      "team_spread": -2.5,
+      "model_prob": 0.2149,
+      "edge": 0.0066,
+      "focus": false,
+      "spot_records": [
+        {
+          "dim": "position",
+          "label": "Position",
+          "bucket": "WR",
+          "bets": 109,
+          "wins": 32,
+          "losses": 77,
+          "units": 12.8,
+          "roi": 0.1174
+        },
+        {
+          "dim": "price",
+          "label": "Price",
+          "bucket": "+300 to +399",
+          "bets": 60,
+          "wins": 12,
+          "losses": 48,
+          "units": -9.45,
+          "roi": -0.1575
+        },
+        {
+          "dim": "rank",
+          "label": "Role",
+          "bucket": "#2 option",
+          "bets": 121,
+          "wins": 35,
+          "losses": 86,
+          "units": 7.75,
+          "roi": 0.0641
+        },
+        {
+          "dim": "context",
+          "label": "Game",
+          "bucket": "Low total",
+          "bets": 147,
+          "wins": 37,
+          "losses": 110,
+          "units": 13.85,
+          "roi": 0.0942
         },
         {
           "dim": "edge",
           "label": "Model edge",
           "bucket": "Edge 0% to +3%",
-          "bets": 51,
+          "bets": 56,
           "wins": 7,
-          "losses": 44,
-          "units": -15.3,
-          "roi": -0.3
+          "losses": 49,
+          "units": -20.3,
+          "roi": -0.3625
         }
       ]
     },
     {
-      "week": 15,
-      "player": "J.Herbert",
+      "week": 16,
+      "player": "A.Richardson",
       "position": "QB",
-      "team": "LAC",
-      "opponent": "SF",
-      "price": null,
-      "role_rank": 3,
-      "game_total": 50.5,
-      "team_spread": -9.5,
-      "model_prob": 0.2001,
-      "edge": null,
+      "team": "IND",
+      "opponent": "CIN",
+      "price": 160,
+      "role_rank": 2,
+      "game_total": 53.5,
+      "team_spread": -7.0,
+      "model_prob": 0.2102,
+      "edge": -0.1744,
       "focus": false,
       "spot_records": [
         {
@@ -4343,14 +4477,24 @@
           "roi": 0.2
         },
         {
+          "dim": "price",
+          "label": "Price",
+          "bucket": "Under +200",
+          "bets": 42,
+          "wins": 19,
+          "losses": 23,
+          "units": 6.35,
+          "roi": 0.1512
+        },
+        {
           "dim": "rank",
           "label": "Role",
-          "bucket": "#3 option",
-          "bets": 110,
-          "wins": 31,
-          "losses": 79,
-          "units": 43.7,
-          "roi": 0.3973
+          "bucket": "#2 option",
+          "bets": 121,
+          "wins": 35,
+          "losses": 86,
+          "units": 7.75,
+          "roi": 0.0641
         },
         {
           "dim": "context",
@@ -4361,362 +4505,62 @@
           "losses": 49,
           "units": 11.85,
           "roi": 0.1693
-        }
-      ]
-    },
-    {
-      "week": 15,
-      "player": "C.Rodriguez",
-      "position": "RB",
-      "team": "JAX",
-      "opponent": "HOU",
-      "price": 2200,
-      "role_rank": 3,
-      "game_total": 40.5,
-      "team_spread": -4.5,
-      "model_prob": 0.1858,
-      "edge": 0.1424,
-      "focus": false,
-      "spot_records": [
-        {
-          "dim": "position",
-          "label": "Position",
-          "bucket": "RB",
-          "bets": 77,
-          "wins": 21,
-          "losses": 56,
-          "units": 35.15,
-          "roi": 0.4565
-        },
-        {
-          "dim": "price",
-          "label": "Price",
-          "bucket": "+600 or longer",
-          "bets": 26,
-          "wins": 5,
-          "losses": 21,
-          "units": 24.75,
-          "roi": 0.9519
-        },
-        {
-          "dim": "rank",
-          "label": "Role",
-          "bucket": "#3 option",
-          "bets": 110,
-          "wins": 31,
-          "losses": 79,
-          "units": 43.7,
-          "roi": 0.3973
-        },
-        {
-          "dim": "context",
-          "label": "Game",
-          "bucket": "Low total",
-          "bets": 134,
-          "wins": 37,
-          "losses": 97,
-          "units": 26.85,
-          "roi": 0.2004
-        },
-        {
-          "dim": "edge",
-          "label": "Model edge",
-          "bucket": "Edge +6% or more",
-          "bets": 11,
-          "wins": 3,
-          "losses": 8,
-          "units": 3.95,
-          "roi": 0.3591
-        }
-      ]
-    },
-    {
-      "week": 15,
-      "player": "R.Dowdle",
-      "position": "RB",
-      "team": "PIT",
-      "opponent": "BAL",
-      "price": 320,
-      "role_rank": 2,
-      "game_total": 39.5,
-      "team_spread": 2.5,
-      "model_prob": 0.1852,
-      "edge": -0.0528,
-      "focus": false,
-      "spot_records": [
-        {
-          "dim": "position",
-          "label": "Position",
-          "bucket": "RB",
-          "bets": 77,
-          "wins": 21,
-          "losses": 56,
-          "units": 35.15,
-          "roi": 0.4565
-        },
-        {
-          "dim": "price",
-          "label": "Price",
-          "bucket": "+300 to +399",
-          "bets": 56,
-          "wins": 12,
-          "losses": 44,
-          "units": -5.45,
-          "roi": -0.0973
-        },
-        {
-          "dim": "rank",
-          "label": "Role",
-          "bucket": "#2 option",
-          "bets": 111,
-          "wins": 34,
-          "losses": 77,
-          "units": 13.9,
-          "roi": 0.1252
-        },
-        {
-          "dim": "context",
-          "label": "Game",
-          "bucket": "Low total",
-          "bets": 134,
-          "wins": 37,
-          "losses": 97,
-          "units": 26.85,
-          "roi": 0.2004
         },
         {
           "dim": "edge",
           "label": "Model edge",
           "bucket": "Edge below -5%",
-          "bets": 62,
+          "bets": 68,
           "wins": 19,
-          "losses": 43,
-          "units": -6.45,
-          "roi": -0.104
-        }
-      ]
-    },
-    {
-      "week": 15,
-      "player": "K.Vidal",
-      "position": "RB",
-      "team": "LAC",
-      "opponent": "SF",
-      "price": null,
-      "role_rank": 2,
-      "game_total": 50.5,
-      "team_spread": -9.5,
-      "model_prob": 0.1696,
-      "edge": null,
-      "focus": false,
-      "spot_records": [
-        {
-          "dim": "position",
-          "label": "Position",
-          "bucket": "RB",
-          "bets": 77,
-          "wins": 21,
-          "losses": 56,
-          "units": 35.15,
-          "roi": 0.4565
-        },
-        {
-          "dim": "rank",
-          "label": "Role",
-          "bucket": "#2 option",
-          "bets": 111,
-          "wins": 34,
-          "losses": 77,
-          "units": 13.9,
-          "roi": 0.1252
-        },
-        {
-          "dim": "context",
-          "label": "Game",
-          "bucket": "Big underdog",
-          "bets": 70,
-          "wins": 21,
           "losses": 49,
-          "units": 11.85,
-          "roi": 0.1693
+          "units": -12.45,
+          "roi": -0.1831
         }
       ]
     },
     {
-      "week": 15,
-      "player": "Josh Cameron",
+      "week": 16,
+      "player": "S.Diggs",
       "position": "WR",
-      "team": "JAX",
-      "opponent": "HOU",
-      "price": 1050,
+      "team": "WAS",
+      "opponent": "MIN",
+      "price": 320,
       "role_rank": 3,
-      "game_total": 40.5,
-      "team_spread": -4.5,
-      "model_prob": 0.1603,
-      "edge": 0.0734,
-      "focus": false,
-      "spot_records": [
-        {
-          "dim": "position",
-          "label": "Position",
-          "bucket": "WR",
-          "bets": 101,
-          "wins": 31,
-          "losses": 70,
-          "units": 16.95,
-          "roi": 0.1678
-        },
-        {
-          "dim": "price",
-          "label": "Price",
-          "bucket": "+600 or longer",
-          "bets": 26,
-          "wins": 5,
-          "losses": 21,
-          "units": 24.75,
-          "roi": 0.9519
-        },
-        {
-          "dim": "rank",
-          "label": "Role",
-          "bucket": "#3 option",
-          "bets": 110,
-          "wins": 31,
-          "losses": 79,
-          "units": 43.7,
-          "roi": 0.3973
-        },
-        {
-          "dim": "context",
-          "label": "Game",
-          "bucket": "Low total",
-          "bets": 134,
-          "wins": 37,
-          "losses": 97,
-          "units": 26.85,
-          "roi": 0.2004
-        },
-        {
-          "dim": "edge",
-          "label": "Model edge",
-          "bucket": "Edge +6% or more",
-          "bets": 11,
-          "wins": 3,
-          "losses": 8,
-          "units": 3.95,
-          "roi": 0.3591
-        }
-      ]
-    },
-    {
-      "week": 15,
-      "player": "M.Hollins",
-      "position": "WR",
-      "team": "NE",
-      "opponent": "KC",
-      "price": 600,
-      "role_rank": 3,
-      "game_total": 37.5,
-      "team_spread": -10.5,
-      "model_prob": 0.1603,
-      "edge": 0.0175,
-      "focus": false,
-      "spot_records": [
-        {
-          "dim": "position",
-          "label": "Position",
-          "bucket": "WR",
-          "bets": 101,
-          "wins": 31,
-          "losses": 70,
-          "units": 16.95,
-          "roi": 0.1678
-        },
-        {
-          "dim": "price",
-          "label": "Price",
-          "bucket": "+600 or longer",
-          "bets": 26,
-          "wins": 5,
-          "losses": 21,
-          "units": 24.75,
-          "roi": 0.9519
-        },
-        {
-          "dim": "rank",
-          "label": "Role",
-          "bucket": "#3 option",
-          "bets": 110,
-          "wins": 31,
-          "losses": 79,
-          "units": 43.7,
-          "roi": 0.3973
-        },
-        {
-          "dim": "context",
-          "label": "Game",
-          "bucket": "Low total + big dog",
-          "bets": 17,
-          "wins": 7,
-          "losses": 10,
-          "units": 18.9,
-          "roi": 1.1118
-        },
-        {
-          "dim": "edge",
-          "label": "Model edge",
-          "bucket": "Edge 0% to +3%",
-          "bets": 51,
-          "wins": 7,
-          "losses": 44,
-          "units": -15.3,
-          "roi": -0.3
-        }
-      ]
-    },
-    {
-      "week": 15,
-      "player": "Mike Washington Jr.",
-      "position": "RB",
-      "team": "LV",
-      "opponent": "DEN",
-      "price": 500,
-      "role_rank": 2,
-      "game_total": 45.5,
+      "game_total": 42.5,
       "team_spread": -7.0,
-      "model_prob": 0.1507,
-      "edge": -0.016,
+      "model_prob": 0.1892,
+      "edge": -0.0489,
       "focus": true,
       "spot_records": [
         {
           "dim": "position",
           "label": "Position",
-          "bucket": "RB",
-          "bets": 77,
-          "wins": 21,
-          "losses": 56,
-          "units": 35.15,
-          "roi": 0.4565
+          "bucket": "WR",
+          "bets": 109,
+          "wins": 32,
+          "losses": 77,
+          "units": 12.8,
+          "roi": 0.1174
         },
         {
           "dim": "price",
           "label": "Price",
-          "bucket": "+400 to +599",
-          "bets": 50,
-          "wins": 14,
-          "losses": 36,
-          "units": 28.35,
-          "roi": 0.567
+          "bucket": "+300 to +399",
+          "bets": 60,
+          "wins": 12,
+          "losses": 48,
+          "units": -9.45,
+          "roi": -0.1575
         },
         {
           "dim": "rank",
           "label": "Role",
-          "bucket": "#2 option",
-          "bets": 111,
-          "wins": 34,
-          "losses": 77,
-          "units": 13.9,
-          "roi": 0.1252
+          "bucket": "#3 option",
+          "bets": 119,
+          "wins": 31,
+          "losses": 88,
+          "units": 34.7,
+          "roi": 0.2916
         },
         {
           "dim": "context",
@@ -4732,91 +4576,91 @@
           "dim": "edge",
           "label": "Model edge",
           "bucket": "Edge -5% to 0%",
-          "bets": 70,
-          "wins": 26,
-          "losses": 44,
-          "units": 34.8,
-          "roi": 0.4971
+          "bets": 72,
+          "wins": 27,
+          "losses": 45,
+          "units": 36.65,
+          "roi": 0.509
         }
       ]
     },
     {
-      "week": 15,
-      "player": "Jawhar Jordan",
+      "week": 16,
+      "player": "Raheim Sanders",
       "position": "RB",
-      "team": "HOU",
-      "opponent": "JAX",
-      "price": 390,
+      "team": "CLE",
+      "opponent": "BAL",
+      "price": 138,
       "role_rank": 2,
       "game_total": 40.5,
-      "team_spread": 4.5,
-      "model_prob": 0.1395,
-      "edge": -0.0646,
+      "team_spread": -3.0,
+      "model_prob": 0.1857,
+      "edge": -0.2345,
       "focus": false,
       "spot_records": [
         {
           "dim": "position",
           "label": "Position",
           "bucket": "RB",
-          "bets": 77,
+          "bets": 86,
           "wins": 21,
-          "losses": 56,
-          "units": 35.15,
-          "roi": 0.4565
+          "losses": 65,
+          "units": 26.15,
+          "roi": 0.3041
         },
         {
           "dim": "price",
           "label": "Price",
-          "bucket": "+300 to +399",
-          "bets": 56,
-          "wins": 12,
-          "losses": 44,
-          "units": -5.45,
-          "roi": -0.0973
+          "bucket": "Under +200",
+          "bets": 42,
+          "wins": 19,
+          "losses": 23,
+          "units": 6.35,
+          "roi": 0.1512
         },
         {
           "dim": "rank",
           "label": "Role",
           "bucket": "#2 option",
-          "bets": 111,
-          "wins": 34,
-          "losses": 77,
-          "units": 13.9,
-          "roi": 0.1252
+          "bets": 121,
+          "wins": 35,
+          "losses": 86,
+          "units": 7.75,
+          "roi": 0.0641
         },
         {
           "dim": "context",
           "label": "Game",
           "bucket": "Low total",
-          "bets": 134,
+          "bets": 147,
           "wins": 37,
-          "losses": 97,
-          "units": 26.85,
-          "roi": 0.2004
+          "losses": 110,
+          "units": 13.85,
+          "roi": 0.0942
         },
         {
           "dim": "edge",
           "label": "Model edge",
           "bucket": "Edge below -5%",
-          "bets": 62,
+          "bets": 68,
           "wins": 19,
-          "losses": 43,
-          "units": -6.45,
-          "roi": -0.104
+          "losses": 49,
+          "units": -12.45,
+          "roi": -0.1831
         }
       ]
     },
     {
-      "week": 15,
+      "week": 16,
       "player": "A.Brown",
       "position": "WR",
       "team": "NE",
-      "opponent": "KC",
+      "opponent": "NYJ",
       "price": null,
       "role_rank": 3,
-      "game_total": 37.5,
-      "team_spread": -10.5,
-      "model_prob": 0.1332,
+      "game_total": 40.5,
+      "team_spread": -2.5,
+      "model_prob": 0.1702,
       "edge": null,
       "focus": false,
       "spot_records": [
@@ -4824,111 +4668,243 @@
           "dim": "position",
           "label": "Position",
           "bucket": "WR",
-          "bets": 101,
-          "wins": 31,
-          "losses": 70,
-          "units": 16.95,
-          "roi": 0.1678
+          "bets": 109,
+          "wins": 32,
+          "losses": 77,
+          "units": 12.8,
+          "roi": 0.1174
         },
         {
           "dim": "rank",
           "label": "Role",
           "bucket": "#3 option",
-          "bets": 110,
+          "bets": 119,
           "wins": 31,
-          "losses": 79,
-          "units": 43.7,
-          "roi": 0.3973
+          "losses": 88,
+          "units": 34.7,
+          "roi": 0.2916
         },
         {
           "dim": "context",
           "label": "Game",
-          "bucket": "Low total + big dog",
-          "bets": 17,
-          "wins": 7,
-          "losses": 10,
-          "units": 18.9,
-          "roi": 1.1118
+          "bucket": "Low total",
+          "bets": 147,
+          "wins": 37,
+          "losses": 110,
+          "units": 13.85,
+          "roi": 0.0942
         }
       ]
     },
     {
-      "week": 15,
-      "player": "T.Bigsby",
+      "week": 16,
+      "player": "Jawhar Jordan",
       "position": "RB",
-      "team": "PHI",
-      "opponent": "SEA",
-      "price": 1200,
-      "role_rank": 3,
-      "game_total": 39.5,
-      "team_spread": -11.5,
-      "model_prob": 0.1274,
-      "edge": 0.0505,
+      "team": "HOU",
+      "opponent": "PHI",
+      "price": 350,
+      "role_rank": 2,
+      "game_total": 36.5,
+      "team_spread": 7.0,
+      "model_prob": 0.1408,
+      "edge": -0.0814,
+      "focus": false,
+      "spot_records": [
+        {
+          "dim": "position",
+          "label": "Position",
+          "bucket": "RB",
+          "bets": 86,
+          "wins": 21,
+          "losses": 65,
+          "units": 26.15,
+          "roi": 0.3041
+        },
+        {
+          "dim": "price",
+          "label": "Price",
+          "bucket": "+300 to +399",
+          "bets": 60,
+          "wins": 12,
+          "losses": 48,
+          "units": -9.45,
+          "roi": -0.1575
+        },
+        {
+          "dim": "rank",
+          "label": "Role",
+          "bucket": "#2 option",
+          "bets": 121,
+          "wins": 35,
+          "losses": 86,
+          "units": 7.75,
+          "roi": 0.0641
+        },
+        {
+          "dim": "context",
+          "label": "Game",
+          "bucket": "Low total",
+          "bets": 147,
+          "wins": 37,
+          "losses": 110,
+          "units": 13.85,
+          "roi": 0.0942
+        },
+        {
+          "dim": "edge",
+          "label": "Model edge",
+          "bucket": "Edge below -5%",
+          "bets": 68,
+          "wins": 19,
+          "losses": 49,
+          "units": -12.45,
+          "roi": -0.1831
+        }
+      ]
+    },
+    {
+      "week": 16,
+      "player": "A.Ekeler",
+      "position": "RB",
+      "team": "WAS",
+      "opponent": "MIN",
+      "price": 850,
+      "role_rank": 2,
+      "game_total": 42.5,
+      "team_spread": -7.0,
+      "model_prob": 0.1372,
+      "edge": 0.0319,
       "focus": true,
       "spot_records": [
         {
           "dim": "position",
           "label": "Position",
           "bucket": "RB",
-          "bets": 77,
+          "bets": 86,
           "wins": 21,
-          "losses": 56,
-          "units": 35.15,
-          "roi": 0.4565
+          "losses": 65,
+          "units": 26.15,
+          "roi": 0.3041
         },
         {
           "dim": "price",
           "label": "Price",
           "bucket": "+600 or longer",
-          "bets": 26,
+          "bets": 30,
           "wins": 5,
-          "losses": 21,
-          "units": 24.75,
-          "roi": 0.9519
+          "losses": 25,
+          "units": 20.75,
+          "roi": 0.6917
         },
         {
           "dim": "rank",
           "label": "Role",
-          "bucket": "#3 option",
-          "bets": 110,
-          "wins": 31,
-          "losses": 79,
-          "units": 43.7,
-          "roi": 0.3973
+          "bucket": "#2 option",
+          "bets": 121,
+          "wins": 35,
+          "losses": 86,
+          "units": 7.75,
+          "roi": 0.0641
         },
         {
           "dim": "context",
           "label": "Game",
-          "bucket": "Low total + big dog",
-          "bets": 17,
-          "wins": 7,
-          "losses": 10,
-          "units": 18.9,
-          "roi": 1.1118
+          "bucket": "Big underdog",
+          "bets": 70,
+          "wins": 21,
+          "losses": 49,
+          "units": 11.85,
+          "roi": 0.1693
         },
         {
           "dim": "edge",
           "label": "Model edge",
           "bucket": "Edge +3% to +6%",
-          "bets": 27,
+          "bets": 28,
           "wins": 10,
-          "losses": 17,
-          "units": 40.6,
-          "roi": 1.5037
+          "losses": 18,
+          "units": 39.6,
+          "roi": 1.4143
         }
       ]
     },
     {
-      "week": 15,
+      "week": 16,
+      "player": "W.Shipley",
+      "position": "RB",
+      "team": "PHI",
+      "opponent": "HOU",
+      "price": 430,
+      "role_rank": 3,
+      "game_total": 36.5,
+      "team_spread": -7.0,
+      "model_prob": 0.1318,
+      "edge": -0.0569,
+      "focus": false,
+      "spot_records": [
+        {
+          "dim": "position",
+          "label": "Position",
+          "bucket": "RB",
+          "bets": 86,
+          "wins": 21,
+          "losses": 65,
+          "units": 26.15,
+          "roi": 0.3041
+        },
+        {
+          "dim": "price",
+          "label": "Price",
+          "bucket": "+400 to +599",
+          "bets": 55,
+          "wins": 14,
+          "losses": 41,
+          "units": 23.35,
+          "roi": 0.4245
+        },
+        {
+          "dim": "rank",
+          "label": "Role",
+          "bucket": "#3 option",
+          "bets": 119,
+          "wins": 31,
+          "losses": 88,
+          "units": 34.7,
+          "roi": 0.2916
+        },
+        {
+          "dim": "context",
+          "label": "Game",
+          "bucket": "Low total + big dog",
+          "bets": 21,
+          "wins": 8,
+          "losses": 13,
+          "units": 18.75,
+          "roi": 0.8929
+        },
+        {
+          "dim": "edge",
+          "label": "Model edge",
+          "bucket": "Edge below -5%",
+          "bets": 68,
+          "wins": 19,
+          "losses": 49,
+          "units": -12.45,
+          "roi": -0.1831
+        }
+      ]
+    },
+    {
+      "week": 16,
       "player": "TreVeyon Henderson",
       "position": "RB",
       "team": "NE",
-      "opponent": "KC",
+      "opponent": "NYJ",
       "price": null,
       "role_rank": 2,
-      "game_total": 37.5,
-      "team_spread": -10.5,
-      "model_prob": 0.0959,
+      "game_total": 40.5,
+      "team_spread": -2.5,
+      "model_prob": 0.1211,
       "edge": null,
       "focus": false,
       "spot_records": [
@@ -4936,97 +4912,97 @@
           "dim": "position",
           "label": "Position",
           "bucket": "RB",
-          "bets": 77,
+          "bets": 86,
           "wins": 21,
-          "losses": 56,
-          "units": 35.15,
-          "roi": 0.4565
+          "losses": 65,
+          "units": 26.15,
+          "roi": 0.3041
         },
         {
           "dim": "rank",
           "label": "Role",
           "bucket": "#2 option",
-          "bets": 111,
-          "wins": 34,
-          "losses": 77,
-          "units": 13.9,
-          "roi": 0.1252
+          "bets": 121,
+          "wins": 35,
+          "losses": 86,
+          "units": 7.75,
+          "roi": 0.0641
         },
         {
           "dim": "context",
           "label": "Game",
-          "bucket": "Low total + big dog",
-          "bets": 17,
-          "wins": 7,
-          "losses": 10,
-          "units": 18.9,
-          "roi": 1.1118
+          "bucket": "Low total",
+          "bets": 147,
+          "wins": 37,
+          "losses": 110,
+          "units": 13.85,
+          "roi": 0.0942
         }
       ]
     },
     {
-      "week": 15,
+      "week": 16,
       "player": "Corey Kiner",
       "position": "RB",
       "team": "NE",
-      "opponent": "KC",
-      "price": 550,
-      "role_rank": 2,
-      "game_total": 37.5,
-      "team_spread": -10.5,
-      "model_prob": 0.088,
-      "edge": -0.0658,
+      "opponent": "NYJ",
+      "price": 400,
+      "role_rank": 3,
+      "game_total": 40.5,
+      "team_spread": -2.5,
+      "model_prob": 0.1044,
+      "edge": -0.0956,
       "focus": false,
       "spot_records": [
         {
           "dim": "position",
           "label": "Position",
           "bucket": "RB",
-          "bets": 77,
+          "bets": 86,
           "wins": 21,
-          "losses": 56,
-          "units": 35.15,
-          "roi": 0.4565
+          "losses": 65,
+          "units": 26.15,
+          "roi": 0.3041
         },
         {
           "dim": "price",
           "label": "Price",
           "bucket": "+400 to +599",
-          "bets": 50,
+          "bets": 55,
           "wins": 14,
-          "losses": 36,
-          "units": 28.35,
-          "roi": 0.567
+          "losses": 41,
+          "units": 23.35,
+          "roi": 0.4245
         },
         {
           "dim": "rank",
           "label": "Role",
-          "bucket": "#2 option",
-          "bets": 111,
-          "wins": 34,
-          "losses": 77,
-          "units": 13.9,
-          "roi": 0.1252
+          "bucket": "#3 option",
+          "bets": 119,
+          "wins": 31,
+          "losses": 88,
+          "units": 34.7,
+          "roi": 0.2916
         },
         {
           "dim": "context",
           "label": "Game",
-          "bucket": "Low total + big dog",
-          "bets": 17,
-          "wins": 7,
-          "losses": 10,
-          "units": 18.9,
-          "roi": 1.1118
+          "bucket": "Low total",
+          "bets": 147,
+          "wins": 37,
+          "losses": 110,
+          "units": 13.85,
+          "roi": 0.0942
         },
         {
           "dim": "edge",
           "label": "Model edge",
           "bucket": "Edge below -5%",
-          "bets": 62,
+          "bets": 68,
           "wins": 19,
-          "losses": 43,
-          "units": -6.45,
-          "roi": -0.104
+          "losses": 49,
+          "units": -12.45,
+          "roi": -0.1831
         }
       ]
     }

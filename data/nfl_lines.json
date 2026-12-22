@@ -1,193 +1,197 @@
 {
-  "generated_at": "2026-12-19T19:51:45.616335+00:00",
+  "generated_at": "2026-12-22T19:44:06.909026+00:00",
   "season": 2026,
-  "week": 15,
+  "week": 16,
   "model_notes": {
-    "margin_residual_std": 13.03,
-    "total_residual_std": 13.12,
-    "training_games": 3234,
+    "margin_residual_std": 13.01,
+    "total_residual_std": 13.09,
+    "training_games": 3264,
     "caveat": "Total prediction is anchored to the market total line with a heavily-regularized model nudge on top -- an alpha sweep found no feature-set signal that beats the market's own total at any regularization strength (see README). Treat total_edge as low-confidence -- likely near-zero true edge -- unlike spread_edge, which showed real skill over baseline."
   },
   "games": [
     {
-      "game_id": "2026_15_SF_LAC",
+      "game_id": "2026_16_HOU_PHI",
       "season": 2026,
-      "week": 15,
-      "home_team": "LAC",
-      "away_team": "SF",
-      "market_source": "schedule_fallback",
-      "games_used": 208,
+      "week": 16,
+      "home_team": "PHI",
+      "away_team": "HOU",
+      "market_source": "live",
+      "games_used": 224,
       "model": {
-        "pred_home_margin": -10.51,
-        "pred_total": 51.59,
-        "home_win_prob": 0.2098,
-        "home_fair_moneyline": 376.6
+        "pred_home_margin": -5.37,
+        "pred_total": 36.76,
+        "home_win_prob": 0.3399,
+        "home_fair_moneyline": 194.2
       },
       "market": {
-        "spread_line": -9.5,
-        "spread_price": null,
-        "total_line": 50.5,
-        "home_moneyline": 397.0,
-        "away_moneyline": -522.0,
-        "home_implied_prob": 0.2012
+        "spread_line": -7.0,
+        "spread_price": -105,
+        "total_line": 36.5,
+        "home_moneyline": 300,
+        "away_moneyline": -345,
+        "home_implied_prob": 0.25
       },
       "edges": {
-        "spread_edge": -1.01,
-        "total_edge": 1.09,
-        "moneyline_edge": 0.0086,
-        "home_moneyline_ev": 0.0427
+        "spread_edge": 1.63,
+        "total_edge": 0.26,
+        "moneyline_edge": 0.0899,
+        "home_moneyline_ev": 0.3595
       },
       "projector": {
-        "proj_home_score": 20.5,
-        "proj_away_score": 31.1,
-        "cover_prob": 0.469,
-        "margin_resid_std": 13.03,
+        "proj_home_score": 15.7,
+        "proj_away_score": 21.1,
+        "cover_prob": 0.5498,
+        "margin_resid_std": 13.01,
         "distribution": [
           {
-            "bin_start": -63,
-            "prob": 4e-05
-          },
-          {
             "bin_start": -60,
-            "prob": 0.00011
+            "prob": 2e-05
           },
           {
             "bin_start": -57,
-            "prob": 0.00024
+            "prob": 6e-05
           },
           {
             "bin_start": -54,
-            "prob": 0.00052
+            "prob": 0.00013
           },
           {
             "bin_start": -51,
-            "prob": 0.00106
+            "prob": 0.0003
           },
           {
             "bin_start": -48,
-            "prob": 0.00205
+            "prob": 0.00064
           },
           {
             "bin_start": -45,
-            "prob": 0.00377
+            "prob": 0.00128
           },
           {
             "bin_start": -42,
-            "prob": 0.00656
+            "prob": 0.00244
           },
           {
             "bin_start": -39,
-            "prob": 0.01083
+            "prob": 0.00441
           },
           {
             "bin_start": -36,
-            "prob": 0.01695
+            "prob": 0.00758
           },
           {
             "bin_start": -33,
-            "prob": 0.02519
+            "prob": 0.01233
           },
           {
             "bin_start": -30,
-            "prob": 0.03549
+            "prob": 0.01904
           },
           {
             "bin_start": -27,
-            "prob": 0.04744
+            "prob": 0.02789
           },
           {
             "bin_start": -24,
-            "prob": 0.06015
+            "prob": 0.03874
           },
           {
             "bin_start": -21,
-            "prob": 0.07234
+            "prob": 0.05103
           },
           {
             "bin_start": -18,
-            "prob": 0.08253
+            "prob": 0.06377
           },
           {
             "bin_start": -15,
-            "prob": 0.08931
+            "prob": 0.07557
           },
           {
             "bin_start": -12,
-            "prob": 0.09167
+            "prob": 0.08494
           },
           {
             "bin_start": -9,
-            "prob": 0.08926
+            "prob": 0.09056
           },
           {
             "bin_start": -6,
-            "prob": 0.08244
+            "prob": 0.09157
           },
           {
             "bin_start": -3,
-            "prob": 0.07223
+            "prob": 0.08781
           },
           {
             "bin_start": 0,
-            "prob": 0.06003
+            "prob": 0.07988
           },
           {
             "bin_start": 3,
-            "prob": 0.04732
+            "prob": 0.06891
           },
           {
             "bin_start": 6,
-            "prob": 0.03539
+            "prob": 0.05639
           },
           {
             "bin_start": 9,
-            "prob": 0.0251
+            "prob": 0.04376
           },
           {
             "bin_start": 12,
-            "prob": 0.01689
+            "prob": 0.03221
           },
           {
             "bin_start": 15,
-            "prob": 0.01078
+            "prob": 0.02249
           },
           {
             "bin_start": 18,
-            "prob": 0.00652
+            "prob": 0.01489
           },
           {
             "bin_start": 21,
-            "prob": 0.00375
+            "prob": 0.00935
           },
           {
             "bin_start": 24,
-            "prob": 0.00204
+            "prob": 0.00557
           },
           {
             "bin_start": 27,
-            "prob": 0.00105
+            "prob": 0.00315
           },
           {
             "bin_start": 30,
-            "prob": 0.00052
+            "prob": 0.00169
           },
           {
             "bin_start": 33,
-            "prob": 0.00024
+            "prob": 0.00086
           },
           {
             "bin_start": 36,
-            "prob": 0.00011
+            "prob": 0.00041
           },
           {
             "bin_start": 39,
-            "prob": 4e-05
+            "prob": 0.00019
+          },
+          {
+            "bin_start": 42,
+            "prob": 8e-05
+          },
+          {
+            "bin_start": 45,
+            "prob": 3e-05
           }
         ],
         "waterfall": [
           {
             "label": "Power rating",
-            "contribution": -11.72
+            "contribution": -6.59
           },
           {
             "label": "Home field",
@@ -195,7 +199,7 @@
           },
           {
             "label": "Rest",
-            "contribution": -0.0
+            "contribution": 0.31
           },
           {
             "label": "Division game",
@@ -203,205 +207,209 @@
           },
           {
             "label": "Trailing scoring form",
-            "contribution": -0.83
+            "contribution": -1.21
           },
           {
             "label": "Weather / venue",
-            "contribution": -0.02
+            "contribution": -0.03
           },
           {
             "label": "Pace",
-            "contribution": 0.02
+            "contribution": 0.13
           },
           {
             "label": "Baseline (intercept)",
-            "contribution": -0.0
+            "contribution": 0.0
           }
         ],
         "situational_flags": [
-          "Dome / indoor"
+          "High wind (22 mph)"
         ]
       }
     },
     {
-      "game_id": "2026_15_SEA_PHI",
+      "game_id": "2026_16_GB_CHI",
       "season": 2026,
-      "week": 15,
-      "home_team": "PHI",
-      "away_team": "SEA",
+      "week": 16,
+      "home_team": "CHI",
+      "away_team": "GB",
       "market_source": "live",
-      "games_used": 208,
+      "games_used": 224,
       "model": {
-        "pred_home_margin": -10.7,
-        "pred_total": 40.02,
-        "home_win_prob": 0.2057,
-        "home_fair_moneyline": 386.2
+        "pred_home_margin": 5.71,
+        "pred_total": 48.87,
+        "home_win_prob": 0.6696,
+        "home_fair_moneyline": -202.6
       },
       "market": {
-        "spread_line": -11.0,
-        "spread_price": -105,
-        "total_line": 39.5,
-        "home_moneyline": 550,
-        "away_moneyline": -575,
-        "home_implied_prob": 0.1538
+        "spread_line": 3.5,
+        "spread_price": -103,
+        "total_line": 48.5,
+        "home_moneyline": -188,
+        "away_moneyline": 175,
+        "home_implied_prob": 0.6528
       },
       "edges": {
-        "spread_edge": 0.3,
-        "total_edge": 0.52,
-        "moneyline_edge": 0.0518,
-        "home_moneyline_ev": 0.3368
+        "spread_edge": 2.21,
+        "total_edge": 0.37,
+        "moneyline_edge": 0.0168,
+        "home_moneyline_ev": 0.0257
       },
       "projector": {
-        "proj_home_score": 14.7,
-        "proj_away_score": 25.4,
-        "cover_prob": 0.5091,
-        "margin_resid_std": 13.03,
+        "proj_home_score": 27.3,
+        "proj_away_score": 21.6,
+        "cover_prob": 0.5674,
+        "margin_resid_std": 13.01,
         "distribution": [
           {
-            "bin_start": -63,
-            "prob": 5e-05
-          },
-          {
-            "bin_start": -60,
-            "prob": 0.00011
-          },
-          {
-            "bin_start": -57,
-            "prob": 0.00025
-          },
-          {
-            "bin_start": -54,
-            "prob": 0.00055
-          },
-          {
-            "bin_start": -51,
-            "prob": 0.00111
-          },
-          {
             "bin_start": -48,
-            "prob": 0.00214
+            "prob": 3e-05
           },
           {
             "bin_start": -45,
-            "prob": 0.00391
+            "prob": 7e-05
           },
           {
             "bin_start": -42,
-            "prob": 0.00678
+            "prob": 0.00017
           },
           {
             "bin_start": -39,
-            "prob": 0.01115
+            "prob": 0.00038
           },
           {
             "bin_start": -36,
-            "prob": 0.01741
+            "prob": 0.00079
           },
           {
             "bin_start": -33,
-            "prob": 0.02577
+            "prob": 0.00157
           },
           {
             "bin_start": -30,
-            "prob": 0.0362
+            "prob": 0.00294
           },
           {
             "bin_start": -27,
-            "prob": 0.04823
+            "prob": 0.00524
           },
           {
             "bin_start": -24,
-            "prob": 0.06094
+            "prob": 0.00885
           },
           {
             "bin_start": -21,
-            "prob": 0.07305
+            "prob": 0.01417
           },
           {
             "bin_start": -18,
-            "prob": 0.08307
+            "prob": 0.02153
           },
           {
             "bin_start": -15,
-            "prob": 0.08959
+            "prob": 0.03102
           },
           {
             "bin_start": -12,
-            "prob": 0.09166
+            "prob": 0.04239
           },
           {
             "bin_start": -9,
-            "prob": 0.08896
+            "prob": 0.05495
           },
           {
             "bin_start": -6,
-            "prob": 0.08189
+            "prob": 0.06755
           },
           {
             "bin_start": -3,
-            "prob": 0.07151
+            "prob": 0.07877
           },
           {
             "bin_start": 0,
-            "prob": 0.05923
+            "prob": 0.08711
           },
           {
             "bin_start": 3,
-            "prob": 0.04654
+            "prob": 0.09138
           },
           {
             "bin_start": 6,
-            "prob": 0.03468
+            "prob": 0.09091
           },
           {
             "bin_start": 9,
-            "prob": 0.02452
+            "prob": 0.08578
           },
           {
             "bin_start": 12,
-            "prob": 0.01644
+            "prob": 0.07677
           },
           {
             "bin_start": 15,
-            "prob": 0.01046
+            "prob": 0.06517
           },
           {
             "bin_start": 18,
-            "prob": 0.00631
+            "prob": 0.05247
           },
           {
             "bin_start": 21,
-            "prob": 0.00361
+            "prob": 0.04006
           },
           {
             "bin_start": 24,
-            "prob": 0.00196
+            "prob": 0.02901
           },
           {
             "bin_start": 27,
-            "prob": 0.00101
+            "prob": 0.01993
           },
           {
             "bin_start": 30,
-            "prob": 0.00049
+            "prob": 0.01299
           },
           {
             "bin_start": 33,
-            "prob": 0.00023
+            "prob": 0.00802
           },
           {
             "bin_start": 36,
-            "prob": 0.0001
+            "prob": 0.0047
           },
           {
             "bin_start": 39,
-            "prob": 4e-05
+            "prob": 0.00261
+          },
+          {
+            "bin_start": 42,
+            "prob": 0.00138
+          },
+          {
+            "bin_start": 45,
+            "prob": 0.00069
+          },
+          {
+            "bin_start": 48,
+            "prob": 0.00033
+          },
+          {
+            "bin_start": 51,
+            "prob": 0.00015
+          },
+          {
+            "bin_start": 54,
+            "prob": 6e-05
+          },
+          {
+            "bin_start": 57,
+            "prob": 3e-05
           }
         ],
         "waterfall": [
           {
             "label": "Power rating",
-            "contribution": -11.57
+            "contribution": 2.12
           },
           {
             "label": "Home field",
@@ -409,7 +417,226 @@
           },
           {
             "label": "Rest",
-            "contribution": -0.0
+            "contribution": 0.31
+          },
+          {
+            "label": "Division game",
+            "contribution": 0.01
+          },
+          {
+            "label": "Trailing scoring form",
+            "contribution": 1.46
+          },
+          {
+            "label": "Weather / venue",
+            "contribution": -0.07
+          },
+          {
+            "label": "Pace",
+            "contribution": -0.17
+          },
+          {
+            "label": "Baseline (intercept)",
+            "contribution": 0.0
+          }
+        ],
+        "situational_flags": [
+          "Division game",
+          "High wind (17 mph)"
+        ]
+      }
+    },
+    {
+      "game_id": "2026_16_BUF_DEN",
+      "season": 2026,
+      "week": 16,
+      "home_team": "DEN",
+      "away_team": "BUF",
+      "market_source": "live",
+      "games_used": 224,
+      "model": {
+        "pred_home_margin": -2.14,
+        "pred_total": 53.11,
+        "home_win_prob": 0.4347,
+        "home_fair_moneyline": 130.1
+      },
+      "market": {
+        "spread_line": -3.0,
+        "spread_price": 102,
+        "total_line": 52.5,
+        "home_moneyline": 153,
+        "away_moneyline": -165,
+        "home_implied_prob": 0.3953
+      },
+      "edges": {
+        "spread_edge": 0.86,
+        "total_edge": 0.61,
+        "moneyline_edge": 0.0394,
+        "home_moneyline_ev": 0.0997
+      },
+      "projector": {
+        "proj_home_score": 25.5,
+        "proj_away_score": 27.6,
+        "cover_prob": 0.5263,
+        "margin_resid_std": 13.01,
+        "distribution": [
+          {
+            "bin_start": -57,
+            "prob": 2e-05
+          },
+          {
+            "bin_start": -54,
+            "prob": 5e-05
+          },
+          {
+            "bin_start": -51,
+            "prob": 0.00013
+          },
+          {
+            "bin_start": -48,
+            "prob": 0.00028
+          },
+          {
+            "bin_start": -45,
+            "prob": 0.0006
+          },
+          {
+            "bin_start": -42,
+            "prob": 0.00121
+          },
+          {
+            "bin_start": -39,
+            "prob": 0.00232
+          },
+          {
+            "bin_start": -36,
+            "prob": 0.00422
+          },
+          {
+            "bin_start": -33,
+            "prob": 0.00728
+          },
+          {
+            "bin_start": -30,
+            "prob": 0.0119
+          },
+          {
+            "bin_start": -27,
+            "prob": 0.01845
+          },
+          {
+            "bin_start": -24,
+            "prob": 0.02713
+          },
+          {
+            "bin_start": -21,
+            "prob": 0.03784
+          },
+          {
+            "bin_start": -18,
+            "prob": 0.05005
+          },
+          {
+            "bin_start": -15,
+            "prob": 0.0628
+          },
+          {
+            "bin_start": -12,
+            "prob": 0.07473
+          },
+          {
+            "bin_start": -9,
+            "prob": 0.08434
+          },
+          {
+            "bin_start": -6,
+            "prob": 0.09028
+          },
+          {
+            "bin_start": -3,
+            "prob": 0.09166
+          },
+          {
+            "bin_start": 0,
+            "prob": 0.08826
+          },
+          {
+            "bin_start": 3,
+            "prob": 0.08061
+          },
+          {
+            "bin_start": 6,
+            "prob": 0.06983
+          },
+          {
+            "bin_start": 9,
+            "prob": 0.05737
+          },
+          {
+            "bin_start": 12,
+            "prob": 0.04471
+          },
+          {
+            "bin_start": 15,
+            "prob": 0.03304
+          },
+          {
+            "bin_start": 18,
+            "prob": 0.02316
+          },
+          {
+            "bin_start": 21,
+            "prob": 0.0154
+          },
+          {
+            "bin_start": 24,
+            "prob": 0.00971
+          },
+          {
+            "bin_start": 27,
+            "prob": 0.00581
+          },
+          {
+            "bin_start": 30,
+            "prob": 0.0033
+          },
+          {
+            "bin_start": 33,
+            "prob": 0.00177
+          },
+          {
+            "bin_start": 36,
+            "prob": 0.0009
+          },
+          {
+            "bin_start": 39,
+            "prob": 0.00044
+          },
+          {
+            "bin_start": 42,
+            "prob": 0.0002
+          },
+          {
+            "bin_start": 45,
+            "prob": 9e-05
+          },
+          {
+            "bin_start": 48,
+            "prob": 4e-05
+          }
+        ],
+        "waterfall": [
+          {
+            "label": "Power rating",
+            "contribution": -4.99
+          },
+          {
+            "label": "Home field",
+            "contribution": 2.04
+          },
+          {
+            "label": "Rest",
+            "contribution": -0.32
           },
           {
             "label": "Division game",
@@ -417,7 +644,219 @@
           },
           {
             "label": "Trailing scoring form",
-            "contribution": -1.12
+            "contribution": 1.29
+          },
+          {
+            "label": "Weather / venue",
+            "contribution": -0.03
+          },
+          {
+            "label": "Pace",
+            "contribution": -0.12
+          },
+          {
+            "label": "Baseline (intercept)",
+            "contribution": 0.0
+          }
+        ],
+        "situational_flags": []
+      }
+    },
+    {
+      "game_id": "2026_16_LA_SEA",
+      "season": 2026,
+      "week": 16,
+      "home_team": "SEA",
+      "away_team": "LA",
+      "market_source": "schedule_fallback",
+      "games_used": 224,
+      "model": {
+        "pred_home_margin": 4.62,
+        "pred_total": 41.04,
+        "home_win_prob": 0.6387,
+        "home_fair_moneyline": -176.8
+      },
+      "market": {
+        "spread_line": 3.5,
+        "spread_price": null,
+        "total_line": 40.5,
+        "home_moneyline": -192.0,
+        "away_moneyline": 161.0,
+        "home_implied_prob": 0.6575
+      },
+      "edges": {
+        "spread_edge": 1.12,
+        "total_edge": 0.54,
+        "moneyline_edge": -0.0188,
+        "home_moneyline_ev": -0.0286
+      },
+      "projector": {
+        "proj_home_score": 22.8,
+        "proj_away_score": 18.2,
+        "cover_prob": 0.5343,
+        "margin_resid_std": 13.01,
+        "distribution": [
+          {
+            "bin_start": -48,
+            "prob": 4e-05
+          },
+          {
+            "bin_start": -45,
+            "prob": 0.0001
+          },
+          {
+            "bin_start": -42,
+            "prob": 0.00023
+          },
+          {
+            "bin_start": -39,
+            "prob": 0.0005
+          },
+          {
+            "bin_start": -36,
+            "prob": 0.00102
+          },
+          {
+            "bin_start": -33,
+            "prob": 0.00198
+          },
+          {
+            "bin_start": -30,
+            "prob": 0.00365
+          },
+          {
+            "bin_start": -27,
+            "prob": 0.00637
+          },
+          {
+            "bin_start": -24,
+            "prob": 0.01056
+          },
+          {
+            "bin_start": -21,
+            "prob": 0.01659
+          },
+          {
+            "bin_start": -18,
+            "prob": 0.02473
+          },
+          {
+            "bin_start": -15,
+            "prob": 0.03495
+          },
+          {
+            "bin_start": -12,
+            "prob": 0.04686
+          },
+          {
+            "bin_start": -9,
+            "prob": 0.05959
+          },
+          {
+            "bin_start": -6,
+            "prob": 0.07186
+          },
+          {
+            "bin_start": -3,
+            "prob": 0.0822
+          },
+          {
+            "bin_start": 0,
+            "prob": 0.08918
+          },
+          {
+            "bin_start": 3,
+            "prob": 0.09177
+          },
+          {
+            "bin_start": 6,
+            "prob": 0.08956
+          },
+          {
+            "bin_start": 9,
+            "prob": 0.0829
+          },
+          {
+            "bin_start": 12,
+            "prob": 0.07278
+          },
+          {
+            "bin_start": 15,
+            "prob": 0.06061
+          },
+          {
+            "bin_start": 18,
+            "prob": 0.04787
+          },
+          {
+            "bin_start": 21,
+            "prob": 0.03586
+          },
+          {
+            "bin_start": 24,
+            "prob": 0.02547
+          },
+          {
+            "bin_start": 27,
+            "prob": 0.01717
+          },
+          {
+            "bin_start": 30,
+            "prob": 0.01097
+          },
+          {
+            "bin_start": 33,
+            "prob": 0.00665
+          },
+          {
+            "bin_start": 36,
+            "prob": 0.00382
+          },
+          {
+            "bin_start": 39,
+            "prob": 0.00209
+          },
+          {
+            "bin_start": 42,
+            "prob": 0.00108
+          },
+          {
+            "bin_start": 45,
+            "prob": 0.00053
+          },
+          {
+            "bin_start": 48,
+            "prob": 0.00025
+          },
+          {
+            "bin_start": 51,
+            "prob": 0.00011
+          },
+          {
+            "bin_start": 54,
+            "prob": 5e-05
+          }
+        ],
+        "waterfall": [
+          {
+            "label": "Power rating",
+            "contribution": 1.21
+          },
+          {
+            "label": "Home field",
+            "contribution": 2.04
+          },
+          {
+            "label": "Rest",
+            "contribution": 0.31
+          },
+          {
+            "label": "Division game",
+            "contribution": 0.01
+          },
+          {
+            "label": "Trailing scoring form",
+            "contribution": 1.1
           },
           {
             "label": "Weather / venue",
@@ -429,413 +868,197 @@
           },
           {
             "label": "Baseline (intercept)",
-            "contribution": -0.0
-          }
-        ],
-        "situational_flags": []
-      }
-    },
-    {
-      "game_id": "2026_15_CHI_BUF",
-      "season": 2026,
-      "week": 15,
-      "home_team": "BUF",
-      "away_team": "CHI",
-      "market_source": "live",
-      "games_used": 208,
-      "model": {
-        "pred_home_margin": 3.31,
-        "pred_total": 57.08,
-        "home_win_prob": 0.6003,
-        "home_fair_moneyline": -150.2
-      },
-      "market": {
-        "spread_line": 3.5,
-        "spread_price": 100,
-        "total_line": 56.5,
-        "home_moneyline": -176,
-        "away_moneyline": 165,
-        "home_implied_prob": 0.6377
-      },
-      "edges": {
-        "spread_edge": -0.19,
-        "total_edge": 0.58,
-        "moneyline_edge": -0.0374,
-        "home_moneyline_ev": -0.0587
-      },
-      "projector": {
-        "proj_home_score": 30.2,
-        "proj_away_score": 26.9,
-        "cover_prob": 0.4942,
-        "margin_resid_std": 13.03,
-        "distribution": [
-          {
-            "bin_start": -51,
-            "prob": 3e-05
-          },
-          {
-            "bin_start": -48,
-            "prob": 6e-05
-          },
-          {
-            "bin_start": -45,
-            "prob": 0.00015
-          },
-          {
-            "bin_start": -42,
-            "prob": 0.00033
-          },
-          {
-            "bin_start": -39,
-            "prob": 0.00069
-          },
-          {
-            "bin_start": -36,
-            "prob": 0.00138
-          },
-          {
-            "bin_start": -33,
-            "prob": 0.00262
-          },
-          {
-            "bin_start": -30,
-            "prob": 0.00471
-          },
-          {
-            "bin_start": -27,
-            "prob": 0.00803
-          },
-          {
-            "bin_start": -24,
-            "prob": 0.01299
-          },
-          {
-            "bin_start": -21,
-            "prob": 0.01993
-          },
-          {
-            "bin_start": -18,
-            "prob": 0.02899
-          },
-          {
-            "bin_start": -15,
-            "prob": 0.04002
-          },
-          {
-            "bin_start": -12,
-            "prob": 0.05239
-          },
-          {
-            "bin_start": -9,
-            "prob": 0.06507
-          },
-          {
-            "bin_start": -6,
-            "prob": 0.07665
-          },
-          {
-            "bin_start": -3,
-            "prob": 0.08566
-          },
-          {
-            "bin_start": 0,
-            "prob": 0.0908
-          },
-          {
-            "bin_start": 3,
-            "prob": 0.09129
-          },
-          {
-            "bin_start": 6,
-            "prob": 0.08707
-          },
-          {
-            "bin_start": 9,
-            "prob": 0.07877
-          },
-          {
-            "bin_start": 12,
-            "prob": 0.0676
-          },
-          {
-            "bin_start": 15,
-            "prob": 0.05503
-          },
-          {
-            "bin_start": 18,
-            "prob": 0.04249
-          },
-          {
-            "bin_start": 21,
-            "prob": 0.03112
-          },
-          {
-            "bin_start": 24,
-            "prob": 0.02162
-          },
-          {
-            "bin_start": 27,
-            "prob": 0.01425
-          },
-          {
-            "bin_start": 30,
-            "prob": 0.00891
-          },
-          {
-            "bin_start": 33,
-            "prob": 0.00528
-          },
-          {
-            "bin_start": 36,
-            "prob": 0.00297
-          },
-          {
-            "bin_start": 39,
-            "prob": 0.00159
-          },
-          {
-            "bin_start": 42,
-            "prob": 0.0008
-          },
-          {
-            "bin_start": 45,
-            "prob": 0.00039
-          },
-          {
-            "bin_start": 48,
-            "prob": 0.00018
-          },
-          {
-            "bin_start": 51,
-            "prob": 8e-05
-          },
-          {
-            "bin_start": 54,
-            "prob": 3e-05
-          }
-        ],
-        "waterfall": [
-          {
-            "label": "Power rating",
-            "contribution": 0.35
-          },
-          {
-            "label": "Home field",
-            "contribution": 2.04
-          },
-          {
-            "label": "Rest",
-            "contribution": -0.0
-          },
-          {
-            "label": "Division game",
-            "contribution": -0.01
-          },
-          {
-            "label": "Trailing scoring form",
-            "contribution": 1.4
-          },
-          {
-            "label": "Weather / venue",
-            "contribution": -0.06
-          },
-          {
-            "label": "Pace",
-            "contribution": -0.41
-          },
-          {
-            "label": "Baseline (intercept)",
-            "contribution": -0.0
+            "contribution": 0.0
           }
         ],
         "situational_flags": [
-          "Cold weather (30\u00b0F)"
+          "Division game"
         ]
       }
     },
     {
-      "game_id": "2026_15_CIN_CAR",
+      "game_id": "2026_16_CIN_IND",
       "season": 2026,
-      "week": 15,
-      "home_team": "CAR",
+      "week": 16,
+      "home_team": "IND",
       "away_team": "CIN",
       "market_source": "live",
-      "games_used": 208,
+      "games_used": 224,
       "model": {
-        "pred_home_margin": -0.8,
-        "pred_total": 55.96,
-        "home_win_prob": 0.4756,
-        "home_fair_moneyline": 110.3
+        "pred_home_margin": -2.72,
+        "pred_total": 53.85,
+        "home_win_prob": 0.4171,
+        "home_fair_moneyline": 139.8
       },
       "market": {
-        "spread_line": -3.5,
-        "spread_price": -110,
-        "total_line": 56.0,
-        "home_moneyline": 161,
-        "away_moneyline": -178,
-        "home_implied_prob": 0.3831
+        "spread_line": -7.0,
+        "spread_price": -107,
+        "total_line": 53.5,
+        "home_moneyline": 300,
+        "away_moneyline": -330,
+        "home_implied_prob": 0.25
       },
       "edges": {
-        "spread_edge": 2.7,
-        "total_edge": -0.04,
-        "moneyline_edge": 0.0924,
-        "home_moneyline_ev": 0.2413
+        "spread_edge": 4.28,
+        "total_edge": 0.35,
+        "moneyline_edge": 0.1671,
+        "home_moneyline_ev": 0.6683
       },
       "projector": {
-        "proj_home_score": 27.6,
-        "proj_away_score": 28.4,
-        "cover_prob": 0.5822,
-        "margin_resid_std": 13.03,
+        "proj_home_score": 25.6,
+        "proj_away_score": 28.3,
+        "cover_prob": 0.6288,
+        "margin_resid_std": 13.01,
         "distribution": [
           {
+            "bin_start": -57,
+            "prob": 3e-05
+          },
+          {
             "bin_start": -54,
-            "prob": 4e-05
+            "prob": 6e-05
           },
           {
             "bin_start": -51,
-            "prob": 9e-05
+            "prob": 0.00015
           },
           {
             "bin_start": -48,
-            "prob": 0.0002
+            "prob": 0.00033
           },
           {
             "bin_start": -45,
-            "prob": 0.00044
+            "prob": 0.00069
           },
           {
             "bin_start": -42,
-            "prob": 0.0009
+            "prob": 0.00138
           },
           {
             "bin_start": -39,
-            "prob": 0.00176
+            "prob": 0.00262
           },
           {
             "bin_start": -36,
-            "prob": 0.00327
+            "prob": 0.00472
           },
           {
             "bin_start": -33,
-            "prob": 0.00577
+            "prob": 0.00805
           },
           {
             "bin_start": -30,
-            "prob": 0.00965
+            "prob": 0.01302
           },
           {
             "bin_start": -27,
-            "prob": 0.01531
+            "prob": 0.01997
           },
           {
             "bin_start": -24,
-            "prob": 0.02303
+            "prob": 0.02907
           },
           {
             "bin_start": -21,
-            "prob": 0.03286
+            "prob": 0.04013
           },
           {
             "bin_start": -18,
-            "prob": 0.04448
+            "prob": 0.05253
           },
           {
             "bin_start": -15,
-            "prob": 0.05711
+            "prob": 0.06523
           },
           {
             "bin_start": -12,
-            "prob": 0.06955
+            "prob": 0.07683
           },
           {
             "bin_start": -9,
-            "prob": 0.08036
+            "prob": 0.08582
           },
           {
             "bin_start": -6,
-            "prob": 0.08806
+            "prob": 0.09092
           },
           {
             "bin_start": -3,
-            "prob": 0.09154
+            "prob": 0.09137
           },
           {
             "bin_start": 0,
-            "prob": 0.09026
+            "prob": 0.08708
           },
           {
             "bin_start": 3,
-            "prob": 0.08443
+            "prob": 0.07872
           },
           {
             "bin_start": 6,
-            "prob": 0.07491
+            "prob": 0.06749
           },
           {
             "bin_start": 9,
-            "prob": 0.06304
+            "prob": 0.05488
           },
           {
             "bin_start": 12,
-            "prob": 0.05033
+            "prob": 0.04233
           },
           {
             "bin_start": 15,
-            "prob": 0.03811
+            "prob": 0.03096
           },
           {
             "bin_start": 18,
-            "prob": 0.02737
+            "prob": 0.02148
           },
           {
             "bin_start": 21,
-            "prob": 0.01865
+            "prob": 0.01414
           },
           {
             "bin_start": 24,
-            "prob": 0.01205
+            "prob": 0.00882
           },
           {
             "bin_start": 27,
-            "prob": 0.00739
+            "prob": 0.00522
           },
           {
             "bin_start": 30,
-            "prob": 0.0043
+            "prob": 0.00293
           },
           {
             "bin_start": 33,
-            "prob": 0.00237
+            "prob": 0.00156
           },
           {
             "bin_start": 36,
-            "prob": 0.00124
+            "prob": 0.00079
           },
           {
             "bin_start": 39,
-            "prob": 0.00062
+            "prob": 0.00038
           },
           {
             "bin_start": 42,
-            "prob": 0.00029
+            "prob": 0.00017
           },
           {
             "bin_start": 45,
-            "prob": 0.00013
+            "prob": 7e-05
           },
           {
             "bin_start": 48,
-            "prob": 5e-05
-          },
-          {
-            "bin_start": 51,
-            "prob": 2e-05
+            "prob": 3e-05
           }
         ],
         "waterfall": [
           {
             "label": "Power rating",
-            "contribution": -3.59
+            "contribution": -4.1
           },
           {
             "label": "Home field",
@@ -851,203 +1074,207 @@
           },
           {
             "label": "Trailing scoring form",
-            "contribution": 0.88
+            "contribution": -0.66
           },
           {
             "label": "Weather / venue",
-            "contribution": -0.03
+            "contribution": -0.04
           },
           {
             "label": "Pace",
-            "contribution": -0.08
+            "contribution": 0.05
           },
           {
             "label": "Baseline (intercept)",
-            "contribution": -0.0
+            "contribution": 0.0
           }
         ],
         "situational_flags": []
       }
     },
     {
-      "game_id": "2026_15_MIA_GB",
+      "game_id": "2026_16_WAS_MIN",
       "season": 2026,
-      "week": 15,
-      "home_team": "GB",
-      "away_team": "MIA",
+      "week": 16,
+      "home_team": "MIN",
+      "away_team": "WAS",
       "market_source": "live",
-      "games_used": 208,
+      "games_used": 224,
       "model": {
-        "pred_home_margin": 10.32,
-        "pred_total": 42.88,
-        "home_win_prob": 0.7859,
-        "home_fair_moneyline": -367.2
+        "pred_home_margin": 7.02,
+        "pred_total": 43.44,
+        "home_win_prob": 0.7052,
+        "home_fair_moneyline": -239.2
       },
       "market": {
-        "spread_line": 13.5,
-        "spread_price": -106,
-        "total_line": 43.0,
-        "home_moneyline": -850,
-        "away_moneyline": 810,
-        "home_implied_prob": 0.8947
+        "spread_line": 7.0,
+        "spread_price": 100,
+        "total_line": 42.5,
+        "home_moneyline": -300,
+        "away_moneyline": 275,
+        "home_implied_prob": 0.75
       },
       "edges": {
-        "spread_edge": -3.18,
-        "total_edge": -0.12,
-        "moneyline_edge": -0.1088,
-        "home_moneyline_ev": -0.1216
+        "spread_edge": 0.02,
+        "total_edge": 0.94,
+        "moneyline_edge": -0.0448,
+        "home_moneyline_ev": -0.0597
       },
       "projector": {
-        "proj_home_score": 26.6,
-        "proj_away_score": 16.3,
-        "cover_prob": 0.4037,
-        "margin_resid_std": 13.03,
+        "proj_home_score": 25.2,
+        "proj_away_score": 18.2,
+        "cover_prob": 0.5006,
+        "margin_resid_std": 13.01,
         "distribution": [
           {
-            "bin_start": -42,
+            "bin_start": -48,
+            "prob": 2e-05
+          },
+          {
+            "bin_start": -45,
             "prob": 5e-05
           },
           {
+            "bin_start": -42,
+            "prob": 0.00012
+          },
+          {
             "bin_start": -39,
-            "prob": 0.00011
+            "prob": 0.00027
           },
           {
             "bin_start": -36,
-            "prob": 0.00025
+            "prob": 0.00058
           },
           {
             "bin_start": -33,
-            "prob": 0.00054
+            "prob": 0.00117
           },
           {
             "bin_start": -30,
-            "prob": 0.0011
+            "prob": 0.00225
           },
           {
             "bin_start": -27,
-            "prob": 0.00212
+            "prob": 0.0041
           },
           {
             "bin_start": -24,
-            "prob": 0.00389
+            "prob": 0.00708
           },
           {
             "bin_start": -21,
-            "prob": 0.00675
+            "prob": 0.01161
           },
           {
             "bin_start": -18,
-            "prob": 0.01111
+            "prob": 0.01805
           },
           {
             "bin_start": -15,
-            "prob": 0.01735
+            "prob": 0.02661
           },
           {
             "bin_start": -12,
-            "prob": 0.02569
+            "prob": 0.03722
           },
           {
             "bin_start": -9,
-            "prob": 0.0361
+            "prob": 0.04938
           },
           {
             "bin_start": -6,
-            "prob": 0.04812
+            "prob": 0.06212
           },
           {
             "bin_start": -3,
-            "prob": 0.06084
+            "prob": 0.07413
           },
           {
             "bin_start": 0,
-            "prob": 0.07296
+            "prob": 0.08391
           },
           {
             "bin_start": 3,
-            "prob": 0.08299
+            "prob": 0.09007
           },
           {
             "bin_start": 6,
-            "prob": 0.08955
+            "prob": 0.09171
           },
           {
             "bin_start": 9,
-            "prob": 0.09166
+            "prob": 0.08856
           },
           {
             "bin_start": 12,
-            "prob": 0.089
+            "prob": 0.08111
           },
           {
             "bin_start": 15,
-            "prob": 0.08196
+            "prob": 0.07046
           },
           {
             "bin_start": 18,
-            "prob": 0.07161
+            "prob": 0.05806
           },
           {
             "bin_start": 21,
-            "prob": 0.05934
+            "prob": 0.04537
           },
           {
             "bin_start": 24,
-            "prob": 0.04664
+            "prob": 0.03363
           },
           {
             "bin_start": 27,
-            "prob": 0.03478
+            "prob": 0.02364
           },
           {
             "bin_start": 30,
-            "prob": 0.0246
+            "prob": 0.01576
           },
           {
             "bin_start": 33,
-            "prob": 0.0165
+            "prob": 0.00997
           },
           {
             "bin_start": 36,
-            "prob": 0.0105
+            "prob": 0.00598
           },
           {
             "bin_start": 39,
-            "prob": 0.00634
+            "prob": 0.0034
           },
           {
             "bin_start": 42,
-            "prob": 0.00363
+            "prob": 0.00184
           },
           {
             "bin_start": 45,
-            "prob": 0.00197
+            "prob": 0.00094
           },
           {
             "bin_start": 48,
-            "prob": 0.00102
+            "prob": 0.00046
           },
           {
             "bin_start": 51,
-            "prob": 0.0005
+            "prob": 0.00021
           },
           {
             "bin_start": 54,
-            "prob": 0.00023
+            "prob": 9e-05
           },
           {
             "bin_start": 57,
-            "prob": 0.0001
-          },
-          {
-            "bin_start": 60,
             "prob": 4e-05
           }
         ],
         "waterfall": [
           {
             "label": "Power rating",
-            "contribution": 8.48
+            "contribution": 4.95
           },
           {
             "label": "Home field",
@@ -1063,57 +1290,59 @@
           },
           {
             "label": "Trailing scoring form",
-            "contribution": 0.12
+            "contribution": 0.0
           },
           {
             "label": "Weather / venue",
-            "contribution": -0.05
+            "contribution": -0.02
           },
           {
             "label": "Pace",
-            "contribution": -0.26
+            "contribution": 0.06
           },
           {
             "label": "Baseline (intercept)",
-            "contribution": -0.0
+            "contribution": 0.0
           }
         ],
-        "situational_flags": []
+        "situational_flags": [
+          "Dome / indoor"
+        ]
       }
     },
     {
-      "game_id": "2026_15_JAX_HOU",
+      "game_id": "2026_16_TB_ATL",
       "season": 2026,
-      "week": 15,
-      "home_team": "HOU",
-      "away_team": "JAX",
+      "week": 16,
+      "home_team": "ATL",
+      "away_team": "TB",
       "market_source": "live",
-      "games_used": 208,
+      "games_used": 224,
       "model": {
-        "pred_home_margin": -2.36,
-        "pred_total": 41.15,
-        "home_win_prob": 0.4281,
-        "home_fair_moneyline": 133.6
+        "pred_home_margin": -2.4,
+        "pred_total": 42.92,
+        "home_win_prob": 0.4267,
+        "home_fair_moneyline": 134.3
       },
       "market": {
-        "spread_line": 4.5,
-        "spread_price": 100,
-        "total_line": 40.5,
-        "home_moneyline": -200,
-        "away_moneyline": 180,
-        "home_implied_prob": 0.6667
+        "spread_line": -2.5,
+        "spread_price": -106,
+        "total_line": 43.0,
+        "home_moneyline": 136,
+        "away_moneyline": -150,
+        "home_implied_prob": 0.4237
       },
       "edges": {
-        "spread_edge": -6.86,
-        "total_edge": 0.65,
-        "moneyline_edge": -0.2386,
-        "home_moneyline_ev": -0.3579
+        "spread_edge": 0.1,
+        "total_edge": -0.08,
+        "moneyline_edge": 0.003,
+        "home_moneyline_ev": 0.0071
       },
       "projector": {
-        "proj_home_score": 19.4,
-        "proj_away_score": 21.8,
-        "cover_prob": 0.2992,
-        "margin_resid_std": 13.03,
+        "proj_home_score": 20.3,
+        "proj_away_score": 22.7,
+        "cover_prob": 0.503,
+        "margin_resid_std": 13.01,
         "distribution": [
           {
             "bin_start": -57,
@@ -1145,51 +1374,51 @@
           },
           {
             "bin_start": -36,
-            "prob": 0.00443
+            "prob": 0.00444
           },
           {
             "bin_start": -33,
-            "prob": 0.00759
+            "prob": 0.00762
           },
           {
             "bin_start": -30,
-            "prob": 0.01235
+            "prob": 0.01239
           },
           {
             "bin_start": -27,
-            "prob": 0.01906
+            "prob": 0.01913
           },
           {
             "bin_start": -24,
-            "prob": 0.02789
+            "prob": 0.02799
           },
           {
             "bin_start": -21,
-            "prob": 0.03873
+            "prob": 0.03886
           },
           {
             "bin_start": -18,
-            "prob": 0.051
+            "prob": 0.05117
           },
           {
             "bin_start": -15,
-            "prob": 0.0637
+            "prob": 0.0639
           },
           {
             "bin_start": -12,
-            "prob": 0.07548
+            "prob": 0.07568
           },
           {
             "bin_start": -9,
-            "prob": 0.08484
+            "prob": 0.08502
           },
           {
             "bin_start": -6,
-            "prob": 0.09045
+            "prob": 0.09059
           },
           {
             "bin_start": -3,
-            "prob": 0.09147
+            "prob": 0.09155
           },
           {
             "bin_start": 0,
@@ -1197,55 +1426,55 @@
           },
           {
             "bin_start": 3,
-            "prob": 0.07985
+            "prob": 0.07977
           },
           {
             "bin_start": 6,
-            "prob": 0.06892
+            "prob": 0.06879
           },
           {
             "bin_start": 9,
-            "prob": 0.05643
+            "prob": 0.05625
           },
           {
             "bin_start": 12,
-            "prob": 0.04383
+            "prob": 0.04363
           },
           {
             "bin_start": 15,
-            "prob": 0.03229
+            "prob": 0.0321
           },
           {
             "bin_start": 18,
-            "prob": 0.02256
+            "prob": 0.0224
           },
           {
             "bin_start": 21,
-            "prob": 0.01496
+            "prob": 0.01482
           },
           {
             "bin_start": 24,
-            "prob": 0.0094
+            "prob": 0.0093
           },
           {
             "bin_start": 27,
-            "prob": 0.00561
+            "prob": 0.00554
           },
           {
             "bin_start": 30,
-            "prob": 0.00317
+            "prob": 0.00313
           },
           {
             "bin_start": 33,
-            "prob": 0.0017
+            "prob": 0.00167
           },
           {
             "bin_start": 36,
-            "prob": 0.00087
+            "prob": 0.00085
           },
           {
             "bin_start": 39,
-            "prob": 0.00042
+            "prob": 0.00041
           },
           {
             "bin_start": 42,
@@ -1263,7 +1492,7 @@
         "waterfall": [
           {
             "label": "Power rating",
-            "contribution": -5.97
+            "contribution": -2.77
           },
           {
             "label": "Home field",
@@ -1271,7 +1500,7 @@
           },
           {
             "label": "Rest",
-            "contribution": 0.33
+            "contribution": -0.0
           },
           {
             "label": "Division game",
@@ -1279,19 +1508,19 @@
           },
           {
             "label": "Trailing scoring form",
-            "contribution": 1.5
+            "contribution": -1.6
           },
           {
             "label": "Weather / venue",
-            "contribution": 0.0
+            "contribution": -0.02
           },
           {
             "label": "Pace",
-            "contribution": -0.27
+            "contribution": -0.06
           },
           {
             "label": "Baseline (intercept)",
-            "contribution": -0.0
+            "contribution": 0.0
           }
         ],
         "situational_flags": [
@@ -1300,38 +1529,38 @@
       }
     },
     {
-      "game_id": "2026_15_CLE_NYG",
+      "game_id": "2026_16_CLE_BAL",
       "season": 2026,
-      "week": 15,
-      "home_team": "NYG",
+      "week": 16,
+      "home_team": "BAL",
       "away_team": "CLE",
       "market_source": "live",
-      "games_used": 208,
+      "games_used": 224,
       "model": {
-        "pred_home_margin": 1.96,
-        "pred_total": 41.89,
-        "home_win_prob": 0.5599,
-        "home_fair_moneyline": -127.2
+        "pred_home_margin": 2.04,
+        "pred_total": 40.92,
+        "home_win_prob": 0.5624,
+        "home_fair_moneyline": -128.5
       },
       "market": {
         "spread_line": 3.0,
-        "spread_price": 100,
-        "total_line": 41.5,
-        "home_moneyline": -150,
-        "away_moneyline": 140,
-        "home_implied_prob": 0.6
+        "spread_price": -103,
+        "total_line": 41.0,
+        "home_moneyline": -142,
+        "away_moneyline": 130,
+        "home_implied_prob": 0.5868
       },
       "edges": {
-        "spread_edge": -1.04,
-        "total_edge": 0.39,
-        "moneyline_edge": -0.0401,
-        "home_moneyline_ev": -0.0669
+        "spread_edge": -0.96,
+        "total_edge": -0.08,
+        "moneyline_edge": -0.0244,
+        "home_moneyline_ev": -0.0416
       },
       "projector": {
-        "proj_home_score": 21.9,
-        "proj_away_score": 20.0,
-        "cover_prob": 0.4682,
-        "margin_resid_std": 13.03,
+        "proj_home_score": 21.5,
+        "proj_away_score": 19.4,
+        "cover_prob": 0.4707,
+        "margin_resid_std": 13.01,
         "distribution": [
           {
             "bin_start": -51,
@@ -1347,119 +1576,119 @@
           },
           {
             "bin_start": -42,
-            "prob": 0.00046
+            "prob": 0.00045
           },
           {
             "bin_start": -39,
-            "prob": 0.00095
+            "prob": 0.00093
           },
           {
             "bin_start": -36,
-            "prob": 0.00186
+            "prob": 0.00181
           },
           {
             "bin_start": -33,
-            "prob": 0.00343
+            "prob": 0.00336
           },
           {
             "bin_start": -30,
-            "prob": 0.00603
+            "prob": 0.00591
           },
           {
             "bin_start": -27,
-            "prob": 0.01003
+            "prob": 0.00987
           },
           {
             "bin_start": -24,
-            "prob": 0.01584
+            "prob": 0.01562
           },
           {
             "bin_start": -21,
-            "prob": 0.02374
+            "prob": 0.02345
           },
           {
             "bin_start": -18,
-            "prob": 0.03373
+            "prob": 0.0334
           },
           {
             "bin_start": -15,
-            "prob": 0.04546
+            "prob": 0.04511
           },
           {
             "bin_start": -12,
-            "prob": 0.05813
+            "prob": 0.05779
           },
           {
             "bin_start": -9,
-            "prob": 0.0705
+            "prob": 0.07022
           },
           {
             "bin_start": -6,
-            "prob": 0.0811
+            "prob": 0.08092
           },
           {
             "bin_start": -3,
-            "prob": 0.08851
+            "prob": 0.08845
           },
           {
             "bin_start": 0,
-            "prob": 0.09162
+            "prob": 0.09169
           },
           {
             "bin_start": 3,
-            "prob": 0.08996
+            "prob": 0.09015
           },
           {
             "bin_start": 6,
-            "prob": 0.08379
+            "prob": 0.08408
           },
           {
             "bin_start": 9,
-            "prob": 0.07402
+            "prob": 0.07437
           },
           {
             "bin_start": 12,
-            "prob": 0.06204
+            "prob": 0.06239
           },
           {
             "bin_start": 15,
-            "prob": 0.04931
+            "prob": 0.04964
           },
           {
             "bin_start": 18,
-            "prob": 0.03719
+            "prob": 0.03746
           },
           {
             "bin_start": 21,
-            "prob": 0.0266
+            "prob": 0.02681
           },
           {
             "bin_start": 24,
-            "prob": 0.01805
+            "prob": 0.0182
           },
           {
             "bin_start": 27,
-            "prob": 0.01161
+            "prob": 0.01172
           },
           {
             "bin_start": 30,
-            "prob": 0.00709
+            "prob": 0.00716
           },
           {
             "bin_start": 33,
-            "prob": 0.00411
+            "prob": 0.00415
           },
           {
             "bin_start": 36,
-            "prob": 0.00226
+            "prob": 0.00228
           },
           {
             "bin_start": 39,
-            "prob": 0.00118
+            "prob": 0.00119
           },
           {
             "bin_start": 42,
-            "prob": 0.00058
+            "prob": 0.00059
           },
           {
             "bin_start": 45,
@@ -1481,441 +1710,7 @@
         "waterfall": [
           {
             "label": "Power rating",
-            "contribution": 0.63
-          },
-          {
-            "label": "Home field",
-            "contribution": 2.04
-          },
-          {
-            "label": "Rest",
-            "contribution": -0.0
-          },
-          {
-            "label": "Division game",
-            "contribution": -0.01
-          },
-          {
-            "label": "Trailing scoring form",
-            "contribution": -0.44
-          },
-          {
-            "label": "Weather / venue",
-            "contribution": -0.05
-          },
-          {
-            "label": "Pace",
-            "contribution": -0.21
-          },
-          {
-            "label": "Baseline (intercept)",
-            "contribution": -0.0
-          }
-        ],
-        "situational_flags": []
-      }
-    },
-    {
-      "game_id": "2026_15_BAL_PIT",
-      "season": 2026,
-      "week": 15,
-      "home_team": "PIT",
-      "away_team": "BAL",
-      "market_source": "live",
-      "games_used": 208,
-      "model": {
-        "pred_home_margin": 5.08,
-        "pred_total": 39.85,
-        "home_win_prob": 0.6516,
-        "home_fair_moneyline": -187.1
-      },
-      "market": {
-        "spread_line": 2.5,
-        "spread_price": -109,
-        "total_line": 40.0,
-        "home_moneyline": -140,
-        "away_moneyline": 126,
-        "home_implied_prob": 0.5833
-      },
-      "edges": {
-        "spread_edge": 2.58,
-        "total_edge": -0.15,
-        "moneyline_edge": 0.0683,
-        "home_moneyline_ev": 0.1171
-      },
-      "projector": {
-        "proj_home_score": 22.5,
-        "proj_away_score": 17.4,
-        "cover_prob": 0.5784,
-        "margin_resid_std": 13.03,
-        "distribution": [
-          {
-            "bin_start": -48,
-            "prob": 4e-05
-          },
-          {
-            "bin_start": -45,
-            "prob": 9e-05
-          },
-          {
-            "bin_start": -42,
-            "prob": 0.00021
-          },
-          {
-            "bin_start": -39,
-            "prob": 0.00045
-          },
-          {
-            "bin_start": -36,
-            "prob": 0.00093
-          },
-          {
-            "bin_start": -33,
-            "prob": 0.00181
-          },
-          {
-            "bin_start": -30,
-            "prob": 0.00336
-          },
-          {
-            "bin_start": -27,
-            "prob": 0.0059
-          },
-          {
-            "bin_start": -24,
-            "prob": 0.00985
-          },
-          {
-            "bin_start": -21,
-            "prob": 0.01559
-          },
-          {
-            "bin_start": -18,
-            "prob": 0.02339
-          },
-          {
-            "bin_start": -15,
-            "prob": 0.03331
-          },
-          {
-            "bin_start": -12,
-            "prob": 0.04499
-          },
-          {
-            "bin_start": -9,
-            "prob": 0.05764
-          },
-          {
-            "bin_start": -6,
-            "prob": 0.07005
-          },
-          {
-            "bin_start": -3,
-            "prob": 0.08075
-          },
-          {
-            "bin_start": 0,
-            "prob": 0.0883
-          },
-          {
-            "bin_start": 3,
-            "prob": 0.09158
-          },
-          {
-            "bin_start": 6,
-            "prob": 0.09011
-          },
-          {
-            "bin_start": 9,
-            "prob": 0.0841
-          },
-          {
-            "bin_start": 12,
-            "prob": 0.07445
-          },
-          {
-            "bin_start": 15,
-            "prob": 0.06252
-          },
-          {
-            "bin_start": 18,
-            "prob": 0.0498
-          },
-          {
-            "bin_start": 21,
-            "prob": 0.03763
-          },
-          {
-            "bin_start": 24,
-            "prob": 0.02697
-          },
-          {
-            "bin_start": 27,
-            "prob": 0.01833
-          },
-          {
-            "bin_start": 30,
-            "prob": 0.01182
-          },
-          {
-            "bin_start": 33,
-            "prob": 0.00723
-          },
-          {
-            "bin_start": 36,
-            "prob": 0.0042
-          },
-          {
-            "bin_start": 39,
-            "prob": 0.00231
-          },
-          {
-            "bin_start": 42,
-            "prob": 0.00121
-          },
-          {
-            "bin_start": 45,
-            "prob": 0.0006
-          },
-          {
-            "bin_start": 48,
-            "prob": 0.00028
-          },
-          {
-            "bin_start": 51,
-            "prob": 0.00013
-          },
-          {
-            "bin_start": 54,
-            "prob": 5e-05
-          },
-          {
-            "bin_start": 57,
-            "prob": 2e-05
-          }
-        ],
-        "waterfall": [
-          {
-            "label": "Power rating",
-            "contribution": 3.58
-          },
-          {
-            "label": "Home field",
-            "contribution": 2.04
-          },
-          {
-            "label": "Rest",
-            "contribution": -0.33
-          },
-          {
-            "label": "Division game",
-            "contribution": 0.01
-          },
-          {
-            "label": "Trailing scoring form",
-            "contribution": -0.16
-          },
-          {
-            "label": "Weather / venue",
-            "contribution": -0.05
-          },
-          {
-            "label": "Pace",
-            "contribution": -0.01
-          },
-          {
-            "label": "Baseline (intercept)",
-            "contribution": -0.0
-          }
-        ],
-        "situational_flags": [
-          "Division game"
-        ]
-      }
-    },
-    {
-      "game_id": "2026_15_NO_TB",
-      "season": 2026,
-      "week": 15,
-      "home_team": "TB",
-      "away_team": "NO",
-      "market_source": "live",
-      "games_used": 208,
-      "model": {
-        "pred_home_margin": 6.97,
-        "pred_total": 43.04,
-        "home_win_prob": 0.7036,
-        "home_fair_moneyline": -237.4
-      },
-      "market": {
-        "spread_line": 6.5,
-        "spread_price": -109,
-        "total_line": 43.0,
-        "home_moneyline": -286,
-        "away_moneyline": 265,
-        "home_implied_prob": 0.7409
-      },
-      "edges": {
-        "spread_edge": 0.47,
-        "total_edge": 0.04,
-        "moneyline_edge": -0.0373,
-        "home_moneyline_ev": -0.0504
-      },
-      "projector": {
-        "proj_home_score": 25.0,
-        "proj_away_score": 18.0,
-        "cover_prob": 0.5143,
-        "margin_resid_std": 13.03,
-        "distribution": [
-          {
-            "bin_start": -48,
-            "prob": 2e-05
-          },
-          {
-            "bin_start": -45,
-            "prob": 5e-05
-          },
-          {
-            "bin_start": -42,
-            "prob": 0.00012
-          },
-          {
-            "bin_start": -39,
-            "prob": 0.00028
-          },
-          {
-            "bin_start": -36,
-            "prob": 0.00059
-          },
-          {
-            "bin_start": -33,
-            "prob": 0.00119
-          },
-          {
-            "bin_start": -30,
-            "prob": 0.00229
-          },
-          {
-            "bin_start": -27,
-            "prob": 0.00416
-          },
-          {
-            "bin_start": -24,
-            "prob": 0.00718
-          },
-          {
-            "bin_start": -21,
-            "prob": 0.01175
-          },
-          {
-            "bin_start": -18,
-            "prob": 0.01823
-          },
-          {
-            "bin_start": -15,
-            "prob": 0.02683
-          },
-          {
-            "bin_start": -12,
-            "prob": 0.03746
-          },
-          {
-            "bin_start": -9,
-            "prob": 0.04962
-          },
-          {
-            "bin_start": -6,
-            "prob": 0.06234
-          },
-          {
-            "bin_start": -3,
-            "prob": 0.07429
-          },
-          {
-            "bin_start": 0,
-            "prob": 0.08398
-          },
-          {
-            "bin_start": 3,
-            "prob": 0.09005
-          },
-          {
-            "bin_start": 6,
-            "prob": 0.0916
-          },
-          {
-            "bin_start": 9,
-            "prob": 0.08838
-          },
-          {
-            "bin_start": 12,
-            "prob": 0.08088
-          },
-          {
-            "bin_start": 15,
-            "prob": 0.07022
-          },
-          {
-            "bin_start": 18,
-            "prob": 0.05782
-          },
-          {
-            "bin_start": 21,
-            "prob": 0.04517
-          },
-          {
-            "bin_start": 24,
-            "prob": 0.03347
-          },
-          {
-            "bin_start": 27,
-            "prob": 0.02352
-          },
-          {
-            "bin_start": 30,
-            "prob": 0.01568
-          },
-          {
-            "bin_start": 33,
-            "prob": 0.00992
-          },
-          {
-            "bin_start": 36,
-            "prob": 0.00595
-          },
-          {
-            "bin_start": 39,
-            "prob": 0.00339
-          },
-          {
-            "bin_start": 42,
-            "prob": 0.00183
-          },
-          {
-            "bin_start": 45,
-            "prob": 0.00094
-          },
-          {
-            "bin_start": 48,
-            "prob": 0.00045
-          },
-          {
-            "bin_start": 51,
-            "prob": 0.00021
-          },
-          {
-            "bin_start": 54,
-            "prob": 9e-05
-          },
-          {
-            "bin_start": 57,
-            "prob": 4e-05
-          }
-        ],
-        "waterfall": [
-          {
-            "label": "Power rating",
-            "contribution": 5.34
+            "contribution": 0.39
           },
           {
             "label": "Home field",
@@ -1931,869 +1726,7 @@
           },
           {
             "label": "Trailing scoring form",
-            "contribution": -0.12
-          },
-          {
-            "label": "Weather / venue",
-            "contribution": -0.0
-          },
-          {
-            "label": "Pace",
-            "contribution": -0.31
-          },
-          {
-            "label": "Baseline (intercept)",
-            "contribution": -0.0
-          }
-        ],
-        "situational_flags": [
-          "Division game"
-        ]
-      }
-    },
-    {
-      "game_id": "2026_15_IND_TEN",
-      "season": 2026,
-      "week": 15,
-      "home_team": "TEN",
-      "away_team": "IND",
-      "market_source": "live",
-      "games_used": 208,
-      "model": {
-        "pred_home_margin": -1.26,
-        "pred_total": 48.87,
-        "home_win_prob": 0.4614,
-        "home_fair_moneyline": 116.7
-      },
-      "market": {
-        "spread_line": -0.0,
-        "spread_price": 100,
-        "total_line": 48.0,
-        "home_moneyline": 105,
-        "away_moneyline": -116,
-        "home_implied_prob": 0.4878
-      },
-      "edges": {
-        "spread_edge": -1.26,
-        "total_edge": 0.87,
-        "moneyline_edge": -0.0264,
-        "home_moneyline_ev": -0.0541
-      },
-      "projector": {
-        "proj_home_score": 23.8,
-        "proj_away_score": 25.1,
-        "cover_prob": 0.4614,
-        "margin_resid_std": 13.03,
-        "distribution": [
-          {
-            "bin_start": -54,
-            "prob": 4e-05
-          },
-          {
-            "bin_start": -51,
-            "prob": 0.0001
-          },
-          {
-            "bin_start": -48,
-            "prob": 0.00023
-          },
-          {
-            "bin_start": -45,
-            "prob": 0.00049
-          },
-          {
-            "bin_start": -42,
-            "prob": 0.001
-          },
-          {
-            "bin_start": -39,
-            "prob": 0.00195
-          },
-          {
-            "bin_start": -36,
-            "prob": 0.00359
-          },
-          {
-            "bin_start": -33,
-            "prob": 0.00627
-          },
-          {
-            "bin_start": -30,
-            "prob": 0.0104
-          },
-          {
-            "bin_start": -27,
-            "prob": 0.01636
-          },
-          {
-            "bin_start": -24,
-            "prob": 0.02441
-          },
-          {
-            "bin_start": -21,
-            "prob": 0.03455
-          },
-          {
-            "bin_start": -18,
-            "prob": 0.04639
-          },
-          {
-            "bin_start": -15,
-            "prob": 0.05908
-          },
-          {
-            "bin_start": -12,
-            "prob": 0.07137
-          },
-          {
-            "bin_start": -9,
-            "prob": 0.08178
-          },
-          {
-            "bin_start": -6,
-            "prob": 0.08889
-          },
-          {
-            "bin_start": -3,
-            "prob": 0.09166
-          },
-          {
-            "bin_start": 0,
-            "prob": 0.08964
-          },
-          {
-            "bin_start": 3,
-            "prob": 0.08317
-          },
-          {
-            "bin_start": 6,
-            "prob": 0.07319
-          },
-          {
-            "bin_start": 9,
-            "prob": 0.0611
-          },
-          {
-            "bin_start": 12,
-            "prob": 0.04838
-          },
-          {
-            "bin_start": 15,
-            "prob": 0.03634
-          },
-          {
-            "bin_start": 18,
-            "prob": 0.02589
-          },
-          {
-            "bin_start": 21,
-            "prob": 0.0175
-          },
-          {
-            "bin_start": 24,
-            "prob": 0.01122
-          },
-          {
-            "bin_start": 27,
-            "prob": 0.00682
-          },
-          {
-            "bin_start": 30,
-            "prob": 0.00393
-          },
-          {
-            "bin_start": 33,
-            "prob": 0.00215
-          },
-          {
-            "bin_start": 36,
-            "prob": 0.00112
-          },
-          {
-            "bin_start": 39,
-            "prob": 0.00055
-          },
-          {
-            "bin_start": 42,
-            "prob": 0.00026
-          },
-          {
-            "bin_start": 45,
-            "prob": 0.00011
-          },
-          {
-            "bin_start": 48,
-            "prob": 5e-05
-          }
-        ],
-        "waterfall": [
-          {
-            "label": "Power rating",
-            "contribution": -3.2
-          },
-          {
-            "label": "Home field",
-            "contribution": 2.04
-          },
-          {
-            "label": "Rest",
-            "contribution": -0.0
-          },
-          {
-            "label": "Division game",
-            "contribution": 0.01
-          },
-          {
-            "label": "Trailing scoring form",
-            "contribution": 0.08
-          },
-          {
-            "label": "Weather / venue",
-            "contribution": -0.04
-          },
-          {
-            "label": "Pace",
-            "contribution": -0.15
-          },
-          {
-            "label": "Baseline (intercept)",
-            "contribution": -0.0
-          }
-        ],
-        "situational_flags": [
-          "Division game"
-        ]
-      }
-    },
-    {
-      "game_id": "2026_15_ATL_WAS",
-      "season": 2026,
-      "week": 15,
-      "home_team": "WAS",
-      "away_team": "ATL",
-      "market_source": "live",
-      "games_used": 208,
-      "model": {
-        "pred_home_margin": 5.3,
-        "pred_total": 41.89,
-        "home_win_prob": 0.6579,
-        "home_fair_moneyline": -192.3
-      },
-      "market": {
-        "spread_line": 5.5,
-        "spread_price": -105,
-        "total_line": 42.0,
-        "home_moneyline": -250,
-        "away_moneyline": 220,
-        "home_implied_prob": 0.7143
-      },
-      "edges": {
-        "spread_edge": -0.2,
-        "total_edge": -0.11,
-        "moneyline_edge": -0.0564,
-        "home_moneyline_ev": -0.079
-      },
-      "projector": {
-        "proj_home_score": 23.6,
-        "proj_away_score": 18.3,
-        "cover_prob": 0.4938,
-        "margin_resid_std": 13.03,
-        "distribution": [
-          {
-            "bin_start": -48,
-            "prob": 4e-05
-          },
-          {
-            "bin_start": -45,
-            "prob": 8e-05
-          },
-          {
-            "bin_start": -42,
-            "prob": 0.0002
-          },
-          {
-            "bin_start": -39,
-            "prob": 0.00043
-          },
-          {
-            "bin_start": -36,
-            "prob": 0.00088
-          },
-          {
-            "bin_start": -33,
-            "prob": 0.00173
-          },
-          {
-            "bin_start": -30,
-            "prob": 0.00321
-          },
-          {
-            "bin_start": -27,
-            "prob": 0.00567
-          },
-          {
-            "bin_start": -24,
-            "prob": 0.0095
-          },
-          {
-            "bin_start": -21,
-            "prob": 0.0151
-          },
-          {
-            "bin_start": -18,
-            "prob": 0.02275
-          },
-          {
-            "bin_start": -15,
-            "prob": 0.03252
-          },
-          {
-            "bin_start": -12,
-            "prob": 0.04409
-          },
-          {
-            "bin_start": -9,
-            "prob": 0.0567
-          },
-          {
-            "bin_start": -6,
-            "prob": 0.06918
-          },
-          {
-            "bin_start": -3,
-            "prob": 0.08005
-          },
-          {
-            "bin_start": 0,
-            "prob": 0.08788
-          },
-          {
-            "bin_start": 3,
-            "prob": 0.0915
-          },
-          {
-            "bin_start": 6,
-            "prob": 0.09038
-          },
-          {
-            "bin_start": 9,
-            "prob": 0.08467
-          },
-          {
-            "bin_start": 12,
-            "prob": 0.07525
-          },
-          {
-            "bin_start": 15,
-            "prob": 0.06344
-          },
-          {
-            "bin_start": 18,
-            "prob": 0.05073
-          },
-          {
-            "bin_start": 21,
-            "prob": 0.03848
-          },
-          {
-            "bin_start": 24,
-            "prob": 0.02768
-          },
-          {
-            "bin_start": 27,
-            "prob": 0.01889
-          },
-          {
-            "bin_start": 30,
-            "prob": 0.01223
-          },
-          {
-            "bin_start": 33,
-            "prob": 0.00751
-          },
-          {
-            "bin_start": 36,
-            "prob": 0.00438
-          },
-          {
-            "bin_start": 39,
-            "prob": 0.00242
-          },
-          {
-            "bin_start": 42,
-            "prob": 0.00127
-          },
-          {
-            "bin_start": 45,
-            "prob": 0.00063
-          },
-          {
-            "bin_start": 48,
-            "prob": 0.0003
-          },
-          {
-            "bin_start": 51,
-            "prob": 0.00013
-          },
-          {
-            "bin_start": 54,
-            "prob": 6e-05
-          },
-          {
-            "bin_start": 57,
-            "prob": 2e-05
-          }
-        ],
-        "waterfall": [
-          {
-            "label": "Power rating",
-            "contribution": 3.26
-          },
-          {
-            "label": "Home field",
-            "contribution": 2.04
-          },
-          {
-            "label": "Rest",
-            "contribution": -0.0
-          },
-          {
-            "label": "Division game",
-            "contribution": -0.01
-          },
-          {
-            "label": "Trailing scoring form",
-            "contribution": 0.01
-          },
-          {
-            "label": "Weather / venue",
-            "contribution": -0.04
-          },
-          {
-            "label": "Pace",
-            "contribution": 0.04
-          },
-          {
-            "label": "Baseline (intercept)",
-            "contribution": -0.0
-          }
-        ],
-        "situational_flags": []
-      }
-    },
-    {
-      "game_id": "2026_15_NYJ_ARI",
-      "season": 2026,
-      "week": 15,
-      "home_team": "ARI",
-      "away_team": "NYJ",
-      "market_source": "live",
-      "games_used": 208,
-      "model": {
-        "pred_home_margin": 1.31,
-        "pred_total": 43.79,
-        "home_win_prob": 0.54,
-        "home_fair_moneyline": -117.4
-      },
-      "market": {
-        "spread_line": -4.5,
-        "spread_price": -105,
-        "total_line": 43.5,
-        "home_moneyline": 210,
-        "away_moneyline": -219,
-        "home_implied_prob": 0.3226
-      },
-      "edges": {
-        "spread_edge": 5.81,
-        "total_edge": 0.29,
-        "moneyline_edge": 0.2174,
-        "home_moneyline_ev": 0.6739
-      },
-      "projector": {
-        "proj_home_score": 22.6,
-        "proj_away_score": 21.2,
-        "cover_prob": 0.6721,
-        "margin_resid_std": 13.03,
-        "distribution": [
-          {
-            "bin_start": -51,
-            "prob": 5e-05
-          },
-          {
-            "bin_start": -48,
-            "prob": 0.00011
-          },
-          {
-            "bin_start": -45,
-            "prob": 0.00025
-          },
-          {
-            "bin_start": -42,
-            "prob": 0.00054
-          },
-          {
-            "bin_start": -39,
-            "prob": 0.00111
-          },
-          {
-            "bin_start": -36,
-            "prob": 0.00213
-          },
-          {
-            "bin_start": -33,
-            "prob": 0.0039
-          },
-          {
-            "bin_start": -30,
-            "prob": 0.00677
-          },
-          {
-            "bin_start": -27,
-            "prob": 0.01113
-          },
-          {
-            "bin_start": -24,
-            "prob": 0.01738
-          },
-          {
-            "bin_start": -21,
-            "prob": 0.02574
-          },
-          {
-            "bin_start": -18,
-            "prob": 0.03616
-          },
-          {
-            "bin_start": -15,
-            "prob": 0.04818
-          },
-          {
-            "bin_start": -12,
-            "prob": 0.0609
-          },
-          {
-            "bin_start": -9,
-            "prob": 0.07301
-          },
-          {
-            "bin_start": -6,
-            "prob": 0.08304
-          },
-          {
-            "bin_start": -3,
-            "prob": 0.08958
-          },
-          {
-            "bin_start": 0,
-            "prob": 0.09166
-          },
-          {
-            "bin_start": 3,
-            "prob": 0.08897
-          },
-          {
-            "bin_start": 6,
-            "prob": 0.08192
-          },
-          {
-            "bin_start": 9,
-            "prob": 0.07155
-          },
-          {
-            "bin_start": 12,
-            "prob": 0.05927
-          },
-          {
-            "bin_start": 15,
-            "prob": 0.04658
-          },
-          {
-            "bin_start": 18,
-            "prob": 0.03472
-          },
-          {
-            "bin_start": 21,
-            "prob": 0.02455
-          },
-          {
-            "bin_start": 24,
-            "prob": 0.01647
-          },
-          {
-            "bin_start": 27,
-            "prob": 0.01048
-          },
-          {
-            "bin_start": 30,
-            "prob": 0.00632
-          },
-          {
-            "bin_start": 33,
-            "prob": 0.00362
-          },
-          {
-            "bin_start": 36,
-            "prob": 0.00197
-          },
-          {
-            "bin_start": 39,
-            "prob": 0.00101
-          },
-          {
-            "bin_start": 42,
-            "prob": 0.00049
-          },
-          {
-            "bin_start": 45,
-            "prob": 0.00023
-          },
-          {
-            "bin_start": 48,
-            "prob": 0.0001
-          },
-          {
-            "bin_start": 51,
-            "prob": 4e-05
-          }
-        ],
-        "waterfall": [
-          {
-            "label": "Power rating",
-            "contribution": -0.72
-          },
-          {
-            "label": "Home field",
-            "contribution": 2.04
-          },
-          {
-            "label": "Rest",
-            "contribution": 2.31
-          },
-          {
-            "label": "Division game",
-            "contribution": -0.01
-          },
-          {
-            "label": "Trailing scoring form",
-            "contribution": -2.04
-          },
-          {
-            "label": "Weather / venue",
-            "contribution": 0.01
-          },
-          {
-            "label": "Pace",
-            "contribution": -0.28
-          },
-          {
-            "label": "Baseline (intercept)",
-            "contribution": -0.0
-          }
-        ],
-        "situational_flags": [
-          "Home rest advantage (+7d)"
-        ]
-      }
-    },
-    {
-      "game_id": "2026_15_DAL_LA",
-      "season": 2026,
-      "week": 15,
-      "home_team": "LA",
-      "away_team": "DAL",
-      "market_source": "schedule_fallback",
-      "games_used": 208,
-      "model": {
-        "pred_home_margin": 5.17,
-        "pred_total": 52.3,
-        "home_win_prob": 0.6544,
-        "home_fair_moneyline": -189.3
-      },
-      "market": {
-        "spread_line": 3.5,
-        "spread_price": null,
-        "total_line": 51.5,
-        "home_moneyline": -211.0,
-        "away_moneyline": 176.0,
-        "home_implied_prob": 0.6785
-      },
-      "edges": {
-        "spread_edge": 1.67,
-        "total_edge": 0.8,
-        "moneyline_edge": -0.0241,
-        "home_moneyline_ev": -0.0355
-      },
-      "projector": {
-        "proj_home_score": 28.7,
-        "proj_away_score": 23.6,
-        "cover_prob": 0.5511,
-        "margin_resid_std": 13.03,
-        "distribution": [
-          {
-            "bin_start": -48,
-            "prob": 4e-05
-          },
-          {
-            "bin_start": -45,
-            "prob": 9e-05
-          },
-          {
-            "bin_start": -42,
-            "prob": 0.0002
-          },
-          {
-            "bin_start": -39,
-            "prob": 0.00044
-          },
-          {
-            "bin_start": -36,
-            "prob": 0.00091
-          },
-          {
-            "bin_start": -33,
-            "prob": 0.00177
-          },
-          {
-            "bin_start": -30,
-            "prob": 0.00329
-          },
-          {
-            "bin_start": -27,
-            "prob": 0.0058
-          },
-          {
-            "bin_start": -24,
-            "prob": 0.00969
-          },
-          {
-            "bin_start": -21,
-            "prob": 0.01537
-          },
-          {
-            "bin_start": -18,
-            "prob": 0.02311
-          },
-          {
-            "bin_start": -15,
-            "prob": 0.03296
-          },
-          {
-            "bin_start": -12,
-            "prob": 0.04459
-          },
-          {
-            "bin_start": -9,
-            "prob": 0.05723
-          },
-          {
-            "bin_start": -6,
-            "prob": 0.06966
-          },
-          {
-            "bin_start": -3,
-            "prob": 0.08044
-          },
-          {
-            "bin_start": 0,
-            "prob": 0.08811
-          },
-          {
-            "bin_start": 3,
-            "prob": 0.09155
-          },
-          {
-            "bin_start": 6,
-            "prob": 0.09023
-          },
-          {
-            "bin_start": 9,
-            "prob": 0.08435
-          },
-          {
-            "bin_start": 12,
-            "prob": 0.0748
-          },
-          {
-            "bin_start": 15,
-            "prob": 0.06292
-          },
-          {
-            "bin_start": 18,
-            "prob": 0.05021
-          },
-          {
-            "bin_start": 21,
-            "prob": 0.038
-          },
-          {
-            "bin_start": 24,
-            "prob": 0.02728
-          },
-          {
-            "bin_start": 27,
-            "prob": 0.01858
-          },
-          {
-            "bin_start": 30,
-            "prob": 0.012
-          },
-          {
-            "bin_start": 33,
-            "prob": 0.00735
-          },
-          {
-            "bin_start": 36,
-            "prob": 0.00428
-          },
-          {
-            "bin_start": 39,
-            "prob": 0.00236
-          },
-          {
-            "bin_start": 42,
-            "prob": 0.00123
-          },
-          {
-            "bin_start": 45,
-            "prob": 0.00061
-          },
-          {
-            "bin_start": 48,
-            "prob": 0.00029
-          },
-          {
-            "bin_start": 51,
-            "prob": 0.00013
-          },
-          {
-            "bin_start": 54,
-            "prob": 5e-05
-          },
-          {
-            "bin_start": 57,
-            "prob": 2e-05
-          }
-        ],
-        "waterfall": [
-          {
-            "label": "Power rating",
-            "contribution": 4.91
-          },
-          {
-            "label": "Home field",
-            "contribution": 2.04
-          },
-          {
-            "label": "Rest",
-            "contribution": -1.98
-          },
-          {
-            "label": "Division game",
-            "contribution": -0.01
-          },
-          {
-            "label": "Trailing scoring form",
-            "contribution": 0.47
+            "contribution": -0.46
           },
           {
             "label": "Weather / venue",
@@ -2801,124 +1734,1199 @@
           },
           {
             "label": "Pace",
-            "contribution": -0.24
+            "contribution": 0.08
           },
           {
             "label": "Baseline (intercept)",
-            "contribution": -0.0
+            "contribution": 0.0
           }
         ],
         "situational_flags": [
-          "Dome / indoor",
-          "Away rest advantage (+6d)"
+          "Division game"
         ]
       }
     },
     {
-      "game_id": "2026_15_DEN_LV",
+      "game_id": "2026_16_LAC_MIA",
       "season": 2026,
-      "week": 15,
-      "home_team": "LV",
-      "away_team": "DEN",
+      "week": 16,
+      "home_team": "MIA",
+      "away_team": "LAC",
       "market_source": "live",
-      "games_used": 208,
+      "games_used": 224,
       "model": {
-        "pred_home_margin": -5.77,
-        "pred_total": 46.38,
-        "home_win_prob": 0.3288,
-        "home_fair_moneyline": 204.1
+        "pred_home_margin": -2.16,
+        "pred_total": 41.86,
+        "home_win_prob": 0.4341,
+        "home_fair_moneyline": 130.3
       },
       "market": {
-        "spread_line": -6.5,
+        "spread_line": -3.5,
         "spread_price": 100,
-        "total_line": 45.5,
-        "home_moneyline": 260,
-        "away_moneyline": -278,
-        "home_implied_prob": 0.2778
+        "total_line": 41.5,
+        "home_moneyline": 186,
+        "away_moneyline": -215,
+        "home_implied_prob": 0.3497
       },
       "edges": {
-        "spread_edge": 0.73,
-        "total_edge": 0.88,
-        "moneyline_edge": 0.051,
-        "home_moneyline_ev": 0.1837
+        "spread_edge": 1.34,
+        "total_edge": 0.36,
+        "moneyline_edge": 0.0845,
+        "home_moneyline_ev": 0.2417
       },
       "projector": {
-        "proj_home_score": 20.3,
-        "proj_away_score": 26.1,
-        "cover_prob": 0.5222,
-        "margin_resid_std": 13.03,
+        "proj_home_score": 19.9,
+        "proj_away_score": 22.0,
+        "cover_prob": 0.5411,
+        "margin_resid_std": 13.01,
         "distribution": [
           {
-            "bin_start": -60,
-            "prob": 3e-05
-          },
-          {
             "bin_start": -57,
-            "prob": 6e-05
+            "prob": 2e-05
           },
           {
             "bin_start": -54,
-            "prob": 0.00015
+            "prob": 5e-05
           },
           {
             "bin_start": -51,
-            "prob": 0.00034
+            "prob": 0.00013
           },
           {
             "bin_start": -48,
-            "prob": 0.00071
+            "prob": 0.00028
           },
           {
             "bin_start": -45,
-            "prob": 0.00141
+            "prob": 0.0006
           },
           {
             "bin_start": -42,
-            "prob": 0.00267
+            "prob": 0.00122
           },
           {
             "bin_start": -39,
-            "prob": 0.00478
+            "prob": 0.00233
           },
           {
             "bin_start": -36,
-            "prob": 0.00815
+            "prob": 0.00424
           },
           {
             "bin_start": -33,
-            "prob": 0.01315
+            "prob": 0.0073
           },
           {
             "bin_start": -30,
-            "prob": 0.02015
+            "prob": 0.01193
           },
           {
             "bin_start": -27,
-            "prob": 0.02927
+            "prob": 0.0185
           },
           {
             "bin_start": -24,
-            "prob": 0.04035
+            "prob": 0.02719
           },
           {
             "bin_start": -21,
-            "prob": 0.05275
+            "prob": 0.03791
           },
           {
             "bin_start": -18,
-            "prob": 0.06541
+            "prob": 0.05013
           },
           {
             "bin_start": -15,
-            "prob": 0.07695
+            "prob": 0.06287
           },
           {
             "bin_start": -12,
-            "prob": 0.08586
+            "prob": 0.07479
           },
           {
             "bin_start": -9,
-            "prob": 0.09087
+            "prob": 0.08439
+          },
+          {
+            "bin_start": -6,
+            "prob": 0.0903
+          },
+          {
+            "bin_start": -3,
+            "prob": 0.09165
+          },
+          {
+            "bin_start": 0,
+            "prob": 0.08823
+          },
+          {
+            "bin_start": 3,
+            "prob": 0.08056
+          },
+          {
+            "bin_start": 6,
+            "prob": 0.06976
+          },
+          {
+            "bin_start": 9,
+            "prob": 0.0573
+          },
+          {
+            "bin_start": 12,
+            "prob": 0.04464
+          },
+          {
+            "bin_start": 15,
+            "prob": 0.03298
+          },
+          {
+            "bin_start": 18,
+            "prob": 0.02311
+          },
+          {
+            "bin_start": 21,
+            "prob": 0.01536
+          },
+          {
+            "bin_start": 24,
+            "prob": 0.00968
+          },
+          {
+            "bin_start": 27,
+            "prob": 0.00579
+          },
+          {
+            "bin_start": 30,
+            "prob": 0.00328
+          },
+          {
+            "bin_start": 33,
+            "prob": 0.00177
+          },
+          {
+            "bin_start": 36,
+            "prob": 0.0009
+          },
+          {
+            "bin_start": 39,
+            "prob": 0.00044
+          },
+          {
+            "bin_start": 42,
+            "prob": 0.0002
+          },
+          {
+            "bin_start": 45,
+            "prob": 9e-05
+          },
+          {
+            "bin_start": 48,
+            "prob": 4e-05
+          }
+        ],
+        "waterfall": [
+          {
+            "label": "Power rating",
+            "contribution": -0.97
+          },
+          {
+            "label": "Home field",
+            "contribution": 2.04
+          },
+          {
+            "label": "Rest",
+            "contribution": -0.94
+          },
+          {
+            "label": "Division game",
+            "contribution": -0.01
+          },
+          {
+            "label": "Trailing scoring form",
+            "contribution": -2.57
+          },
+          {
+            "label": "Weather / venue",
+            "contribution": 0.04
+          },
+          {
+            "label": "Pace",
+            "contribution": 0.25
+          },
+          {
+            "label": "Baseline (intercept)",
+            "contribution": 0.0
+          }
+        ],
+        "situational_flags": [
+          "Away rest advantage (+3d)"
+        ]
+      }
+    },
+    {
+      "game_id": "2026_16_ARI_NO",
+      "season": 2026,
+      "week": 16,
+      "home_team": "NO",
+      "away_team": "ARI",
+      "market_source": "live",
+      "games_used": 224,
+      "model": {
+        "pred_home_margin": 6.16,
+        "pred_total": 45.37,
+        "home_win_prob": 0.682,
+        "home_fair_moneyline": -214.5
+      },
+      "market": {
+        "spread_line": 6.5,
+        "spread_price": -105,
+        "total_line": 45.0,
+        "home_moneyline": -265,
+        "away_moneyline": 240,
+        "home_implied_prob": 0.726
+      },
+      "edges": {
+        "spread_edge": -0.34,
+        "total_edge": 0.37,
+        "moneyline_edge": -0.044,
+        "home_moneyline_ev": -0.0606
+      },
+      "projector": {
+        "proj_home_score": 25.8,
+        "proj_away_score": 19.6,
+        "cover_prob": 0.4895,
+        "margin_resid_std": 13.01,
+        "distribution": [
+          {
+            "bin_start": -48,
+            "prob": 3e-05
+          },
+          {
+            "bin_start": -45,
+            "prob": 7e-05
+          },
+          {
+            "bin_start": -42,
+            "prob": 0.00015
+          },
+          {
+            "bin_start": -39,
+            "prob": 0.00034
+          },
+          {
+            "bin_start": -36,
+            "prob": 0.00071
+          },
+          {
+            "bin_start": -33,
+            "prob": 0.00142
+          },
+          {
+            "bin_start": -30,
+            "prob": 0.00269
+          },
+          {
+            "bin_start": -27,
+            "prob": 0.00482
+          },
+          {
+            "bin_start": -24,
+            "prob": 0.00821
+          },
+          {
+            "bin_start": -21,
+            "prob": 0.01325
+          },
+          {
+            "bin_start": -18,
+            "prob": 0.02029
+          },
+          {
+            "bin_start": -15,
+            "prob": 0.02946
+          },
+          {
+            "bin_start": -12,
+            "prob": 0.04059
+          },
+          {
+            "bin_start": -9,
+            "prob": 0.05303
+          },
+          {
+            "bin_start": -6,
+            "prob": 0.06571
+          },
+          {
+            "bin_start": -3,
+            "prob": 0.07723
+          },
+          {
+            "bin_start": 0,
+            "prob": 0.0861
+          },
+          {
+            "bin_start": 3,
+            "prob": 0.09103
+          },
+          {
+            "bin_start": 6,
+            "prob": 0.09129
+          },
+          {
+            "bin_start": 9,
+            "prob": 0.08682
+          },
+          {
+            "bin_start": 12,
+            "prob": 0.07832
+          },
+          {
+            "bin_start": 15,
+            "prob": 0.06702
+          },
+          {
+            "bin_start": 18,
+            "prob": 0.05438
+          },
+          {
+            "bin_start": 21,
+            "prob": 0.04186
+          },
+          {
+            "bin_start": 24,
+            "prob": 0.03056
+          },
+          {
+            "bin_start": 27,
+            "prob": 0.02116
+          },
+          {
+            "bin_start": 30,
+            "prob": 0.01389
+          },
+          {
+            "bin_start": 33,
+            "prob": 0.00865
+          },
+          {
+            "bin_start": 36,
+            "prob": 0.00511
+          },
+          {
+            "bin_start": 39,
+            "prob": 0.00286
+          },
+          {
+            "bin_start": 42,
+            "prob": 0.00152
+          },
+          {
+            "bin_start": 45,
+            "prob": 0.00077
+          },
+          {
+            "bin_start": 48,
+            "prob": 0.00037
+          },
+          {
+            "bin_start": 51,
+            "prob": 0.00017
+          },
+          {
+            "bin_start": 54,
+            "prob": 7e-05
+          },
+          {
+            "bin_start": 57,
+            "prob": 3e-05
+          }
+        ],
+        "waterfall": [
+          {
+            "label": "Power rating",
+            "contribution": 5.53
+          },
+          {
+            "label": "Home field",
+            "contribution": 2.04
+          },
+          {
+            "label": "Rest",
+            "contribution": -0.0
+          },
+          {
+            "label": "Division game",
+            "contribution": -0.01
+          },
+          {
+            "label": "Trailing scoring form",
+            "contribution": -1.16
+          },
+          {
+            "label": "Weather / venue",
+            "contribution": -0.02
+          },
+          {
+            "label": "Pace",
+            "contribution": -0.22
+          },
+          {
+            "label": "Baseline (intercept)",
+            "contribution": 0.0
+          }
+        ],
+        "situational_flags": [
+          "Dome / indoor"
+        ]
+      }
+    },
+    {
+      "game_id": "2026_16_NE_NYJ",
+      "season": 2026,
+      "week": 16,
+      "home_team": "NYJ",
+      "away_team": "NE",
+      "market_source": "live",
+      "games_used": 224,
+      "model": {
+        "pred_home_margin": -2.61,
+        "pred_total": 41.06,
+        "home_win_prob": 0.4206,
+        "home_fair_moneyline": 137.8
+      },
+      "market": {
+        "spread_line": 1.5,
+        "spread_price": -105,
+        "total_line": 41.0,
+        "home_moneyline": -130,
+        "away_moneyline": 116,
+        "home_implied_prob": 0.5652
+      },
+      "edges": {
+        "spread_edge": -4.11,
+        "total_edge": 0.06,
+        "moneyline_edge": -0.1447,
+        "home_moneyline_ev": -0.2559
+      },
+      "projector": {
+        "proj_home_score": 19.2,
+        "proj_away_score": 21.8,
+        "cover_prob": 0.3761,
+        "margin_resid_std": 13.01,
+        "distribution": [
+          {
+            "bin_start": -57,
+            "prob": 2e-05
+          },
+          {
+            "bin_start": -54,
+            "prob": 6e-05
+          },
+          {
+            "bin_start": -51,
+            "prob": 0.00014
+          },
+          {
+            "bin_start": -48,
+            "prob": 0.00032
+          },
+          {
+            "bin_start": -45,
+            "prob": 0.00067
+          },
+          {
+            "bin_start": -42,
+            "prob": 0.00135
+          },
+          {
+            "bin_start": -39,
+            "prob": 0.00256
+          },
+          {
+            "bin_start": -36,
+            "prob": 0.00462
+          },
+          {
+            "bin_start": -33,
+            "prob": 0.00789
+          },
+          {
+            "bin_start": -30,
+            "prob": 0.01279
+          },
+          {
+            "bin_start": -27,
+            "prob": 0.01966
+          },
+          {
+            "bin_start": -24,
+            "prob": 0.02868
+          },
+          {
+            "bin_start": -21,
+            "prob": 0.03967
+          },
+          {
+            "bin_start": -18,
+            "prob": 0.05204
+          },
+          {
+            "bin_start": -15,
+            "prob": 0.06475
+          },
+          {
+            "bin_start": -12,
+            "prob": 0.07642
+          },
+          {
+            "bin_start": -9,
+            "prob": 0.08554
+          },
+          {
+            "bin_start": -6,
+            "prob": 0.09081
+          },
+          {
+            "bin_start": -3,
+            "prob": 0.09144
+          },
+          {
+            "bin_start": 0,
+            "prob": 0.08733
+          },
+          {
+            "bin_start": 3,
+            "prob": 0.0791
+          },
+          {
+            "bin_start": 6,
+            "prob": 0.06796
+          },
+          {
+            "bin_start": 9,
+            "prob": 0.05538
+          },
+          {
+            "bin_start": 12,
+            "prob": 0.0428
+          },
+          {
+            "bin_start": 15,
+            "prob": 0.03137
+          },
+          {
+            "bin_start": 18,
+            "prob": 0.02181
+          },
+          {
+            "bin_start": 21,
+            "prob": 0.01438
+          },
+          {
+            "bin_start": 24,
+            "prob": 0.00899
+          },
+          {
+            "bin_start": 27,
+            "prob": 0.00534
+          },
+          {
+            "bin_start": 30,
+            "prob": 0.003
+          },
+          {
+            "bin_start": 33,
+            "prob": 0.0016
+          },
+          {
+            "bin_start": 36,
+            "prob": 0.00081
+          },
+          {
+            "bin_start": 39,
+            "prob": 0.00039
+          },
+          {
+            "bin_start": 42,
+            "prob": 0.00018
+          },
+          {
+            "bin_start": 45,
+            "prob": 8e-05
+          },
+          {
+            "bin_start": 48,
+            "prob": 3e-05
+          }
+        ],
+        "waterfall": [
+          {
+            "label": "Power rating",
+            "contribution": -6.09
+          },
+          {
+            "label": "Home field",
+            "contribution": 2.04
+          },
+          {
+            "label": "Rest",
+            "contribution": 0.31
+          },
+          {
+            "label": "Division game",
+            "contribution": 0.01
+          },
+          {
+            "label": "Trailing scoring form",
+            "contribution": 1.24
+          },
+          {
+            "label": "Weather / venue",
+            "contribution": -0.02
+          },
+          {
+            "label": "Pace",
+            "contribution": -0.1
+          },
+          {
+            "label": "Baseline (intercept)",
+            "contribution": 0.0
+          }
+        ],
+        "situational_flags": [
+          "Division game"
+        ]
+      }
+    },
+    {
+      "game_id": "2026_16_CAR_PIT",
+      "season": 2026,
+      "week": 16,
+      "home_team": "PIT",
+      "away_team": "CAR",
+      "market_source": "live",
+      "games_used": 224,
+      "model": {
+        "pred_home_margin": 1.43,
+        "pred_total": 42.99,
+        "home_win_prob": 0.5437,
+        "home_fair_moneyline": -119.1
+      },
+      "market": {
+        "spread_line": -3.0,
+        "spread_price": -107,
+        "total_line": 43.0,
+        "home_moneyline": 141,
+        "away_moneyline": -151,
+        "home_implied_prob": 0.4149
+      },
+      "edges": {
+        "spread_edge": 4.43,
+        "total_edge": -0.01,
+        "moneyline_edge": 0.1287,
+        "home_moneyline_ev": 0.3102
+      },
+      "projector": {
+        "proj_home_score": 22.2,
+        "proj_away_score": 20.8,
+        "cover_prob": 0.6332,
+        "margin_resid_std": 13.01,
+        "distribution": [
+          {
+            "bin_start": -51,
+            "prob": 4e-05
+          },
+          {
+            "bin_start": -48,
+            "prob": 0.00011
+          },
+          {
+            "bin_start": -45,
+            "prob": 0.00024
+          },
+          {
+            "bin_start": -42,
+            "prob": 0.00052
+          },
+          {
+            "bin_start": -39,
+            "prob": 0.00107
+          },
+          {
+            "bin_start": -36,
+            "prob": 0.00206
+          },
+          {
+            "bin_start": -33,
+            "prob": 0.00379
+          },
+          {
+            "bin_start": -30,
+            "prob": 0.0066
+          },
+          {
+            "bin_start": -27,
+            "prob": 0.01089
+          },
+          {
+            "bin_start": -24,
+            "prob": 0.01705
+          },
+          {
+            "bin_start": -21,
+            "prob": 0.02533
+          },
+          {
+            "bin_start": -18,
+            "prob": 0.03568
+          },
+          {
+            "bin_start": -15,
+            "prob": 0.04767
+          },
+          {
+            "bin_start": -12,
+            "prob": 0.06041
+          },
+          {
+            "bin_start": -9,
+            "prob": 0.0726
+          },
+          {
+            "bin_start": -6,
+            "prob": 0.08277
+          },
+          {
+            "bin_start": -3,
+            "prob": 0.08949
+          },
+          {
+            "bin_start": 0,
+            "prob": 0.09177
+          },
+          {
+            "bin_start": 3,
+            "prob": 0.08926
+          },
+          {
+            "bin_start": 6,
+            "prob": 0.08234
+          },
+          {
+            "bin_start": 9,
+            "prob": 0.07205
+          },
+          {
+            "bin_start": 12,
+            "prob": 0.05979
+          },
+          {
+            "bin_start": 15,
+            "prob": 0.04706
+          },
+          {
+            "bin_start": 18,
+            "prob": 0.03513
+          },
+          {
+            "bin_start": 21,
+            "prob": 0.02487
+          },
+          {
+            "bin_start": 24,
+            "prob": 0.0167
+          },
+          {
+            "bin_start": 27,
+            "prob": 0.01064
+          },
+          {
+            "bin_start": 30,
+            "prob": 0.00643
+          },
+          {
+            "bin_start": 33,
+            "prob": 0.00368
+          },
+          {
+            "bin_start": 36,
+            "prob": 0.002
+          },
+          {
+            "bin_start": 39,
+            "prob": 0.00103
+          },
+          {
+            "bin_start": 42,
+            "prob": 0.0005
+          },
+          {
+            "bin_start": 45,
+            "prob": 0.00023
+          },
+          {
+            "bin_start": 48,
+            "prob": 0.0001
+          },
+          {
+            "bin_start": 51,
+            "prob": 4e-05
+          }
+        ],
+        "waterfall": [
+          {
+            "label": "Power rating",
+            "contribution": -0.09
+          },
+          {
+            "label": "Home field",
+            "contribution": 2.04
+          },
+          {
+            "label": "Rest",
+            "contribution": -0.0
+          },
+          {
+            "label": "Division game",
+            "contribution": -0.01
+          },
+          {
+            "label": "Trailing scoring form",
+            "contribution": -0.47
+          },
+          {
+            "label": "Weather / venue",
+            "contribution": -0.04
+          },
+          {
+            "label": "Pace",
+            "contribution": -0.01
+          },
+          {
+            "label": "Baseline (intercept)",
+            "contribution": 0.0
+          }
+        ],
+        "situational_flags": []
+      }
+    },
+    {
+      "game_id": "2026_16_TEN_LV",
+      "season": 2026,
+      "week": 16,
+      "home_team": "LV",
+      "away_team": "TEN",
+      "market_source": "live",
+      "games_used": 224,
+      "model": {
+        "pred_home_margin": 4.82,
+        "pred_total": 52.35,
+        "home_win_prob": 0.6443,
+        "home_fair_moneyline": -181.2
+      },
+      "market": {
+        "spread_line": 3.0,
+        "spread_price": 100,
+        "total_line": 51.5,
+        "home_moneyline": -145,
+        "away_moneyline": 130,
+        "home_implied_prob": 0.5918
+      },
+      "edges": {
+        "spread_edge": 1.82,
+        "total_edge": 0.85,
+        "moneyline_edge": 0.0525,
+        "home_moneyline_ev": 0.0887
+      },
+      "projector": {
+        "proj_home_score": 28.6,
+        "proj_away_score": 23.8,
+        "cover_prob": 0.5555,
+        "margin_resid_std": 13.01,
+        "distribution": [
+          {
+            "bin_start": -48,
+            "prob": 4e-05
+          },
+          {
+            "bin_start": -45,
+            "prob": 0.0001
+          },
+          {
+            "bin_start": -42,
+            "prob": 0.00022
+          },
+          {
+            "bin_start": -39,
+            "prob": 0.00047
+          },
+          {
+            "bin_start": -36,
+            "prob": 0.00098
+          },
+          {
+            "bin_start": -33,
+            "prob": 0.0019
+          },
+          {
+            "bin_start": -30,
+            "prob": 0.00351
+          },
+          {
+            "bin_start": -27,
+            "prob": 0.00616
+          },
+          {
+            "bin_start": -24,
+            "prob": 0.01023
+          },
+          {
+            "bin_start": -21,
+            "prob": 0.01614
+          },
+          {
+            "bin_start": -18,
+            "prob": 0.02413
+          },
+          {
+            "bin_start": -15,
+            "prob": 0.03423
+          },
+          {
+            "bin_start": -12,
+            "prob": 0.04605
+          },
+          {
+            "bin_start": -9,
+            "prob": 0.05876
+          },
+          {
+            "bin_start": -6,
+            "prob": 0.07111
+          },
+          {
+            "bin_start": -3,
+            "prob": 0.08162
+          },
+          {
+            "bin_start": 0,
+            "prob": 0.08885
+          },
+          {
+            "bin_start": 3,
+            "prob": 0.09174
+          },
+          {
+            "bin_start": 6,
+            "prob": 0.08985
+          },
+          {
+            "bin_start": 9,
+            "prob": 0.08345
+          },
+          {
+            "bin_start": 12,
+            "prob": 0.07352
+          },
+          {
+            "bin_start": 15,
+            "prob": 0.06143
+          },
+          {
+            "bin_start": 18,
+            "prob": 0.04869
+          },
+          {
+            "bin_start": 21,
+            "prob": 0.0366
+          },
+          {
+            "bin_start": 24,
+            "prob": 0.02609
+          },
+          {
+            "bin_start": 27,
+            "prob": 0.01764
+          },
+          {
+            "bin_start": 30,
+            "prob": 0.01131
+          },
+          {
+            "bin_start": 33,
+            "prob": 0.00688
+          },
+          {
+            "bin_start": 36,
+            "prob": 0.00397
+          },
+          {
+            "bin_start": 39,
+            "prob": 0.00217
+          },
+          {
+            "bin_start": 42,
+            "prob": 0.00113
+          },
+          {
+            "bin_start": 45,
+            "prob": 0.00055
+          },
+          {
+            "bin_start": 48,
+            "prob": 0.00026
+          },
+          {
+            "bin_start": 51,
+            "prob": 0.00011
+          },
+          {
+            "bin_start": 54,
+            "prob": 5e-05
+          }
+        ],
+        "waterfall": [
+          {
+            "label": "Power rating",
+            "contribution": 3.12
+          },
+          {
+            "label": "Home field",
+            "contribution": 2.04
+          },
+          {
+            "label": "Rest",
+            "contribution": -0.0
+          },
+          {
+            "label": "Division game",
+            "contribution": -0.01
+          },
+          {
+            "label": "Trailing scoring form",
+            "contribution": -0.37
+          },
+          {
+            "label": "Weather / venue",
+            "contribution": -0.02
+          },
+          {
+            "label": "Pace",
+            "contribution": 0.06
+          },
+          {
+            "label": "Baseline (intercept)",
+            "contribution": 0.0
+          }
+        ],
+        "situational_flags": [
+          "Dome / indoor"
+        ]
+      }
+    },
+    {
+      "game_id": "2026_16_SF_KC",
+      "season": 2026,
+      "week": 16,
+      "home_team": "KC",
+      "away_team": "SF",
+      "market_source": "live",
+      "games_used": 224,
+      "model": {
+        "pred_home_margin": -3.1,
+        "pred_total": 47.05,
+        "home_win_prob": 0.4059,
+        "home_fair_moneyline": 146.4
+      },
+      "market": {
+        "spread_line": -3.0,
+        "spread_price": 104,
+        "total_line": 47.5,
+        "home_moneyline": 154,
+        "away_moneyline": -155,
+        "home_implied_prob": 0.3937
+      },
+      "edges": {
+        "spread_edge": -0.1,
+        "total_edge": -0.45,
+        "moneyline_edge": 0.0122,
+        "home_moneyline_ev": 0.031
+      },
+      "projector": {
+        "proj_home_score": 22.0,
+        "proj_away_score": 25.1,
+        "cover_prob": 0.497,
+        "margin_resid_std": 13.01,
+        "distribution": [
+          {
+            "bin_start": -57,
+            "prob": 3e-05
+          },
+          {
+            "bin_start": -54,
+            "prob": 7e-05
+          },
+          {
+            "bin_start": -51,
+            "prob": 0.00016
+          },
+          {
+            "bin_start": -48,
+            "prob": 0.00036
+          },
+          {
+            "bin_start": -45,
+            "prob": 0.00076
+          },
+          {
+            "bin_start": -42,
+            "prob": 0.0015
+          },
+          {
+            "bin_start": -39,
+            "prob": 0.00283
+          },
+          {
+            "bin_start": -36,
+            "prob": 0.00505
+          },
+          {
+            "bin_start": -33,
+            "prob": 0.00857
+          },
+          {
+            "bin_start": -30,
+            "prob": 0.01377
+          },
+          {
+            "bin_start": -27,
+            "prob": 0.02099
+          },
+          {
+            "bin_start": -24,
+            "prob": 0.03034
+          },
+          {
+            "bin_start": -21,
+            "prob": 0.04161
+          },
+          {
+            "bin_start": -18,
+            "prob": 0.05412
+          },
+          {
+            "bin_start": -15,
+            "prob": 0.06677
+          },
+          {
+            "bin_start": -12,
+            "prob": 0.07812
+          },
+          {
+            "bin_start": -9,
+            "prob": 0.08669
           },
           {
             "bin_start": -6,
@@ -2926,516 +2934,81 @@
           },
           {
             "bin_start": -3,
-            "prob": 0.08689
+            "prob": 0.09108
           },
           {
             "bin_start": 0,
-            "prob": 0.0785
+            "prob": 0.08624
           },
           {
             "bin_start": 3,
-            "prob": 0.06726
+            "prob": 0.07745
           },
           {
             "bin_start": 6,
-            "prob": 0.05467
+            "prob": 0.06597
           },
           {
             "bin_start": 9,
-            "prob": 0.04216
+            "prob": 0.05329
           },
           {
             "bin_start": 12,
-            "prob": 0.03083
+            "prob": 0.04083
           },
           {
             "bin_start": 15,
-            "prob": 0.02139
+            "prob": 0.02967
           },
           {
             "bin_start": 18,
-            "prob": 0.01408
-          },
-          {
-            "bin_start": 21,
-            "prob": 0.00879
-          },
-          {
-            "bin_start": 24,
-            "prob": 0.0052
-          },
-          {
-            "bin_start": 27,
-            "prob": 0.00292
-          },
-          {
-            "bin_start": 30,
-            "prob": 0.00156
-          },
-          {
-            "bin_start": 33,
-            "prob": 0.00079
-          },
-          {
-            "bin_start": 36,
-            "prob": 0.00038
-          },
-          {
-            "bin_start": 39,
-            "prob": 0.00017
-          },
-          {
-            "bin_start": 42,
-            "prob": 7e-05
-          },
-          {
-            "bin_start": 45,
-            "prob": 3e-05
-          }
-        ],
-        "waterfall": [
-          {
-            "label": "Power rating",
-            "contribution": -7.48
-          },
-          {
-            "label": "Home field",
-            "contribution": 2.04
-          },
-          {
-            "label": "Rest",
-            "contribution": -0.0
-          },
-          {
-            "label": "Division game",
-            "contribution": 0.01
-          },
-          {
-            "label": "Trailing scoring form",
-            "contribution": -0.29
-          },
-          {
-            "label": "Weather / venue",
-            "contribution": -0.02
-          },
-          {
-            "label": "Pace",
-            "contribution": -0.03
-          },
-          {
-            "label": "Baseline (intercept)",
-            "contribution": -0.0
-          }
-        ],
-        "situational_flags": [
-          "Division game",
-          "Dome / indoor"
-        ]
-      }
-    },
-    {
-      "game_id": "2026_15_DET_MIN",
-      "season": 2026,
-      "week": 15,
-      "home_team": "MIN",
-      "away_team": "DET",
-      "market_source": "live",
-      "games_used": 208,
-      "model": {
-        "pred_home_margin": 0.72,
-        "pred_total": 45.35,
-        "home_win_prob": 0.5219,
-        "home_fair_moneyline": -109.2
-      },
-      "market": {
-        "spread_line": 4.5,
-        "spread_price": 100,
-        "total_line": 45.0,
-        "home_moneyline": -205,
-        "away_moneyline": 185,
-        "home_implied_prob": 0.6721
-      },
-      "edges": {
-        "spread_edge": -3.78,
-        "total_edge": 0.35,
-        "moneyline_edge": -0.1502,
-        "home_moneyline_ev": -0.2235
-      },
-      "projector": {
-        "proj_home_score": 23.0,
-        "proj_away_score": 22.3,
-        "cover_prob": 0.3857,
-        "margin_resid_std": 13.03,
-        "distribution": [
-          {
-            "bin_start": -54,
-            "prob": 2e-05
-          },
-          {
-            "bin_start": -51,
-            "prob": 6e-05
-          },
-          {
-            "bin_start": -48,
-            "prob": 0.00013
-          },
-          {
-            "bin_start": -45,
-            "prob": 0.0003
-          },
-          {
-            "bin_start": -42,
-            "prob": 0.00063
-          },
-          {
-            "bin_start": -39,
-            "prob": 0.00126
-          },
-          {
-            "bin_start": -36,
-            "prob": 0.00241
-          },
-          {
-            "bin_start": -33,
-            "prob": 0.00436
-          },
-          {
-            "bin_start": -30,
-            "prob": 0.00749
-          },
-          {
-            "bin_start": -27,
-            "prob": 0.01221
-          },
-          {
-            "bin_start": -24,
-            "prob": 0.01886
-          },
-          {
-            "bin_start": -21,
-            "prob": 0.02764
-          },
-          {
-            "bin_start": -18,
-            "prob": 0.03843
-          },
-          {
-            "bin_start": -15,
-            "prob": 0.05067
-          },
-          {
-            "bin_start": -12,
-            "prob": 0.06338
-          },
-          {
-            "bin_start": -9,
-            "prob": 0.0752
-          },
-          {
-            "bin_start": -6,
-            "prob": 0.08464
-          },
-          {
-            "bin_start": -3,
-            "prob": 0.09036
-          },
-          {
-            "bin_start": 0,
-            "prob": 0.09151
-          },
-          {
-            "bin_start": 3,
-            "prob": 0.0879
-          },
-          {
-            "bin_start": 6,
-            "prob": 0.0801
-          },
-          {
-            "bin_start": 9,
-            "prob": 0.06923
-          },
-          {
-            "bin_start": 12,
-            "prob": 0.05676
-          },
-          {
-            "bin_start": 15,
-            "prob": 0.04414
-          },
-          {
-            "bin_start": 18,
-            "prob": 0.03256
-          },
-          {
-            "bin_start": 21,
-            "prob": 0.02279
-          },
-          {
-            "bin_start": 24,
-            "prob": 0.01513
-          },
-          {
-            "bin_start": 27,
-            "prob": 0.00952
-          },
-          {
-            "bin_start": 30,
-            "prob": 0.00569
-          },
-          {
-            "bin_start": 33,
-            "prob": 0.00322
-          },
-          {
-            "bin_start": 36,
-            "prob": 0.00173
-          },
-          {
-            "bin_start": 39,
-            "prob": 0.00088
-          },
-          {
-            "bin_start": 42,
-            "prob": 0.00043
-          },
-          {
-            "bin_start": 45,
-            "prob": 0.0002
-          },
-          {
-            "bin_start": 48,
-            "prob": 9e-05
-          },
-          {
-            "bin_start": 51,
-            "prob": 4e-05
-          }
-        ],
-        "waterfall": [
-          {
-            "label": "Power rating",
-            "contribution": -1.85
-          },
-          {
-            "label": "Home field",
-            "contribution": 2.04
-          },
-          {
-            "label": "Rest",
-            "contribution": 0.99
-          },
-          {
-            "label": "Division game",
-            "contribution": 0.01
-          },
-          {
-            "label": "Trailing scoring form",
-            "contribution": -0.65
-          },
-          {
-            "label": "Weather / venue",
-            "contribution": -0.02
-          },
-          {
-            "label": "Pace",
-            "contribution": 0.19
-          },
-          {
-            "label": "Baseline (intercept)",
-            "contribution": -0.0
-          }
-        ],
-        "situational_flags": [
-          "Division game",
-          "Dome / indoor",
-          "Home rest advantage (+3d)"
-        ]
-      }
-    },
-    {
-      "game_id": "2026_15_NE_KC",
-      "season": 2026,
-      "week": 15,
-      "home_team": "KC",
-      "away_team": "NE",
-      "market_source": "live",
-      "games_used": 208,
-      "model": {
-        "pred_home_margin": 3.11,
-        "pred_total": 37.6,
-        "home_win_prob": 0.5945,
-        "home_fair_moneyline": -146.6
-      },
-      "market": {
-        "spread_line": 11.0,
-        "spread_price": -108,
-        "total_line": 37.5,
-        "home_moneyline": -594,
-        "away_moneyline": 480,
-        "home_implied_prob": 0.8559
-      },
-      "edges": {
-        "spread_edge": -7.89,
-        "total_edge": 0.1,
-        "moneyline_edge": -0.2614,
-        "home_moneyline_ev": -0.3054
-      },
-      "projector": {
-        "proj_home_score": 20.4,
-        "proj_away_score": 17.2,
-        "cover_prob": 0.2725,
-        "margin_resid_std": 13.03,
-        "distribution": [
-          {
-            "bin_start": -51,
-            "prob": 3e-05
-          },
-          {
-            "bin_start": -48,
-            "prob": 7e-05
-          },
-          {
-            "bin_start": -45,
-            "prob": 0.00016
-          },
-          {
-            "bin_start": -42,
-            "prob": 0.00035
-          },
-          {
-            "bin_start": -39,
-            "prob": 0.00073
-          },
-          {
-            "bin_start": -36,
-            "prob": 0.00144
-          },
-          {
-            "bin_start": -33,
-            "prob": 0.00273
-          },
-          {
-            "bin_start": -30,
-            "prob": 0.00489
-          },
-          {
-            "bin_start": -27,
-            "prob": 0.0083
-          },
-          {
-            "bin_start": -24,
-            "prob": 0.01338
-          },
-          {
-            "bin_start": -21,
             "prob": 0.02045
           },
           {
-            "bin_start": -18,
-            "prob": 0.02965
-          },
-          {
-            "bin_start": -15,
-            "prob": 0.04079
-          },
-          {
-            "bin_start": -12,
-            "prob": 0.05322
-          },
-          {
-            "bin_start": -9,
-            "prob": 0.06587
-          },
-          {
-            "bin_start": -6,
-            "prob": 0.07733
-          },
-          {
-            "bin_start": -3,
-            "prob": 0.08612
-          },
-          {
-            "bin_start": 0,
-            "prob": 0.09097
-          },
-          {
-            "bin_start": 3,
-            "prob": 0.09116
-          },
-          {
-            "bin_start": 6,
-            "prob": 0.08664
-          },
-          {
-            "bin_start": 9,
-            "prob": 0.07812
-          },
-          {
-            "bin_start": 12,
-            "prob": 0.06681
-          },
-          {
-            "bin_start": 15,
-            "prob": 0.0542
-          },
-          {
-            "bin_start": 18,
-            "prob": 0.04171
-          },
-          {
             "bin_start": 21,
-            "prob": 0.03044
+            "prob": 0.01337
           },
           {
             "bin_start": 24,
-            "prob": 0.02108
+            "prob": 0.00829
           },
           {
             "bin_start": 27,
-            "prob": 0.01384
+            "prob": 0.00488
           },
           {
             "bin_start": 30,
-            "prob": 0.00862
+            "prob": 0.00272
           },
           {
             "bin_start": 33,
-            "prob": 0.0051
+            "prob": 0.00144
           },
           {
             "bin_start": 36,
-            "prob": 0.00286
+            "prob": 0.00072
           },
           {
             "bin_start": 39,
-            "prob": 0.00152
+            "prob": 0.00034
           },
           {
             "bin_start": 42,
-            "prob": 0.00077
+            "prob": 0.00016
           },
           {
             "bin_start": 45,
-            "prob": 0.00037
-          },
-          {
-            "bin_start": 48,
-            "prob": 0.00017
-          },
-          {
-            "bin_start": 51,
             "prob": 7e-05
           },
           {
-            "bin_start": 54,
+            "bin_start": 48,
             "prob": 3e-05
           }
         ],
         "waterfall": [
           {
             "label": "Power rating",
-            "contribution": 1.62
+            "contribution": -3.87
           },
           {
             "label": "Home field",
@@ -3443,7 +3016,7 @@
           },
           {
             "label": "Rest",
-            "contribution": -0.99
+            "contribution": -1.26
           },
           {
             "label": "Division game",
@@ -3451,24 +3024,453 @@
           },
           {
             "label": "Trailing scoring form",
-            "contribution": 0.64
+            "contribution": 0.37
           },
           {
             "label": "Weather / venue",
-            "contribution": -0.05
+            "contribution": -0.03
           },
           {
             "label": "Pace",
-            "contribution": -0.14
+            "contribution": -0.33
           },
           {
             "label": "Baseline (intercept)",
-            "contribution": -0.0
+            "contribution": 0.0
           }
         ],
         "situational_flags": [
-          "Away rest advantage (+3d)",
-          "High wind (23 mph)"
+          "Away rest advantage (+4d)"
+        ]
+      }
+    },
+    {
+      "game_id": "2026_16_JAX_DAL",
+      "season": 2026,
+      "week": 16,
+      "home_team": "DAL",
+      "away_team": "JAX",
+      "market_source": "live",
+      "games_used": 224,
+      "model": {
+        "pred_home_margin": -6.58,
+        "pred_total": 55.02,
+        "home_win_prob": 0.3067,
+        "home_fair_moneyline": 226.1
+      },
+      "market": {
+        "spread_line": -3.5,
+        "spread_price": -105,
+        "total_line": 55.0,
+        "home_moneyline": 180,
+        "away_moneyline": -195,
+        "home_implied_prob": 0.3571
+      },
+      "edges": {
+        "spread_edge": -3.08,
+        "total_edge": 0.02,
+        "moneyline_edge": -0.0505,
+        "home_moneyline_ev": -0.1413
+      },
+      "projector": {
+        "proj_home_score": 24.2,
+        "proj_away_score": 30.8,
+        "cover_prob": 0.4066,
+        "margin_resid_std": 13.01,
+        "distribution": [
+          {
+            "bin_start": -60,
+            "prob": 3e-05
+          },
+          {
+            "bin_start": -57,
+            "prob": 8e-05
+          },
+          {
+            "bin_start": -54,
+            "prob": 0.00019
+          },
+          {
+            "bin_start": -51,
+            "prob": 0.00041
+          },
+          {
+            "bin_start": -48,
+            "prob": 0.00085
+          },
+          {
+            "bin_start": -45,
+            "prob": 0.00167
+          },
+          {
+            "bin_start": -42,
+            "prob": 0.00311
+          },
+          {
+            "bin_start": -39,
+            "prob": 0.00552
+          },
+          {
+            "bin_start": -36,
+            "prob": 0.00927
+          },
+          {
+            "bin_start": -33,
+            "prob": 0.01478
+          },
+          {
+            "bin_start": -30,
+            "prob": 0.02234
+          },
+          {
+            "bin_start": -27,
+            "prob": 0.03202
+          },
+          {
+            "bin_start": -24,
+            "prob": 0.04354
+          },
+          {
+            "bin_start": -21,
+            "prob": 0.05616
+          },
+          {
+            "bin_start": -18,
+            "prob": 0.0687
+          },
+          {
+            "bin_start": -15,
+            "prob": 0.0797
+          },
+          {
+            "bin_start": -12,
+            "prob": 0.08771
+          },
+          {
+            "bin_start": -9,
+            "prob": 0.09154
+          },
+          {
+            "bin_start": -6,
+            "prob": 0.09062
+          },
+          {
+            "bin_start": -3,
+            "prob": 0.08508
+          },
+          {
+            "bin_start": 0,
+            "prob": 0.07576
+          },
+          {
+            "bin_start": 3,
+            "prob": 0.06399
+          },
+          {
+            "bin_start": 6,
+            "prob": 0.05126
+          },
+          {
+            "bin_start": 9,
+            "prob": 0.03895
+          },
+          {
+            "bin_start": 12,
+            "prob": 0.02806
+          },
+          {
+            "bin_start": 15,
+            "prob": 0.01918
+          },
+          {
+            "bin_start": 18,
+            "prob": 0.01243
+          },
+          {
+            "bin_start": 21,
+            "prob": 0.00765
+          },
+          {
+            "bin_start": 24,
+            "prob": 0.00446
+          },
+          {
+            "bin_start": 27,
+            "prob": 0.00247
+          },
+          {
+            "bin_start": 30,
+            "prob": 0.00129
+          },
+          {
+            "bin_start": 33,
+            "prob": 0.00064
+          },
+          {
+            "bin_start": 36,
+            "prob": 0.0003
+          },
+          {
+            "bin_start": 39,
+            "prob": 0.00014
+          },
+          {
+            "bin_start": 42,
+            "prob": 6e-05
+          },
+          {
+            "bin_start": 45,
+            "prob": 2e-05
+          }
+        ],
+        "waterfall": [
+          {
+            "label": "Power rating",
+            "contribution": -9.57
+          },
+          {
+            "label": "Home field",
+            "contribution": 2.04
+          },
+          {
+            "label": "Rest",
+            "contribution": -0.0
+          },
+          {
+            "label": "Division game",
+            "contribution": -0.01
+          },
+          {
+            "label": "Trailing scoring form",
+            "contribution": 1.6
+          },
+          {
+            "label": "Weather / venue",
+            "contribution": -0.01
+          },
+          {
+            "label": "Pace",
+            "contribution": -0.64
+          },
+          {
+            "label": "Baseline (intercept)",
+            "contribution": 0.0
+          }
+        ],
+        "situational_flags": []
+      }
+    },
+    {
+      "game_id": "2026_16_NYG_DET",
+      "season": 2026,
+      "week": 16,
+      "home_team": "DET",
+      "away_team": "NYG",
+      "market_source": "live",
+      "games_used": 224,
+      "model": {
+        "pred_home_margin": 7.71,
+        "pred_total": 51.41,
+        "home_win_prob": 0.7232,
+        "home_fair_moneyline": -261.3
+      },
+      "market": {
+        "spread_line": 5.5,
+        "spread_price": -105,
+        "total_line": 50.5,
+        "home_moneyline": -250,
+        "away_moneyline": 230,
+        "home_implied_prob": 0.7143
+      },
+      "edges": {
+        "spread_edge": 2.21,
+        "total_edge": 0.91,
+        "moneyline_edge": 0.0089,
+        "home_moneyline_ev": 0.0125
+      },
+      "projector": {
+        "proj_home_score": 29.6,
+        "proj_away_score": 21.8,
+        "cover_prob": 0.5674,
+        "margin_resid_std": 13.01,
+        "distribution": [
+          {
+            "bin_start": -45,
+            "prob": 4e-05
+          },
+          {
+            "bin_start": -42,
+            "prob": 0.0001
+          },
+          {
+            "bin_start": -39,
+            "prob": 0.00023
+          },
+          {
+            "bin_start": -36,
+            "prob": 0.00049
+          },
+          {
+            "bin_start": -33,
+            "prob": 0.001
+          },
+          {
+            "bin_start": -30,
+            "prob": 0.00194
+          },
+          {
+            "bin_start": -27,
+            "prob": 0.00359
+          },
+          {
+            "bin_start": -24,
+            "prob": 0.00627
+          },
+          {
+            "bin_start": -21,
+            "prob": 0.01041
+          },
+          {
+            "bin_start": -18,
+            "prob": 0.01638
+          },
+          {
+            "bin_start": -15,
+            "prob": 0.02446
+          },
+          {
+            "bin_start": -12,
+            "prob": 0.03462
+          },
+          {
+            "bin_start": -9,
+            "prob": 0.04649
+          },
+          {
+            "bin_start": -6,
+            "prob": 0.05921
+          },
+          {
+            "bin_start": -3,
+            "prob": 0.07152
+          },
+          {
+            "bin_start": 0,
+            "prob": 0.08194
+          },
+          {
+            "bin_start": 3,
+            "prob": 0.08903
+          },
+          {
+            "bin_start": 6,
+            "prob": 0.09176
+          },
+          {
+            "bin_start": 9,
+            "prob": 0.08969
+          },
+          {
+            "bin_start": 12,
+            "prob": 0.08316
+          },
+          {
+            "bin_start": 15,
+            "prob": 0.07312
+          },
+          {
+            "bin_start": 18,
+            "prob": 0.06098
+          },
+          {
+            "bin_start": 21,
+            "prob": 0.04824
+          },
+          {
+            "bin_start": 24,
+            "prob": 0.03619
+          },
+          {
+            "bin_start": 27,
+            "prob": 0.02575
+          },
+          {
+            "bin_start": 30,
+            "prob": 0.01738
+          },
+          {
+            "bin_start": 33,
+            "prob": 0.01113
+          },
+          {
+            "bin_start": 36,
+            "prob": 0.00676
+          },
+          {
+            "bin_start": 39,
+            "prob": 0.00389
+          },
+          {
+            "bin_start": 42,
+            "prob": 0.00212
+          },
+          {
+            "bin_start": 45,
+            "prob": 0.0011
+          },
+          {
+            "bin_start": 48,
+            "prob": 0.00054
+          },
+          {
+            "bin_start": 51,
+            "prob": 0.00025
+          },
+          {
+            "bin_start": 54,
+            "prob": 0.00011
+          },
+          {
+            "bin_start": 57,
+            "prob": 5e-05
+          }
+        ],
+        "waterfall": [
+          {
+            "label": "Power rating",
+            "contribution": 5.1
+          },
+          {
+            "label": "Home field",
+            "contribution": 2.04
+          },
+          {
+            "label": "Rest",
+            "contribution": 0.0
+          },
+          {
+            "label": "Division game",
+            "contribution": -0.01
+          },
+          {
+            "label": "Trailing scoring form",
+            "contribution": 0.78
+          },
+          {
+            "label": "Weather / venue",
+            "contribution": -0.02
+          },
+          {
+            "label": "Pace",
+            "contribution": -0.19
+          },
+          {
+            "label": "Baseline (intercept)",
+            "contribution": 0.0
+          }
+        ],
+        "situational_flags": [
+          "Dome / indoor"
         ]
       }
     }
@@ -3476,163 +3478,163 @@
   "power_ratings": [
     {
       "team": "JAX",
-      "net_rating": 4.24,
-      "pace": 238.0
+      "net_rating": 4.33,
+      "pace": 240.0
     },
     {
       "team": "SEA",
-      "net_rating": 4.03,
-      "pace": 201.0
-    },
-    {
-      "team": "SF",
-      "net_rating": 3.91,
-      "pace": 225.0
-    },
-    {
-      "team": "BUF",
-      "net_rating": 3.57,
-      "pace": 251.0
-    },
-    {
-      "team": "KC",
-      "net_rating": 2.82,
-      "pace": 235.0
-    },
-    {
-      "team": "CHI",
-      "net_rating": 2.54,
-      "pace": 226.0
-    },
-    {
-      "team": "LA",
-      "net_rating": 2.45,
-      "pace": 237.0
-    },
-    {
-      "team": "DET",
-      "net_rating": 2.17,
-      "pace": 241.0
-    },
-    {
-      "team": "HOU",
-      "net_rating": 1.62,
-      "pace": 258.0
-    },
-    {
-      "team": "MIN",
-      "net_rating": 1.61,
-      "pace": 244.0
-    },
-    {
-      "team": "CIN",
-      "net_rating": 1.6,
-      "pace": 223.0
-    },
-    {
-      "team": "DEN",
-      "net_rating": 1.57,
-      "pace": 247.0
-    },
-    {
-      "team": "NE",
-      "net_rating": 1.34,
-      "pace": 202.0
-    },
-    {
-      "team": "PIT",
-      "net_rating": 0.5,
+      "net_rating": 4.07,
       "pace": 207.0
     },
     {
-      "team": "GB",
-      "net_rating": 0.41,
-      "pace": 204.0
+      "team": "SF",
+      "net_rating": 4.0,
+      "pace": 243.0
     },
     {
-      "team": "TB",
-      "net_rating": -0.04,
-      "pace": 246.0
-    },
-    {
-      "team": "CAR",
-      "net_rating": -0.3,
+      "team": "BUF",
+      "net_rating": 3.69,
       "pace": 238.0
     },
     {
-      "team": "DAL",
-      "net_rating": -0.59,
-      "pace": 256.0
-    },
-    {
-      "team": "NYG",
-      "net_rating": -0.98,
-      "pace": 216.0
-    },
-    {
-      "team": "CLE",
-      "net_rating": -1.03,
-      "pace": 240.0
-    },
-    {
-      "team": "WAS",
-      "net_rating": -1.17,
-      "pace": 215.0
-    },
-    {
-      "team": "IND",
-      "net_rating": -1.31,
-      "pace": 229.0
-    },
-    {
-      "team": "BAL",
-      "net_rating": -1.4,
-      "pace": 225.0
-    },
-    {
-      "team": "PHI",
-      "net_rating": -2.38,
-      "pace": 184.0
-    },
-    {
-      "team": "ATL",
-      "net_rating": -2.5,
+      "team": "KC",
+      "net_rating": 2.66,
       "pace": 228.0
     },
     {
-      "team": "NYJ",
-      "net_rating": -2.61,
-      "pace": 235.0
+      "team": "LA",
+      "net_rating": 2.51,
+      "pace": 230.0
     },
     {
-      "team": "LAC",
-      "net_rating": -2.65,
-      "pace": 212.0
+      "team": "CHI",
+      "net_rating": 2.48,
+      "pace": 229.0
     },
     {
-      "team": "NO",
-      "net_rating": -2.69,
+      "team": "DET",
+      "net_rating": 2.28,
       "pace": 240.0
     },
     {
-      "team": "LV",
-      "net_rating": -2.93,
-      "pace": 226.0
+      "team": "MIN",
+      "net_rating": 1.57,
+      "pace": 240.0
     },
     {
-      "team": "TEN",
-      "net_rating": -3.9,
-      "pace": 249.0
+      "team": "DEN",
+      "net_rating": 1.51,
+      "pace": 241.0
     },
     {
-      "team": "MIA",
-      "net_rating": -3.92,
+      "team": "NE",
+      "net_rating": 1.5,
+      "pace": 223.0
+    },
+    {
+      "team": "HOU",
+      "net_rating": 1.48,
+      "pace": 248.0
+    },
+    {
+      "team": "CIN",
+      "net_rating": 0.93,
+      "pace": 230.0
+    },
+    {
+      "team": "GB",
+      "net_rating": 0.84,
       "pace": 225.0
     },
     {
-      "team": "ARI",
-      "net_rating": -3.98,
+      "team": "PIT",
+      "net_rating": 0.38,
+      "pace": 214.0
+    },
+    {
+      "team": "CAR",
+      "net_rating": 0.36,
+      "pace": 235.0
+    },
+    {
+      "team": "TB",
+      "net_rating": -0.41,
+      "pace": 245.0
+    },
+    {
+      "team": "DAL",
+      "net_rating": -0.68,
+      "pace": 231.0
+    },
+    {
+      "team": "NYG",
+      "net_rating": -0.81,
+      "pace": 208.0
+    },
+    {
+      "team": "CLE",
+      "net_rating": -1.19,
+      "pace": 227.0
+    },
+    {
+      "team": "WAS",
+      "net_rating": -1.28,
+      "pace": 204.0
+    },
+    {
+      "team": "BAL",
+      "net_rating": -1.33,
+      "pace": 220.0
+    },
+    {
+      "team": "IND",
+      "net_rating": -1.52,
+      "pace": 230.0
+    },
+    {
+      "team": "NYJ",
+      "net_rating": -2.11,
+      "pace": 237.0
+    },
+    {
+      "team": "NO",
+      "net_rating": -2.27,
+      "pace": 240.0
+    },
+    {
+      "team": "ATL",
+      "net_rating": -2.41,
+      "pace": 238.0
+    },
+    {
+      "team": "PHI",
+      "net_rating": -2.45,
+      "pace": 191.0
+    },
+    {
+      "team": "LAC",
+      "net_rating": -2.76,
+      "pace": 221.0
+    },
+    {
+      "team": "LV",
+      "net_rating": -2.85,
+      "pace": 228.0
+    },
+    {
+      "team": "TEN",
+      "net_rating": -3.72,
+      "pace": 255.0
+    },
+    {
+      "team": "MIA",
+      "net_rating": -4.3,
       "pace": 205.0
+    },
+    {
+      "team": "ARI",
+      "net_rating": -4.49,
+      "pace": 239.0
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:24:15.633716+00:00",
+  "generated_at": "2026-12-24T19:18:33.049268+00:00",
   "season": 2026,
   "through_week": 15,
   "statuses": {
@@ -3774,9 +3774,9 @@
       "opponent": "LA",
       "price": null,
       "role_rank": 3,
-      "game_total": 40.5,
+      "game_total": 38.5,
       "team_spread": 3.5,
-      "model_prob": 0.4831,
+      "model_prob": 0.469,
       "edge": null,
       "focus": false,
       "spot_records": [
@@ -3799,98 +3799,6 @@
           "losses": 88,
           "units": 34.7,
           "roi": 0.2916
-        },
-        {
-          "dim": "context",
-          "label": "Game",
-          "bucket": "Low total",
-          "bets": 147,
-          "wins": 37,
-          "losses": 110,
-          "units": 13.85,
-          "roi": 0.0942
-        }
-      ]
-    },
-    {
-      "week": 16,
-      "player": "Z.Flowers",
-      "position": "WR",
-      "team": "BAL",
-      "opponent": "CLE",
-      "price": null,
-      "role_rank": 3,
-      "game_total": 40.5,
-      "team_spread": 3.0,
-      "model_prob": 0.3427,
-      "edge": null,
-      "focus": false,
-      "spot_records": [
-        {
-          "dim": "position",
-          "label": "Position",
-          "bucket": "WR",
-          "bets": 109,
-          "wins": 32,
-          "losses": 77,
-          "units": 12.8,
-          "roi": 0.1174
-        },
-        {
-          "dim": "rank",
-          "label": "Role",
-          "bucket": "#3 option",
-          "bets": 119,
-          "wins": 31,
-          "losses": 88,
-          "units": 34.7,
-          "roi": 0.2916
-        },
-        {
-          "dim": "context",
-          "label": "Game",
-          "bucket": "Low total",
-          "bets": 147,
-          "wins": 37,
-          "losses": 110,
-          "units": 13.85,
-          "roi": 0.0942
-        }
-      ]
-    },
-    {
-      "week": 16,
-      "player": "B.Hall",
-      "position": "RB",
-      "team": "NYJ",
-      "opponent": "NE",
-      "price": null,
-      "role_rank": 2,
-      "game_total": 40.5,
-      "team_spread": 1.5,
-      "model_prob": 0.3012,
-      "edge": null,
-      "focus": false,
-      "spot_records": [
-        {
-          "dim": "position",
-          "label": "Position",
-          "bucket": "RB",
-          "bets": 86,
-          "wins": 21,
-          "losses": 65,
-          "units": 26.15,
-          "roi": 0.3041
-        },
-        {
-          "dim": "rank",
-          "label": "Role",
-          "bucket": "#2 option",
-          "bets": 121,
-          "wins": 35,
-          "losses": 86,
-          "units": 7.75,
-          "roi": 0.0641
         },
         {
           "dim": "context",
@@ -3913,8 +3821,8 @@
       "price": null,
       "role_rank": 3,
       "game_total": 53.5,
-      "team_spread": -7.0,
-      "model_prob": 0.296,
+      "team_spread": -7.5,
+      "model_prob": 0.2931,
       "edge": null,
       "focus": false,
       "spot_records": [
@@ -3959,8 +3867,8 @@
       "price": null,
       "role_rank": 2,
       "game_total": 35.5,
-      "team_spread": -7.0,
-      "model_prob": 0.2698,
+      "team_spread": -6.5,
+      "model_prob": 0.2726,
       "edge": null,
       "focus": false,
       "spot_records": [
@@ -3983,98 +3891,6 @@
           "losses": 86,
           "units": 7.75,
           "roi": 0.0641
-        },
-        {
-          "dim": "context",
-          "label": "Game",
-          "bucket": "Low total + big dog",
-          "bets": 21,
-          "wins": 8,
-          "losses": 13,
-          "units": 18.75,
-          "roi": 0.8929
-        }
-      ]
-    },
-    {
-      "week": 16,
-      "player": "E.Wilson",
-      "position": "RB",
-      "team": "SEA",
-      "opponent": "LA",
-      "price": null,
-      "role_rank": 2,
-      "game_total": 40.5,
-      "team_spread": 3.5,
-      "model_prob": 0.2527,
-      "edge": null,
-      "focus": false,
-      "spot_records": [
-        {
-          "dim": "position",
-          "label": "Position",
-          "bucket": "RB",
-          "bets": 86,
-          "wins": 21,
-          "losses": 65,
-          "units": 26.15,
-          "roi": 0.3041
-        },
-        {
-          "dim": "rank",
-          "label": "Role",
-          "bucket": "#2 option",
-          "bets": 121,
-          "wins": 35,
-          "losses": 86,
-          "units": 7.75,
-          "roi": 0.0641
-        },
-        {
-          "dim": "context",
-          "label": "Game",
-          "bucket": "Low total",
-          "bets": 147,
-          "wins": 37,
-          "losses": 110,
-          "units": 13.85,
-          "roi": 0.0942
-        }
-      ]
-    },
-    {
-      "week": 16,
-      "player": "Harold Fannin",
-      "position": "TE",
-      "team": "CLE",
-      "opponent": "BAL",
-      "price": null,
-      "role_rank": 3,
-      "game_total": 40.5,
-      "team_spread": -3.0,
-      "model_prob": 0.2504,
-      "edge": null,
-      "focus": false,
-      "spot_records": [
-        {
-          "dim": "position",
-          "label": "Position",
-          "bucket": "TE",
-          "bets": 33,
-          "wins": 10,
-          "losses": 23,
-          "units": 1.1,
-          "roi": 0.0334
-        },
-        {
-          "dim": "rank",
-          "label": "Role",
-          "bucket": "#3 option",
-          "bets": 119,
-          "wins": 31,
-          "losses": 88,
-          "units": 34.7,
-          "roi": 0.2916
         },
         {
           "dim": "context",
@@ -4097,8 +3913,8 @@
       "price": null,
       "role_rank": 3,
       "game_total": 35.5,
-      "team_spread": 7.0,
-      "model_prob": 0.2481,
+      "team_spread": 6.5,
+      "model_prob": 0.2455,
       "edge": null,
       "focus": false,
       "spot_records": [
@@ -4136,27 +3952,27 @@
     },
     {
       "week": 16,
-      "player": "M.Hollins",
-      "position": "WR",
-      "team": "NE",
-      "opponent": "NYJ",
+      "player": "E.Wilson",
+      "position": "RB",
+      "team": "SEA",
+      "opponent": "LA",
       "price": null,
       "role_rank": 2,
-      "game_total": 40.5,
-      "team_spread": -1.5,
-      "model_prob": 0.2197,
+      "game_total": 38.5,
+      "team_spread": 3.5,
+      "model_prob": 0.2422,
       "edge": null,
       "focus": false,
       "spot_records": [
         {
           "dim": "position",
           "label": "Position",
-          "bucket": "WR",
-          "bets": 109,
-          "wins": 32,
-          "losses": 77,
-          "units": 12.8,
-          "roi": 0.1174
+          "bucket": "RB",
+          "bets": 86,
+          "wins": 21,
+          "losses": 65,
+          "units": 26.15,
+          "roi": 0.3041
         },
         {
           "dim": "rank",
@@ -4228,98 +4044,6 @@
     },
     {
       "week": 16,
-      "player": "Raheim Sanders",
-      "position": "RB",
-      "team": "CLE",
-      "opponent": "BAL",
-      "price": null,
-      "role_rank": 2,
-      "game_total": 40.5,
-      "team_spread": -3.0,
-      "model_prob": 0.1857,
-      "edge": null,
-      "focus": false,
-      "spot_records": [
-        {
-          "dim": "position",
-          "label": "Position",
-          "bucket": "RB",
-          "bets": 86,
-          "wins": 21,
-          "losses": 65,
-          "units": 26.15,
-          "roi": 0.3041
-        },
-        {
-          "dim": "rank",
-          "label": "Role",
-          "bucket": "#2 option",
-          "bets": 121,
-          "wins": 35,
-          "losses": 86,
-          "units": 7.75,
-          "roi": 0.0641
-        },
-        {
-          "dim": "context",
-          "label": "Game",
-          "bucket": "Low total",
-          "bets": 147,
-          "wins": 37,
-          "losses": 110,
-          "units": 13.85,
-          "roi": 0.0942
-        }
-      ]
-    },
-    {
-      "week": 16,
-      "player": "A.Brown",
-      "position": "WR",
-      "team": "NE",
-      "opponent": "NYJ",
-      "price": null,
-      "role_rank": 3,
-      "game_total": 40.5,
-      "team_spread": -1.5,
-      "model_prob": 0.1743,
-      "edge": null,
-      "focus": false,
-      "spot_records": [
-        {
-          "dim": "position",
-          "label": "Position",
-          "bucket": "WR",
-          "bets": 109,
-          "wins": 32,
-          "losses": 77,
-          "units": 12.8,
-          "roi": 0.1174
-        },
-        {
-          "dim": "rank",
-          "label": "Role",
-          "bucket": "#3 option",
-          "bets": 119,
-          "wins": 31,
-          "losses": 88,
-          "units": 34.7,
-          "roi": 0.2916
-        },
-        {
-          "dim": "context",
-          "label": "Game",
-          "bucket": "Low total",
-          "bets": 147,
-          "wins": 37,
-          "losses": 110,
-          "units": 13.85,
-          "roi": 0.0942
-        }
-      ]
-    },
-    {
-      "week": 16,
       "player": "Jawhar Jordan",
       "position": "RB",
       "team": "HOU",
@@ -4327,8 +4051,8 @@
       "price": null,
       "role_rank": 2,
       "game_total": 35.5,
-      "team_spread": 7.0,
-      "model_prob": 0.1374,
+      "team_spread": 6.5,
+      "model_prob": 0.1357,
       "edge": null,
       "focus": false,
       "spot_records": [
@@ -4373,100 +4097,8 @@
       "price": null,
       "role_rank": 3,
       "game_total": 35.5,
-      "team_spread": -7.0,
-      "model_prob": 0.1286,
-      "edge": null,
-      "focus": false,
-      "spot_records": [
-        {
-          "dim": "position",
-          "label": "Position",
-          "bucket": "RB",
-          "bets": 86,
-          "wins": 21,
-          "losses": 65,
-          "units": 26.15,
-          "roi": 0.3041
-        },
-        {
-          "dim": "rank",
-          "label": "Role",
-          "bucket": "#3 option",
-          "bets": 119,
-          "wins": 31,
-          "losses": 88,
-          "units": 34.7,
-          "roi": 0.2916
-        },
-        {
-          "dim": "context",
-          "label": "Game",
-          "bucket": "Low total + big dog",
-          "bets": 21,
-          "wins": 8,
-          "losses": 13,
-          "units": 18.75,
-          "roi": 0.8929
-        }
-      ]
-    },
-    {
-      "week": 16,
-      "player": "TreVeyon Henderson",
-      "position": "RB",
-      "team": "NE",
-      "opponent": "NYJ",
-      "price": null,
-      "role_rank": 2,
-      "game_total": 40.5,
-      "team_spread": -1.5,
-      "model_prob": 0.1241,
-      "edge": null,
-      "focus": false,
-      "spot_records": [
-        {
-          "dim": "position",
-          "label": "Position",
-          "bucket": "RB",
-          "bets": 86,
-          "wins": 21,
-          "losses": 65,
-          "units": 26.15,
-          "roi": 0.3041
-        },
-        {
-          "dim": "rank",
-          "label": "Role",
-          "bucket": "#2 option",
-          "bets": 121,
-          "wins": 35,
-          "losses": 86,
-          "units": 7.75,
-          "roi": 0.0641
-        },
-        {
-          "dim": "context",
-          "label": "Game",
-          "bucket": "Low total",
-          "bets": 147,
-          "wins": 37,
-          "losses": 110,
-          "units": 13.85,
-          "roi": 0.0942
-        }
-      ]
-    },
-    {
-      "week": 16,
-      "player": "Corey Kiner",
-      "position": "RB",
-      "team": "NE",
-      "opponent": "NYJ",
-      "price": null,
-      "role_rank": 3,
-      "game_total": 40.5,
-      "team_spread": -1.5,
-      "model_prob": 0.1071,
+      "team_spread": -6.5,
+      "model_prob": 0.1302,
       "edge": null,
       "focus": false,
       "spot_records": [

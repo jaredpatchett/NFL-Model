@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-24T19:18:35.582363+00:00",
+  "generated_at": "2026-12-24T23:17:44.175574+00:00",
   "method": "market-blended (80% live prop odds + Track A TD prob, 20% own trailing model) when live odds are available; falls back to trailing_L4_avg x opponent_matchup_factor per player otherwise. Not yet validated against held-out data.",
   "players": [
     {
@@ -92045,7 +92045,7 @@
       "display_season": 2026,
       "trailing_avg_pts": 14.12,
       "trailing_games": 14,
-      "proj_fantasy_pts": 5.07,
+      "proj_fantasy_pts": 5.08,
       "def_rank": 4,
       "def_rank_of": 32,
       "matchup_factor": 1.272,
@@ -92585,8 +92585,8 @@
         }
       ],
       "has_market_data": true,
-      "market_based_pts": 1.85,
-      "anytime_td_prob": 0.308,
+      "market_based_pts": 1.87,
+      "anytime_td_prob": 0.311,
       "prop": {
         "rec_yards": {
           "line": null,
@@ -99350,6 +99350,538 @@
       "best_prop": null
     },
     {
+      "player_id": "00-0038041",
+      "player_name": "Jake Ferguson",
+      "position": "TE",
+      "team": "DAL",
+      "opponent": "JAX",
+      "target_week": 16,
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xpykb0tbosfwsn6dqstb",
+      "team_logo_url": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+      "games_played": 8,
+      "display_season": 2026,
+      "trailing_avg_pts": 6.31,
+      "trailing_games": 8,
+      "proj_fantasy_pts": 4.73,
+      "def_rank": 29,
+      "def_rank_of": 32,
+      "matchup_factor": 0.75,
+      "latest_snap_pct": 0.34,
+      "season_avg": {
+        "targets": 3.38,
+        "receptions": 2.38,
+        "rec_yards": 17.0,
+        "touchdowns": 0.5,
+        "fantasy_pts": 6.83
+      },
+      "percentiles": {
+        "targets": 75,
+        "receptions": 75,
+        "rec_yards": 64,
+        "touchdowns": 96,
+        "fantasy_pts": 79
+      },
+      "peers": {
+        "targets": 134,
+        "receptions": 134,
+        "rec_yards": 134,
+        "touchdowns": 134,
+        "fantasy_pts": 134
+      },
+      "snap_share_by_week": [
+        {
+          "season": 2025,
+          "week": 1,
+          "pct": 0.77
+        },
+        {
+          "season": 2025,
+          "week": 2,
+          "pct": 0.73
+        },
+        {
+          "season": 2025,
+          "week": 3,
+          "pct": 0.57
+        },
+        {
+          "season": 2025,
+          "week": 4,
+          "pct": 0.78
+        },
+        {
+          "season": 2025,
+          "week": 5,
+          "pct": 0.55
+        },
+        {
+          "season": 2025,
+          "week": 6,
+          "pct": 0.67
+        },
+        {
+          "season": 2025,
+          "week": 7,
+          "pct": 0.66
+        },
+        {
+          "season": 2025,
+          "week": 8,
+          "pct": 0.59
+        },
+        {
+          "season": 2025,
+          "week": 9,
+          "pct": 0.9
+        },
+        {
+          "season": 2025,
+          "week": 11,
+          "pct": 0.63
+        },
+        {
+          "season": 2025,
+          "week": 12,
+          "pct": 0.69
+        },
+        {
+          "season": 2025,
+          "week": 13,
+          "pct": 0.71
+        },
+        {
+          "season": 2025,
+          "week": 14,
+          "pct": 0.8
+        },
+        {
+          "season": 2025,
+          "week": 15,
+          "pct": 0.71
+        },
+        {
+          "season": 2025,
+          "week": 16,
+          "pct": 0.69
+        },
+        {
+          "season": 2025,
+          "week": 17,
+          "pct": 0.29
+        },
+        {
+          "season": 2025,
+          "week": 18,
+          "pct": 0.6
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "pct": 0.76
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "pct": 0.6
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "pct": 0.69
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "pct": 0.71
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "pct": 0.83
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "pct": 0.54
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "pct": 0.56
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "pct": 0.05
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "pct": 0.34
+        }
+      ],
+      "game_log": [
+        {
+          "season": 2026,
+          "week": 9,
+          "opponent": "IND",
+          "week_def_rank": 10,
+          "week_def_rank_of": 30,
+          "targets": 2,
+          "receptions": 2,
+          "receiving_yards": 21,
+          "rushing_yards": 0,
+          "touchdowns": 1,
+          "fantasy_pts": 10.1
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "opponent": "PHI",
+          "week_def_rank": 26,
+          "week_def_rank_of": 28,
+          "targets": 1,
+          "receptions": 0,
+          "receiving_yards": 0,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 0.0
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "opponent": "GB",
+          "week_def_rank": 20,
+          "week_def_rank_of": 28,
+          "targets": 3,
+          "receptions": 2,
+          "receiving_yards": 13,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 3.3
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "opponent": "TB",
+          "week_def_rank": 24,
+          "week_def_rank_of": 30,
+          "targets": 6,
+          "receptions": 3,
+          "receiving_yards": 19,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 4.9
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "opponent": "HOU",
+          "week_def_rank": 25,
+          "week_def_rank_of": 32,
+          "targets": 4,
+          "receptions": 3,
+          "receiving_yards": 11,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 4.1
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "opponent": "BAL",
+          "week_def_rank": 16,
+          "week_def_rank_of": 32,
+          "targets": 5,
+          "receptions": 3,
+          "receiving_yards": 23,
+          "rushing_yards": 0,
+          "touchdowns": 1,
+          "fantasy_pts": 9.3
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "opponent": "WAS",
+          "week_def_rank": 6,
+          "week_def_rank_of": 32,
+          "targets": 4,
+          "receptions": 4,
+          "receiving_yards": 43,
+          "rushing_yards": 0,
+          "touchdowns": 2,
+          "fantasy_pts": 20.3
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "opponent": "NYG",
+          "week_def_rank": 24,
+          "week_def_rank_of": 32,
+          "targets": 2,
+          "receptions": 2,
+          "receiving_yards": 6,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 2.6
+        },
+        {
+          "season": 2025,
+          "week": 18,
+          "opponent": "NYG",
+          "week_def_rank": 19,
+          "week_def_rank_of": 31,
+          "targets": 2,
+          "receptions": 1,
+          "receiving_yards": 5,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 1.5
+        },
+        {
+          "season": 2025,
+          "week": 17,
+          "opponent": "WAS",
+          "week_def_rank": 14,
+          "week_def_rank_of": 32,
+          "targets": 2,
+          "receptions": 1,
+          "receiving_yards": 6,
+          "rushing_yards": 0,
+          "touchdowns": 1,
+          "fantasy_pts": 7.6
+        },
+        {
+          "season": 2025,
+          "week": 16,
+          "opponent": "LAC",
+          "week_def_rank": 28,
+          "week_def_rank_of": 32,
+          "targets": 4,
+          "receptions": 3,
+          "receiving_yards": 19,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 4.9
+        },
+        {
+          "season": 2025,
+          "week": 15,
+          "opponent": "MIN",
+          "week_def_rank": 24,
+          "week_def_rank_of": 32,
+          "targets": 4,
+          "receptions": 2,
+          "receiving_yards": 16,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 3.6
+        },
+        {
+          "season": 2025,
+          "week": 14,
+          "opponent": "DET",
+          "week_def_rank": 12,
+          "week_def_rank_of": 28,
+          "targets": 7,
+          "receptions": 5,
+          "receiving_yards": 58,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 8.8
+        },
+        {
+          "season": 2025,
+          "week": 13,
+          "opponent": "KC",
+          "week_def_rank": 20,
+          "week_def_rank_of": 32,
+          "targets": 6,
+          "receptions": 5,
+          "receiving_yards": 36,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 8.6
+        },
+        {
+          "season": 2025,
+          "week": 12,
+          "opponent": "PHI",
+          "week_def_rank": 6,
+          "week_def_rank_of": 28,
+          "targets": 6,
+          "receptions": 5,
+          "receiving_yards": 60,
+          "rushing_yards": 1,
+          "touchdowns": 0,
+          "fantasy_pts": 11.1
+        },
+        {
+          "season": 2025,
+          "week": 11,
+          "opponent": "LV",
+          "week_def_rank": 12,
+          "week_def_rank_of": 30,
+          "targets": 5,
+          "receptions": 4,
+          "receiving_yards": 16,
+          "rushing_yards": 0,
+          "touchdowns": 1,
+          "fantasy_pts": 11.6
+        },
+        {
+          "season": 2025,
+          "week": 9,
+          "opponent": "ARI",
+          "week_def_rank": 18,
+          "week_def_rank_of": 28,
+          "targets": 7,
+          "receptions": 5,
+          "receiving_yards": 50,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 8.0
+        },
+        {
+          "season": 2025,
+          "week": 8,
+          "opponent": "DEN",
+          "week_def_rank": 22,
+          "week_def_rank_of": 26,
+          "targets": 1,
+          "receptions": 0,
+          "receiving_yards": 0,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 0.0
+        },
+        {
+          "season": 2025,
+          "week": 7,
+          "opponent": "WAS",
+          "week_def_rank": 6,
+          "week_def_rank_of": 30,
+          "targets": 7,
+          "receptions": 7,
+          "receiving_yards": 29,
+          "rushing_yards": 0,
+          "touchdowns": 2,
+          "fantasy_pts": 21.9
+        },
+        {
+          "season": 2025,
+          "week": 6,
+          "opponent": "CAR",
+          "week_def_rank": 16,
+          "week_def_rank_of": 30,
+          "targets": 3,
+          "receptions": 3,
+          "receiving_yards": 33,
+          "rushing_yards": 0,
+          "touchdowns": 1,
+          "fantasy_pts": 12.3
+        },
+        {
+          "season": 2025,
+          "week": 5,
+          "opponent": "NYJ",
+          "week_def_rank": 6,
+          "week_def_rank_of": 28,
+          "targets": 9,
+          "receptions": 7,
+          "receiving_yards": 49,
+          "rushing_yards": 0,
+          "touchdowns": 2,
+          "fantasy_pts": 23.9
+        },
+        {
+          "season": 2025,
+          "week": 4,
+          "opponent": "GB",
+          "week_def_rank": 5,
+          "week_def_rank_of": 32,
+          "targets": 7,
+          "receptions": 7,
+          "receiving_yards": 40,
+          "rushing_yards": 0,
+          "touchdowns": 1,
+          "fantasy_pts": 17.0
+        },
+        {
+          "season": 2025,
+          "week": 3,
+          "opponent": "CHI",
+          "week_def_rank": 5,
+          "week_def_rank_of": 32,
+          "targets": 14,
+          "receptions": 13,
+          "receiving_yards": 82,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 21.2
+        },
+        {
+          "season": 2025,
+          "week": 2,
+          "opponent": "NYG",
+          "week_def_rank": 5,
+          "week_def_rank_of": 31,
+          "targets": 12,
+          "receptions": 9,
+          "receiving_yards": 78,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 16.8
+        },
+        {
+          "season": 2025,
+          "week": 1,
+          "opponent": "PHI",
+          "week_def_rank": 23,
+          "week_def_rank_of": 32,
+          "targets": 6,
+          "receptions": 5,
+          "receiving_yards": 23,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 7.3
+        }
+      ],
+      "has_market_data": false,
+      "market_based_pts": 0.0,
+      "anytime_td_prob": null,
+      "prop": {
+        "rec_yards": {
+          "line": null,
+          "over_price": null,
+          "under_price": null,
+          "devigged_over_prob": null,
+          "model_prob_over": null,
+          "edge": null,
+          "status": null
+        },
+        "receptions": {
+          "line": null,
+          "over_price": null,
+          "under_price": null,
+          "devigged_over_prob": null,
+          "model_prob_over": null,
+          "edge": null,
+          "status": null
+        },
+        "rush_yards": {
+          "line": null,
+          "over_price": null,
+          "under_price": null,
+          "devigged_over_prob": null,
+          "model_prob_over": null,
+          "edge": null,
+          "status": null
+        }
+      },
+      "best_prop": null
+    },
+    {
       "player_id": "00-0040236",
       "player_name": "Kyle Monangai",
       "position": "RB",
@@ -99362,7 +99894,7 @@
       "display_season": 2026,
       "trailing_avg_pts": 12.0,
       "trailing_games": 9,
-      "proj_fantasy_pts": 4.74,
+      "proj_fantasy_pts": 4.73,
       "def_rank": 10,
       "def_rank_of": 32,
       "matchup_factor": 1.168,
@@ -99871,540 +100403,8 @@
         }
       ],
       "has_market_data": true,
-      "market_based_pts": 2.42,
-      "anytime_td_prob": 0.404,
-      "prop": {
-        "rec_yards": {
-          "line": null,
-          "over_price": null,
-          "under_price": null,
-          "devigged_over_prob": null,
-          "model_prob_over": null,
-          "edge": null,
-          "status": null
-        },
-        "receptions": {
-          "line": null,
-          "over_price": null,
-          "under_price": null,
-          "devigged_over_prob": null,
-          "model_prob_over": null,
-          "edge": null,
-          "status": null
-        },
-        "rush_yards": {
-          "line": null,
-          "over_price": null,
-          "under_price": null,
-          "devigged_over_prob": null,
-          "model_prob_over": null,
-          "edge": null,
-          "status": null
-        }
-      },
-      "best_prop": null
-    },
-    {
-      "player_id": "00-0038041",
-      "player_name": "Jake Ferguson",
-      "position": "TE",
-      "team": "DAL",
-      "opponent": "JAX",
-      "target_week": 16,
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xpykb0tbosfwsn6dqstb",
-      "team_logo_url": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
-      "games_played": 8,
-      "display_season": 2026,
-      "trailing_avg_pts": 6.31,
-      "trailing_games": 8,
-      "proj_fantasy_pts": 4.73,
-      "def_rank": 29,
-      "def_rank_of": 32,
-      "matchup_factor": 0.75,
-      "latest_snap_pct": 0.34,
-      "season_avg": {
-        "targets": 3.38,
-        "receptions": 2.38,
-        "rec_yards": 17.0,
-        "touchdowns": 0.5,
-        "fantasy_pts": 6.83
-      },
-      "percentiles": {
-        "targets": 75,
-        "receptions": 75,
-        "rec_yards": 64,
-        "touchdowns": 96,
-        "fantasy_pts": 79
-      },
-      "peers": {
-        "targets": 134,
-        "receptions": 134,
-        "rec_yards": 134,
-        "touchdowns": 134,
-        "fantasy_pts": 134
-      },
-      "snap_share_by_week": [
-        {
-          "season": 2025,
-          "week": 1,
-          "pct": 0.77
-        },
-        {
-          "season": 2025,
-          "week": 2,
-          "pct": 0.73
-        },
-        {
-          "season": 2025,
-          "week": 3,
-          "pct": 0.57
-        },
-        {
-          "season": 2025,
-          "week": 4,
-          "pct": 0.78
-        },
-        {
-          "season": 2025,
-          "week": 5,
-          "pct": 0.55
-        },
-        {
-          "season": 2025,
-          "week": 6,
-          "pct": 0.67
-        },
-        {
-          "season": 2025,
-          "week": 7,
-          "pct": 0.66
-        },
-        {
-          "season": 2025,
-          "week": 8,
-          "pct": 0.59
-        },
-        {
-          "season": 2025,
-          "week": 9,
-          "pct": 0.9
-        },
-        {
-          "season": 2025,
-          "week": 11,
-          "pct": 0.63
-        },
-        {
-          "season": 2025,
-          "week": 12,
-          "pct": 0.69
-        },
-        {
-          "season": 2025,
-          "week": 13,
-          "pct": 0.71
-        },
-        {
-          "season": 2025,
-          "week": 14,
-          "pct": 0.8
-        },
-        {
-          "season": 2025,
-          "week": 15,
-          "pct": 0.71
-        },
-        {
-          "season": 2025,
-          "week": 16,
-          "pct": 0.69
-        },
-        {
-          "season": 2025,
-          "week": 17,
-          "pct": 0.29
-        },
-        {
-          "season": 2025,
-          "week": 18,
-          "pct": 0.6
-        },
-        {
-          "season": 2026,
-          "week": 1,
-          "pct": 0.76
-        },
-        {
-          "season": 2026,
-          "week": 2,
-          "pct": 0.6
-        },
-        {
-          "season": 2026,
-          "week": 3,
-          "pct": 0.69
-        },
-        {
-          "season": 2026,
-          "week": 4,
-          "pct": 0.71
-        },
-        {
-          "season": 2026,
-          "week": 5,
-          "pct": 0.83
-        },
-        {
-          "season": 2026,
-          "week": 6,
-          "pct": 0.54
-        },
-        {
-          "season": 2026,
-          "week": 7,
-          "pct": 0.56
-        },
-        {
-          "season": 2026,
-          "week": 8,
-          "pct": 0.05
-        },
-        {
-          "season": 2026,
-          "week": 9,
-          "pct": 0.34
-        }
-      ],
-      "game_log": [
-        {
-          "season": 2026,
-          "week": 9,
-          "opponent": "IND",
-          "week_def_rank": 10,
-          "week_def_rank_of": 30,
-          "targets": 2,
-          "receptions": 2,
-          "receiving_yards": 21,
-          "rushing_yards": 0,
-          "touchdowns": 1,
-          "fantasy_pts": 10.1
-        },
-        {
-          "season": 2026,
-          "week": 7,
-          "opponent": "PHI",
-          "week_def_rank": 26,
-          "week_def_rank_of": 28,
-          "targets": 1,
-          "receptions": 0,
-          "receiving_yards": 0,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 0.0
-        },
-        {
-          "season": 2026,
-          "week": 6,
-          "opponent": "GB",
-          "week_def_rank": 20,
-          "week_def_rank_of": 28,
-          "targets": 3,
-          "receptions": 2,
-          "receiving_yards": 13,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 3.3
-        },
-        {
-          "season": 2026,
-          "week": 5,
-          "opponent": "TB",
-          "week_def_rank": 24,
-          "week_def_rank_of": 30,
-          "targets": 6,
-          "receptions": 3,
-          "receiving_yards": 19,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 4.9
-        },
-        {
-          "season": 2026,
-          "week": 4,
-          "opponent": "HOU",
-          "week_def_rank": 25,
-          "week_def_rank_of": 32,
-          "targets": 4,
-          "receptions": 3,
-          "receiving_yards": 11,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 4.1
-        },
-        {
-          "season": 2026,
-          "week": 3,
-          "opponent": "BAL",
-          "week_def_rank": 16,
-          "week_def_rank_of": 32,
-          "targets": 5,
-          "receptions": 3,
-          "receiving_yards": 23,
-          "rushing_yards": 0,
-          "touchdowns": 1,
-          "fantasy_pts": 9.3
-        },
-        {
-          "season": 2026,
-          "week": 2,
-          "opponent": "WAS",
-          "week_def_rank": 6,
-          "week_def_rank_of": 32,
-          "targets": 4,
-          "receptions": 4,
-          "receiving_yards": 43,
-          "rushing_yards": 0,
-          "touchdowns": 2,
-          "fantasy_pts": 20.3
-        },
-        {
-          "season": 2026,
-          "week": 1,
-          "opponent": "NYG",
-          "week_def_rank": 24,
-          "week_def_rank_of": 32,
-          "targets": 2,
-          "receptions": 2,
-          "receiving_yards": 6,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 2.6
-        },
-        {
-          "season": 2025,
-          "week": 18,
-          "opponent": "NYG",
-          "week_def_rank": 19,
-          "week_def_rank_of": 31,
-          "targets": 2,
-          "receptions": 1,
-          "receiving_yards": 5,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 1.5
-        },
-        {
-          "season": 2025,
-          "week": 17,
-          "opponent": "WAS",
-          "week_def_rank": 14,
-          "week_def_rank_of": 32,
-          "targets": 2,
-          "receptions": 1,
-          "receiving_yards": 6,
-          "rushing_yards": 0,
-          "touchdowns": 1,
-          "fantasy_pts": 7.6
-        },
-        {
-          "season": 2025,
-          "week": 16,
-          "opponent": "LAC",
-          "week_def_rank": 28,
-          "week_def_rank_of": 32,
-          "targets": 4,
-          "receptions": 3,
-          "receiving_yards": 19,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 4.9
-        },
-        {
-          "season": 2025,
-          "week": 15,
-          "opponent": "MIN",
-          "week_def_rank": 24,
-          "week_def_rank_of": 32,
-          "targets": 4,
-          "receptions": 2,
-          "receiving_yards": 16,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 3.6
-        },
-        {
-          "season": 2025,
-          "week": 14,
-          "opponent": "DET",
-          "week_def_rank": 12,
-          "week_def_rank_of": 28,
-          "targets": 7,
-          "receptions": 5,
-          "receiving_yards": 58,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 8.8
-        },
-        {
-          "season": 2025,
-          "week": 13,
-          "opponent": "KC",
-          "week_def_rank": 20,
-          "week_def_rank_of": 32,
-          "targets": 6,
-          "receptions": 5,
-          "receiving_yards": 36,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 8.6
-        },
-        {
-          "season": 2025,
-          "week": 12,
-          "opponent": "PHI",
-          "week_def_rank": 6,
-          "week_def_rank_of": 28,
-          "targets": 6,
-          "receptions": 5,
-          "receiving_yards": 60,
-          "rushing_yards": 1,
-          "touchdowns": 0,
-          "fantasy_pts": 11.1
-        },
-        {
-          "season": 2025,
-          "week": 11,
-          "opponent": "LV",
-          "week_def_rank": 12,
-          "week_def_rank_of": 30,
-          "targets": 5,
-          "receptions": 4,
-          "receiving_yards": 16,
-          "rushing_yards": 0,
-          "touchdowns": 1,
-          "fantasy_pts": 11.6
-        },
-        {
-          "season": 2025,
-          "week": 9,
-          "opponent": "ARI",
-          "week_def_rank": 18,
-          "week_def_rank_of": 28,
-          "targets": 7,
-          "receptions": 5,
-          "receiving_yards": 50,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 8.0
-        },
-        {
-          "season": 2025,
-          "week": 8,
-          "opponent": "DEN",
-          "week_def_rank": 22,
-          "week_def_rank_of": 26,
-          "targets": 1,
-          "receptions": 0,
-          "receiving_yards": 0,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 0.0
-        },
-        {
-          "season": 2025,
-          "week": 7,
-          "opponent": "WAS",
-          "week_def_rank": 6,
-          "week_def_rank_of": 30,
-          "targets": 7,
-          "receptions": 7,
-          "receiving_yards": 29,
-          "rushing_yards": 0,
-          "touchdowns": 2,
-          "fantasy_pts": 21.9
-        },
-        {
-          "season": 2025,
-          "week": 6,
-          "opponent": "CAR",
-          "week_def_rank": 16,
-          "week_def_rank_of": 30,
-          "targets": 3,
-          "receptions": 3,
-          "receiving_yards": 33,
-          "rushing_yards": 0,
-          "touchdowns": 1,
-          "fantasy_pts": 12.3
-        },
-        {
-          "season": 2025,
-          "week": 5,
-          "opponent": "NYJ",
-          "week_def_rank": 6,
-          "week_def_rank_of": 28,
-          "targets": 9,
-          "receptions": 7,
-          "receiving_yards": 49,
-          "rushing_yards": 0,
-          "touchdowns": 2,
-          "fantasy_pts": 23.9
-        },
-        {
-          "season": 2025,
-          "week": 4,
-          "opponent": "GB",
-          "week_def_rank": 5,
-          "week_def_rank_of": 32,
-          "targets": 7,
-          "receptions": 7,
-          "receiving_yards": 40,
-          "rushing_yards": 0,
-          "touchdowns": 1,
-          "fantasy_pts": 17.0
-        },
-        {
-          "season": 2025,
-          "week": 3,
-          "opponent": "CHI",
-          "week_def_rank": 5,
-          "week_def_rank_of": 32,
-          "targets": 14,
-          "receptions": 13,
-          "receiving_yards": 82,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 21.2
-        },
-        {
-          "season": 2025,
-          "week": 2,
-          "opponent": "NYG",
-          "week_def_rank": 5,
-          "week_def_rank_of": 31,
-          "targets": 12,
-          "receptions": 9,
-          "receiving_yards": 78,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 16.8
-        },
-        {
-          "season": 2025,
-          "week": 1,
-          "opponent": "PHI",
-          "week_def_rank": 23,
-          "week_def_rank_of": 32,
-          "targets": 6,
-          "receptions": 5,
-          "receiving_yards": 23,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 7.3
-        }
-      ],
-      "has_market_data": false,
-      "market_based_pts": 0.0,
-      "anytime_td_prob": null,
+      "market_based_pts": 2.4,
+      "anytime_td_prob": 0.4,
       "prop": {
         "rec_yards": {
           "line": null,
@@ -124009,459 +124009,6 @@
       "best_prop": null
     },
     {
-      "player_id": "00-0040735",
-      "player_name": "Luther Burden III",
-      "position": "WR",
-      "team": "CHI",
-      "opponent": "GB",
-      "target_week": 16,
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/iyuwdz7pbowdkwzq2tg5",
-      "team_logo_url": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-      "games_played": 14,
-      "display_season": 2026,
-      "trailing_avg_pts": 12.07,
-      "trailing_games": 14,
-      "proj_fantasy_pts": 3.5,
-      "def_rank": 25,
-      "def_rank_of": 32,
-      "matchup_factor": 0.826,
-      "latest_snap_pct": null,
-      "season_avg": {
-        "targets": 6.79,
-        "receptions": 4.79,
-        "rec_yards": 63.29,
-        "touchdowns": 0.43,
-        "fantasy_pts": 13.64
-      },
-      "percentiles": {
-        "targets": 90,
-        "receptions": 91,
-        "rec_yards": 90,
-        "touchdowns": 90,
-        "fantasy_pts": 91
-      },
-      "peers": {
-        "targets": 243,
-        "receptions": 243,
-        "rec_yards": 243,
-        "touchdowns": 243,
-        "fantasy_pts": 243
-      },
-      "snap_share_by_week": [],
-      "game_log": [
-        {
-          "season": 2026,
-          "week": 15,
-          "opponent": "BUF",
-          "week_def_rank": 5,
-          "week_def_rank_of": 32,
-          "targets": 8,
-          "receptions": 6,
-          "receiving_yards": 92,
-          "rushing_yards": 0,
-          "touchdowns": 1,
-          "fantasy_pts": 21.2
-        },
-        {
-          "season": 2026,
-          "week": 14,
-          "opponent": "MIA",
-          "week_def_rank": 10,
-          "week_def_rank_of": 30,
-          "targets": 5,
-          "receptions": 2,
-          "receiving_yards": 61,
-          "rushing_yards": 0,
-          "touchdowns": 1,
-          "fantasy_pts": 14.1
-        },
-        {
-          "season": 2026,
-          "week": 13,
-          "opponent": "JAX",
-          "week_def_rank": 3,
-          "week_def_rank_of": 28,
-          "targets": 6,
-          "receptions": 5,
-          "receiving_yards": 35,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 8.5
-        },
-        {
-          "season": 2026,
-          "week": 12,
-          "opponent": "DET",
-          "week_def_rank": 9,
-          "week_def_rank_of": 32,
-          "targets": 7,
-          "receptions": 3,
-          "receiving_yards": 44,
-          "rushing_yards": 1,
-          "touchdowns": 0,
-          "fantasy_pts": 7.5
-        },
-        {
-          "season": 2026,
-          "week": 11,
-          "opponent": "NO",
-          "week_def_rank": 21,
-          "week_def_rank_of": 26,
-          "targets": 3,
-          "receptions": 2,
-          "receiving_yards": 10,
-          "rushing_yards": 3,
-          "touchdowns": 0,
-          "fantasy_pts": 3.3
-        },
-        {
-          "season": 2026,
-          "week": 9,
-          "opponent": "TB",
-          "week_def_rank": 4,
-          "week_def_rank_of": 30,
-          "targets": 10,
-          "receptions": 7,
-          "receiving_yards": 97,
-          "rushing_yards": 0,
-          "touchdowns": 1,
-          "fantasy_pts": 20.7
-        },
-        {
-          "season": 2026,
-          "week": 8,
-          "opponent": "SEA",
-          "week_def_rank": 6,
-          "week_def_rank_of": 28,
-          "targets": 9,
-          "receptions": 7,
-          "receiving_yards": 56,
-          "rushing_yards": 0,
-          "touchdowns": 1,
-          "fantasy_pts": 18.6
-        },
-        {
-          "season": 2026,
-          "week": 7,
-          "opponent": "NE",
-          "week_def_rank": 8,
-          "week_def_rank_of": 28,
-          "targets": 4,
-          "receptions": 4,
-          "receiving_yards": 130,
-          "rushing_yards": 7,
-          "touchdowns": 1,
-          "fantasy_pts": 23.7
-        },
-        {
-          "season": 2026,
-          "week": 6,
-          "opponent": "ATL",
-          "week_def_rank": 13,
-          "week_def_rank_of": 28,
-          "targets": 8,
-          "receptions": 8,
-          "receiving_yards": 95,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 17.5
-        },
-        {
-          "season": 2026,
-          "week": 5,
-          "opponent": "GB",
-          "week_def_rank": 25,
-          "week_def_rank_of": 30,
-          "targets": 6,
-          "receptions": 4,
-          "receiving_yards": 47,
-          "rushing_yards": 2,
-          "touchdowns": 0,
-          "fantasy_pts": 8.9
-        },
-        {
-          "season": 2026,
-          "week": 4,
-          "opponent": "NYJ",
-          "week_def_rank": 20,
-          "week_def_rank_of": 32,
-          "targets": 6,
-          "receptions": 4,
-          "receiving_yards": 63,
-          "rushing_yards": 11,
-          "touchdowns": 0,
-          "fantasy_pts": 11.4
-        },
-        {
-          "season": 2026,
-          "week": 3,
-          "opponent": "PHI",
-          "week_def_rank": 4,
-          "week_def_rank_of": 32,
-          "targets": 11,
-          "receptions": 7,
-          "receiving_yards": 61,
-          "rushing_yards": 7,
-          "touchdowns": 1,
-          "fantasy_pts": 19.8
-        },
-        {
-          "season": 2026,
-          "week": 2,
-          "opponent": "MIN",
-          "week_def_rank": 25,
-          "week_def_rank_of": 32,
-          "targets": 7,
-          "receptions": 3,
-          "receiving_yards": 32,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 6.2
-        },
-        {
-          "season": 2026,
-          "week": 1,
-          "opponent": "CAR",
-          "week_def_rank": 7,
-          "week_def_rank_of": 32,
-          "targets": 5,
-          "receptions": 5,
-          "receiving_yards": 63,
-          "rushing_yards": 2,
-          "touchdowns": 0,
-          "fantasy_pts": 9.5
-        },
-        {
-          "season": 2025,
-          "week": 18,
-          "opponent": "DET",
-          "week_def_rank": 19,
-          "week_def_rank_of": 32,
-          "targets": 4,
-          "receptions": 3,
-          "receiving_yards": 35,
-          "rushing_yards": 10,
-          "touchdowns": 0,
-          "fantasy_pts": 7.5
-        },
-        {
-          "season": 2025,
-          "week": 17,
-          "opponent": "SF",
-          "week_def_rank": 12,
-          "week_def_rank_of": 32,
-          "targets": 9,
-          "receptions": 8,
-          "receiving_yards": 138,
-          "rushing_yards": 0,
-          "touchdowns": 1,
-          "fantasy_pts": 27.8
-        },
-        {
-          "season": 2025,
-          "week": 15,
-          "opponent": "CLE",
-          "week_def_rank": 9,
-          "week_def_rank_of": 32,
-          "targets": 7,
-          "receptions": 6,
-          "receiving_yards": 84,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 14.4
-        },
-        {
-          "season": 2025,
-          "week": 14,
-          "opponent": "GB",
-          "week_def_rank": 19,
-          "week_def_rank_of": 28,
-          "targets": 6,
-          "receptions": 4,
-          "receiving_yards": 67,
-          "rushing_yards": 3,
-          "touchdowns": 0,
-          "fantasy_pts": 11.0
-        },
-        {
-          "season": 2025,
-          "week": 13,
-          "opponent": "PHI",
-          "week_def_rank": 22,
-          "week_def_rank_of": 32,
-          "targets": 6,
-          "receptions": 4,
-          "receiving_yards": 33,
-          "rushing_yards": 3,
-          "touchdowns": 0,
-          "fantasy_pts": 7.6
-        },
-        {
-          "season": 2025,
-          "week": 12,
-          "opponent": "PIT",
-          "week_def_rank": 5,
-          "week_def_rank_of": 28,
-          "targets": 5,
-          "receptions": 3,
-          "receiving_yards": 46,
-          "rushing_yards": 15,
-          "touchdowns": 0,
-          "fantasy_pts": 9.1
-        },
-        {
-          "season": 2025,
-          "week": 11,
-          "opponent": "MIN",
-          "week_def_rank": 27,
-          "week_def_rank_of": 30,
-          "targets": 5,
-          "receptions": 3,
-          "receiving_yards": 27,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 5.7
-        },
-        {
-          "season": 2025,
-          "week": 10,
-          "opponent": "NYG",
-          "week_def_rank": 11,
-          "week_def_rank_of": 28,
-          "targets": 3,
-          "receptions": 3,
-          "receiving_yards": 51,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 8.1
-        },
-        {
-          "season": 2025,
-          "week": 8,
-          "opponent": "BAL",
-          "week_def_rank": 7,
-          "week_def_rank_of": 26,
-          "targets": 1,
-          "receptions": 1,
-          "receiving_yards": -1,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 0.9
-        },
-        {
-          "season": 2025,
-          "week": 7,
-          "opponent": "NO",
-          "week_def_rank": 25,
-          "week_def_rank_of": 30,
-          "targets": 2,
-          "receptions": 1,
-          "receiving_yards": 22,
-          "rushing_yards": -1,
-          "touchdowns": 0,
-          "fantasy_pts": 3.1
-        },
-        {
-          "season": 2025,
-          "week": 6,
-          "opponent": "WAS",
-          "week_def_rank": 17,
-          "week_def_rank_of": 30,
-          "targets": 4,
-          "receptions": 4,
-          "receiving_yards": 51,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 9.1
-        },
-        {
-          "season": 2025,
-          "week": 4,
-          "opponent": "LV",
-          "week_def_rank": 8,
-          "week_def_rank_of": 32,
-          "targets": 2,
-          "receptions": 2,
-          "receiving_yards": -4,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 1.6
-        },
-        {
-          "season": 2025,
-          "week": 3,
-          "opponent": "DAL",
-          "week_def_rank": 2,
-          "week_def_rank_of": 32,
-          "targets": 3,
-          "receptions": 3,
-          "receiving_yards": 101,
-          "rushing_yards": 7,
-          "touchdowns": 1,
-          "fantasy_pts": 19.8
-        },
-        {
-          "season": 2025,
-          "week": 2,
-          "opponent": "DET",
-          "week_def_rank": 9,
-          "week_def_rank_of": 32,
-          "targets": 2,
-          "receptions": 1,
-          "receiving_yards": 5,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 1.5
-        },
-        {
-          "season": 2025,
-          "week": 1,
-          "opponent": "MIN",
-          "week_def_rank": 11,
-          "week_def_rank_of": 32,
-          "targets": 1,
-          "receptions": 1,
-          "receiving_yards": -3,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 0.7
-        }
-      ],
-      "has_market_data": true,
-      "market_based_pts": 1.88,
-      "anytime_td_prob": 0.313,
-      "prop": {
-        "rec_yards": {
-          "line": null,
-          "over_price": null,
-          "under_price": null,
-          "devigged_over_prob": null,
-          "model_prob_over": null,
-          "edge": null,
-          "status": null
-        },
-        "receptions": {
-          "line": null,
-          "over_price": null,
-          "under_price": null,
-          "devigged_over_prob": null,
-          "model_prob_over": null,
-          "edge": null,
-          "status": null
-        },
-        "rush_yards": {
-          "line": null,
-          "over_price": null,
-          "under_price": null,
-          "devigged_over_prob": null,
-          "model_prob_over": null,
-          "edge": null,
-          "status": null
-        }
-      },
-      "best_prop": null
-    },
-    {
       "player_id": "00-0033955",
       "player_name": "Jeremy McNichols",
       "position": "RB",
@@ -125072,6 +124619,459 @@
       "has_market_data": false,
       "market_based_pts": 0.0,
       "anytime_td_prob": null,
+      "prop": {
+        "rec_yards": {
+          "line": null,
+          "over_price": null,
+          "under_price": null,
+          "devigged_over_prob": null,
+          "model_prob_over": null,
+          "edge": null,
+          "status": null
+        },
+        "receptions": {
+          "line": null,
+          "over_price": null,
+          "under_price": null,
+          "devigged_over_prob": null,
+          "model_prob_over": null,
+          "edge": null,
+          "status": null
+        },
+        "rush_yards": {
+          "line": null,
+          "over_price": null,
+          "under_price": null,
+          "devigged_over_prob": null,
+          "model_prob_over": null,
+          "edge": null,
+          "status": null
+        }
+      },
+      "best_prop": null
+    },
+    {
+      "player_id": "00-0040735",
+      "player_name": "Luther Burden III",
+      "position": "WR",
+      "team": "CHI",
+      "opponent": "GB",
+      "target_week": 16,
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/iyuwdz7pbowdkwzq2tg5",
+      "team_logo_url": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+      "games_played": 14,
+      "display_season": 2026,
+      "trailing_avg_pts": 12.07,
+      "trailing_games": 14,
+      "proj_fantasy_pts": 3.48,
+      "def_rank": 25,
+      "def_rank_of": 32,
+      "matchup_factor": 0.826,
+      "latest_snap_pct": null,
+      "season_avg": {
+        "targets": 6.79,
+        "receptions": 4.79,
+        "rec_yards": 63.29,
+        "touchdowns": 0.43,
+        "fantasy_pts": 13.64
+      },
+      "percentiles": {
+        "targets": 90,
+        "receptions": 91,
+        "rec_yards": 90,
+        "touchdowns": 90,
+        "fantasy_pts": 91
+      },
+      "peers": {
+        "targets": 243,
+        "receptions": 243,
+        "rec_yards": 243,
+        "touchdowns": 243,
+        "fantasy_pts": 243
+      },
+      "snap_share_by_week": [],
+      "game_log": [
+        {
+          "season": 2026,
+          "week": 15,
+          "opponent": "BUF",
+          "week_def_rank": 5,
+          "week_def_rank_of": 32,
+          "targets": 8,
+          "receptions": 6,
+          "receiving_yards": 92,
+          "rushing_yards": 0,
+          "touchdowns": 1,
+          "fantasy_pts": 21.2
+        },
+        {
+          "season": 2026,
+          "week": 14,
+          "opponent": "MIA",
+          "week_def_rank": 10,
+          "week_def_rank_of": 30,
+          "targets": 5,
+          "receptions": 2,
+          "receiving_yards": 61,
+          "rushing_yards": 0,
+          "touchdowns": 1,
+          "fantasy_pts": 14.1
+        },
+        {
+          "season": 2026,
+          "week": 13,
+          "opponent": "JAX",
+          "week_def_rank": 3,
+          "week_def_rank_of": 28,
+          "targets": 6,
+          "receptions": 5,
+          "receiving_yards": 35,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 8.5
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "opponent": "DET",
+          "week_def_rank": 9,
+          "week_def_rank_of": 32,
+          "targets": 7,
+          "receptions": 3,
+          "receiving_yards": 44,
+          "rushing_yards": 1,
+          "touchdowns": 0,
+          "fantasy_pts": 7.5
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "opponent": "NO",
+          "week_def_rank": 21,
+          "week_def_rank_of": 26,
+          "targets": 3,
+          "receptions": 2,
+          "receiving_yards": 10,
+          "rushing_yards": 3,
+          "touchdowns": 0,
+          "fantasy_pts": 3.3
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "opponent": "TB",
+          "week_def_rank": 4,
+          "week_def_rank_of": 30,
+          "targets": 10,
+          "receptions": 7,
+          "receiving_yards": 97,
+          "rushing_yards": 0,
+          "touchdowns": 1,
+          "fantasy_pts": 20.7
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "opponent": "SEA",
+          "week_def_rank": 6,
+          "week_def_rank_of": 28,
+          "targets": 9,
+          "receptions": 7,
+          "receiving_yards": 56,
+          "rushing_yards": 0,
+          "touchdowns": 1,
+          "fantasy_pts": 18.6
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "opponent": "NE",
+          "week_def_rank": 8,
+          "week_def_rank_of": 28,
+          "targets": 4,
+          "receptions": 4,
+          "receiving_yards": 130,
+          "rushing_yards": 7,
+          "touchdowns": 1,
+          "fantasy_pts": 23.7
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "opponent": "ATL",
+          "week_def_rank": 13,
+          "week_def_rank_of": 28,
+          "targets": 8,
+          "receptions": 8,
+          "receiving_yards": 95,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 17.5
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "opponent": "GB",
+          "week_def_rank": 25,
+          "week_def_rank_of": 30,
+          "targets": 6,
+          "receptions": 4,
+          "receiving_yards": 47,
+          "rushing_yards": 2,
+          "touchdowns": 0,
+          "fantasy_pts": 8.9
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "opponent": "NYJ",
+          "week_def_rank": 20,
+          "week_def_rank_of": 32,
+          "targets": 6,
+          "receptions": 4,
+          "receiving_yards": 63,
+          "rushing_yards": 11,
+          "touchdowns": 0,
+          "fantasy_pts": 11.4
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "opponent": "PHI",
+          "week_def_rank": 4,
+          "week_def_rank_of": 32,
+          "targets": 11,
+          "receptions": 7,
+          "receiving_yards": 61,
+          "rushing_yards": 7,
+          "touchdowns": 1,
+          "fantasy_pts": 19.8
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "opponent": "MIN",
+          "week_def_rank": 25,
+          "week_def_rank_of": 32,
+          "targets": 7,
+          "receptions": 3,
+          "receiving_yards": 32,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 6.2
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "opponent": "CAR",
+          "week_def_rank": 7,
+          "week_def_rank_of": 32,
+          "targets": 5,
+          "receptions": 5,
+          "receiving_yards": 63,
+          "rushing_yards": 2,
+          "touchdowns": 0,
+          "fantasy_pts": 9.5
+        },
+        {
+          "season": 2025,
+          "week": 18,
+          "opponent": "DET",
+          "week_def_rank": 19,
+          "week_def_rank_of": 32,
+          "targets": 4,
+          "receptions": 3,
+          "receiving_yards": 35,
+          "rushing_yards": 10,
+          "touchdowns": 0,
+          "fantasy_pts": 7.5
+        },
+        {
+          "season": 2025,
+          "week": 17,
+          "opponent": "SF",
+          "week_def_rank": 12,
+          "week_def_rank_of": 32,
+          "targets": 9,
+          "receptions": 8,
+          "receiving_yards": 138,
+          "rushing_yards": 0,
+          "touchdowns": 1,
+          "fantasy_pts": 27.8
+        },
+        {
+          "season": 2025,
+          "week": 15,
+          "opponent": "CLE",
+          "week_def_rank": 9,
+          "week_def_rank_of": 32,
+          "targets": 7,
+          "receptions": 6,
+          "receiving_yards": 84,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 14.4
+        },
+        {
+          "season": 2025,
+          "week": 14,
+          "opponent": "GB",
+          "week_def_rank": 19,
+          "week_def_rank_of": 28,
+          "targets": 6,
+          "receptions": 4,
+          "receiving_yards": 67,
+          "rushing_yards": 3,
+          "touchdowns": 0,
+          "fantasy_pts": 11.0
+        },
+        {
+          "season": 2025,
+          "week": 13,
+          "opponent": "PHI",
+          "week_def_rank": 22,
+          "week_def_rank_of": 32,
+          "targets": 6,
+          "receptions": 4,
+          "receiving_yards": 33,
+          "rushing_yards": 3,
+          "touchdowns": 0,
+          "fantasy_pts": 7.6
+        },
+        {
+          "season": 2025,
+          "week": 12,
+          "opponent": "PIT",
+          "week_def_rank": 5,
+          "week_def_rank_of": 28,
+          "targets": 5,
+          "receptions": 3,
+          "receiving_yards": 46,
+          "rushing_yards": 15,
+          "touchdowns": 0,
+          "fantasy_pts": 9.1
+        },
+        {
+          "season": 2025,
+          "week": 11,
+          "opponent": "MIN",
+          "week_def_rank": 27,
+          "week_def_rank_of": 30,
+          "targets": 5,
+          "receptions": 3,
+          "receiving_yards": 27,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 5.7
+        },
+        {
+          "season": 2025,
+          "week": 10,
+          "opponent": "NYG",
+          "week_def_rank": 11,
+          "week_def_rank_of": 28,
+          "targets": 3,
+          "receptions": 3,
+          "receiving_yards": 51,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 8.1
+        },
+        {
+          "season": 2025,
+          "week": 8,
+          "opponent": "BAL",
+          "week_def_rank": 7,
+          "week_def_rank_of": 26,
+          "targets": 1,
+          "receptions": 1,
+          "receiving_yards": -1,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 0.9
+        },
+        {
+          "season": 2025,
+          "week": 7,
+          "opponent": "NO",
+          "week_def_rank": 25,
+          "week_def_rank_of": 30,
+          "targets": 2,
+          "receptions": 1,
+          "receiving_yards": 22,
+          "rushing_yards": -1,
+          "touchdowns": 0,
+          "fantasy_pts": 3.1
+        },
+        {
+          "season": 2025,
+          "week": 6,
+          "opponent": "WAS",
+          "week_def_rank": 17,
+          "week_def_rank_of": 30,
+          "targets": 4,
+          "receptions": 4,
+          "receiving_yards": 51,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 9.1
+        },
+        {
+          "season": 2025,
+          "week": 4,
+          "opponent": "LV",
+          "week_def_rank": 8,
+          "week_def_rank_of": 32,
+          "targets": 2,
+          "receptions": 2,
+          "receiving_yards": -4,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 1.6
+        },
+        {
+          "season": 2025,
+          "week": 3,
+          "opponent": "DAL",
+          "week_def_rank": 2,
+          "week_def_rank_of": 32,
+          "targets": 3,
+          "receptions": 3,
+          "receiving_yards": 101,
+          "rushing_yards": 7,
+          "touchdowns": 1,
+          "fantasy_pts": 19.8
+        },
+        {
+          "season": 2025,
+          "week": 2,
+          "opponent": "DET",
+          "week_def_rank": 9,
+          "week_def_rank_of": 32,
+          "targets": 2,
+          "receptions": 1,
+          "receiving_yards": 5,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 1.5
+        },
+        {
+          "season": 2025,
+          "week": 1,
+          "opponent": "MIN",
+          "week_def_rank": 11,
+          "week_def_rank_of": 32,
+          "targets": 1,
+          "receptions": 1,
+          "receiving_yards": -3,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 0.7
+        }
+      ],
+      "has_market_data": true,
+      "market_based_pts": 1.86,
+      "anytime_td_prob": 0.31,
       "prop": {
         "rec_yards": {
           "line": null,
@@ -151108,6 +151108,134 @@
       "best_prop": null
     },
     {
+      "player_id": "00-0041314",
+      "player_name": "Tanner Arkin",
+      "position": "TE",
+      "team": "NE",
+      "opponent": "NYJ",
+      "target_week": 16,
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pdhondtfhvwdn5sojzw6",
+      "team_logo_url": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+      "games_played": 2,
+      "display_season": 2026,
+      "trailing_avg_pts": 2.44,
+      "trailing_games": 2,
+      "proj_fantasy_pts": 2.62,
+      "def_rank": 12,
+      "def_rank_of": 32,
+      "matchup_factor": 1.073,
+      "latest_snap_pct": 0.22,
+      "season_avg": {
+        "targets": 0.0,
+        "receptions": 0.0,
+        "rec_yards": 0.0,
+        "touchdowns": 0.0,
+        "fantasy_pts": 0.0
+      },
+      "percentiles": {
+        "targets": 5,
+        "receptions": 7,
+        "rec_yards": 7,
+        "touchdowns": 22,
+        "fantasy_pts": 7
+      },
+      "peers": {
+        "targets": 134,
+        "receptions": 134,
+        "rec_yards": 134,
+        "touchdowns": 134,
+        "fantasy_pts": 134
+      },
+      "snap_share_by_week": [
+        {
+          "season": 2026,
+          "week": 1,
+          "pct": 0.0
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "pct": 0.24
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "pct": 0.2
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "pct": 0.27
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "pct": 0.22
+        }
+      ],
+      "game_log": [
+        {
+          "season": 2026,
+          "week": 8,
+          "opponent": "MIA",
+          "week_def_rank": 20,
+          "week_def_rank_of": 28,
+          "targets": 0,
+          "receptions": 0,
+          "receiving_yards": 0,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 0.0
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "opponent": "LV",
+          "week_def_rank": 7,
+          "week_def_rank_of": 30,
+          "targets": 0,
+          "receptions": 0,
+          "receiving_yards": 0,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 0.0
+        }
+      ],
+      "has_market_data": false,
+      "market_based_pts": 0.0,
+      "anytime_td_prob": null,
+      "prop": {
+        "rec_yards": {
+          "line": null,
+          "over_price": null,
+          "under_price": null,
+          "devigged_over_prob": null,
+          "model_prob_over": null,
+          "edge": null,
+          "status": null
+        },
+        "receptions": {
+          "line": null,
+          "over_price": null,
+          "under_price": null,
+          "devigged_over_prob": null,
+          "model_prob_over": null,
+          "edge": null,
+          "status": null
+        },
+        "rush_yards": {
+          "line": null,
+          "over_price": null,
+          "under_price": null,
+          "devigged_over_prob": null,
+          "model_prob_over": null,
+          "edge": null,
+          "status": null
+        }
+      },
+      "best_prop": null
+    },
+    {
       "player_id": "00-0040126",
       "player_name": "Colston Loveland",
       "position": "TE",
@@ -151120,7 +151248,7 @@
       "display_season": 2026,
       "trailing_avg_pts": 8.56,
       "trailing_games": 11,
-      "proj_fantasy_pts": 2.64,
+      "proj_fantasy_pts": 2.62,
       "def_rank": 27,
       "def_rank_of": 32,
       "matchup_factor": 0.75,
@@ -151647,136 +151775,8 @@
         }
       ],
       "has_market_data": true,
-      "market_based_pts": 1.69,
-      "anytime_td_prob": 0.282,
-      "prop": {
-        "rec_yards": {
-          "line": null,
-          "over_price": null,
-          "under_price": null,
-          "devigged_over_prob": null,
-          "model_prob_over": null,
-          "edge": null,
-          "status": null
-        },
-        "receptions": {
-          "line": null,
-          "over_price": null,
-          "under_price": null,
-          "devigged_over_prob": null,
-          "model_prob_over": null,
-          "edge": null,
-          "status": null
-        },
-        "rush_yards": {
-          "line": null,
-          "over_price": null,
-          "under_price": null,
-          "devigged_over_prob": null,
-          "model_prob_over": null,
-          "edge": null,
-          "status": null
-        }
-      },
-      "best_prop": null
-    },
-    {
-      "player_id": "00-0041314",
-      "player_name": "Tanner Arkin",
-      "position": "TE",
-      "team": "NE",
-      "opponent": "NYJ",
-      "target_week": 16,
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pdhondtfhvwdn5sojzw6",
-      "team_logo_url": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
-      "games_played": 2,
-      "display_season": 2026,
-      "trailing_avg_pts": 2.44,
-      "trailing_games": 2,
-      "proj_fantasy_pts": 2.62,
-      "def_rank": 12,
-      "def_rank_of": 32,
-      "matchup_factor": 1.073,
-      "latest_snap_pct": 0.22,
-      "season_avg": {
-        "targets": 0.0,
-        "receptions": 0.0,
-        "rec_yards": 0.0,
-        "touchdowns": 0.0,
-        "fantasy_pts": 0.0
-      },
-      "percentiles": {
-        "targets": 5,
-        "receptions": 7,
-        "rec_yards": 7,
-        "touchdowns": 22,
-        "fantasy_pts": 7
-      },
-      "peers": {
-        "targets": 134,
-        "receptions": 134,
-        "rec_yards": 134,
-        "touchdowns": 134,
-        "fantasy_pts": 134
-      },
-      "snap_share_by_week": [
-        {
-          "season": 2026,
-          "week": 1,
-          "pct": 0.0
-        },
-        {
-          "season": 2026,
-          "week": 3,
-          "pct": 0.24
-        },
-        {
-          "season": 2026,
-          "week": 5,
-          "pct": 0.2
-        },
-        {
-          "season": 2026,
-          "week": 8,
-          "pct": 0.27
-        },
-        {
-          "season": 2026,
-          "week": 9,
-          "pct": 0.22
-        }
-      ],
-      "game_log": [
-        {
-          "season": 2026,
-          "week": 8,
-          "opponent": "MIA",
-          "week_def_rank": 20,
-          "week_def_rank_of": 28,
-          "targets": 0,
-          "receptions": 0,
-          "receiving_yards": 0,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 0.0
-        },
-        {
-          "season": 2026,
-          "week": 5,
-          "opponent": "LV",
-          "week_def_rank": 7,
-          "week_def_rank_of": 30,
-          "targets": 0,
-          "receptions": 0,
-          "receiving_yards": 0,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 0.0
-        }
-      ],
-      "has_market_data": false,
-      "market_based_pts": 0.0,
-      "anytime_td_prob": null,
+      "market_based_pts": 1.67,
+      "anytime_td_prob": 0.279,
       "prop": {
         "rec_yards": {
           "line": null,
@@ -163657,7 +163657,7 @@
       "display_season": 2026,
       "trailing_avg_pts": 5.52,
       "trailing_games": 9,
-      "proj_fantasy_pts": 2.22,
+      "proj_fantasy_pts": 2.23,
       "def_rank": 4,
       "def_rank_of": 32,
       "matchup_factor": 1.272,
@@ -164066,8 +164066,8 @@
         }
       ],
       "has_market_data": true,
-      "market_based_pts": 1.02,
-      "anytime_td_prob": 0.169,
+      "market_based_pts": 1.03,
+      "anytime_td_prob": 0.171,
       "prop": {
         "rec_yards": {
           "line": null,
@@ -187087,7 +187087,7 @@
       "display_season": 2026,
       "trailing_avg_pts": 2.13,
       "trailing_games": 11,
-      "proj_fantasy_pts": 1.26,
+      "proj_fantasy_pts": 1.27,
       "def_rank": 9,
       "def_rank_of": 32,
       "matchup_factor": 1.169,
@@ -187501,8 +187501,8 @@
         }
       ],
       "has_market_data": true,
-      "market_based_pts": 0.95,
-      "anytime_td_prob": 0.159,
+      "market_based_pts": 0.96,
+      "anytime_td_prob": 0.161,
       "prop": {
         "rec_yards": {
           "line": null,
@@ -195096,378 +195096,6 @@
       "best_prop": null
     },
     {
-      "player_id": "00-0038440",
-      "player_name": "Zavier Scott",
-      "position": "RB",
-      "team": "CHI",
-      "opponent": "GB",
-      "target_week": 16,
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/se27wbirqcd063qwghyb",
-      "team_logo_url": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-      "games_played": 4,
-      "display_season": 2026,
-      "trailing_avg_pts": 1.53,
-      "trailing_games": 4,
-      "proj_fantasy_pts": 1.02,
-      "def_rank": 10,
-      "def_rank_of": 32,
-      "matchup_factor": 1.168,
-      "latest_snap_pct": 0.0,
-      "season_avg": {
-        "targets": 0.0,
-        "receptions": 0.0,
-        "rec_yards": 0.0,
-        "touchdowns": 0.0,
-        "fantasy_pts": 0.0
-      },
-      "percentiles": {
-        "targets": 8,
-        "receptions": 9,
-        "rec_yards": 9,
-        "touchdowns": 24,
-        "fantasy_pts": 4
-      },
-      "peers": {
-        "targets": 155,
-        "receptions": 155,
-        "rec_yards": 155,
-        "touchdowns": 155,
-        "fantasy_pts": 155
-      },
-      "snap_share_by_week": [
-        {
-          "season": 2025,
-          "week": 2,
-          "pct": 0.0
-        },
-        {
-          "season": 2025,
-          "week": 3,
-          "pct": 0.28
-        },
-        {
-          "season": 2025,
-          "week": 4,
-          "pct": 0.38
-        },
-        {
-          "season": 2025,
-          "week": 5,
-          "pct": 0.22
-        },
-        {
-          "season": 2025,
-          "week": 7,
-          "pct": 0.13
-        },
-        {
-          "season": 2025,
-          "week": 8,
-          "pct": 0.12
-        },
-        {
-          "season": 2025,
-          "week": 9,
-          "pct": 0.0
-        },
-        {
-          "season": 2025,
-          "week": 10,
-          "pct": 0.0
-        },
-        {
-          "season": 2025,
-          "week": 11,
-          "pct": 0.0
-        },
-        {
-          "season": 2025,
-          "week": 12,
-          "pct": 0.0
-        },
-        {
-          "season": 2025,
-          "week": 13,
-          "pct": 0.19
-        },
-        {
-          "season": 2025,
-          "week": 14,
-          "pct": 0.09
-        },
-        {
-          "season": 2025,
-          "week": 15,
-          "pct": 0.0
-        },
-        {
-          "season": 2025,
-          "week": 16,
-          "pct": 0.13
-        },
-        {
-          "season": 2025,
-          "week": 17,
-          "pct": 0.0
-        },
-        {
-          "season": 2025,
-          "week": 18,
-          "pct": 0.09
-        },
-        {
-          "season": 2026,
-          "week": 5,
-          "pct": 0.0
-        },
-        {
-          "season": 2026,
-          "week": 6,
-          "pct": 0.0
-        },
-        {
-          "season": 2026,
-          "week": 7,
-          "pct": 0.0
-        },
-        {
-          "season": 2026,
-          "week": 8,
-          "pct": 0.0
-        }
-      ],
-      "game_log": [
-        {
-          "season": 2026,
-          "week": 8,
-          "opponent": "SEA",
-          "week_def_rank": 7,
-          "week_def_rank_of": 28,
-          "targets": 0,
-          "receptions": 0,
-          "receiving_yards": 0,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 0.0
-        },
-        {
-          "season": 2026,
-          "week": 7,
-          "opponent": "NE",
-          "week_def_rank": 19,
-          "week_def_rank_of": 28,
-          "targets": 0,
-          "receptions": 0,
-          "receiving_yards": 0,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 0.0
-        },
-        {
-          "season": 2026,
-          "week": 6,
-          "opponent": "ATL",
-          "week_def_rank": 1,
-          "week_def_rank_of": 28,
-          "targets": 0,
-          "receptions": 0,
-          "receiving_yards": 0,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 0.0
-        },
-        {
-          "season": 2026,
-          "week": 5,
-          "opponent": "GB",
-          "week_def_rank": 8,
-          "week_def_rank_of": 30,
-          "targets": 0,
-          "receptions": 0,
-          "receiving_yards": 0,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 0.0
-        },
-        {
-          "season": 2025,
-          "week": 18,
-          "opponent": "GB",
-          "week_def_rank": 13,
-          "week_def_rank_of": 32,
-          "targets": 1,
-          "receptions": 1,
-          "receiving_yards": 8,
-          "rushing_yards": 9,
-          "touchdowns": 0,
-          "fantasy_pts": 2.7
-        },
-        {
-          "season": 2025,
-          "week": 17,
-          "opponent": "DET",
-          "week_def_rank": 18,
-          "week_def_rank_of": 32,
-          "targets": 0,
-          "receptions": 0,
-          "receiving_yards": 0,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 0.0
-        },
-        {
-          "season": 2025,
-          "week": 16,
-          "opponent": "NYG",
-          "week_def_rank": 25,
-          "week_def_rank_of": 32,
-          "targets": 1,
-          "receptions": 1,
-          "receiving_yards": 8,
-          "rushing_yards": 4,
-          "touchdowns": 0,
-          "fantasy_pts": 2.2
-        },
-        {
-          "season": 2025,
-          "week": 14,
-          "opponent": "WAS",
-          "week_def_rank": 14,
-          "week_def_rank_of": 28,
-          "targets": 1,
-          "receptions": 1,
-          "receiving_yards": 5,
-          "rushing_yards": 15,
-          "touchdowns": 0,
-          "fantasy_pts": 3.0
-        },
-        {
-          "season": 2025,
-          "week": 13,
-          "opponent": "SEA",
-          "week_def_rank": 29,
-          "week_def_rank_of": 32,
-          "targets": 1,
-          "receptions": 1,
-          "receiving_yards": 4,
-          "rushing_yards": 17,
-          "touchdowns": 0,
-          "fantasy_pts": 3.1
-        },
-        {
-          "season": 2025,
-          "week": 9,
-          "opponent": "DET",
-          "week_def_rank": 19,
-          "week_def_rank_of": 28,
-          "targets": 0,
-          "receptions": 0,
-          "receiving_yards": 0,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 0.0
-        },
-        {
-          "season": 2025,
-          "week": 8,
-          "opponent": "LAC",
-          "week_def_rank": 24,
-          "week_def_rank_of": 26,
-          "targets": 2,
-          "receptions": 2,
-          "receiving_yards": 8,
-          "rushing_yards": 16,
-          "touchdowns": 0,
-          "fantasy_pts": 4.4
-        },
-        {
-          "season": 2025,
-          "week": 7,
-          "opponent": "PHI",
-          "week_def_rank": 23,
-          "week_def_rank_of": 30,
-          "targets": 1,
-          "receptions": 1,
-          "receiving_yards": 2,
-          "rushing_yards": 4,
-          "touchdowns": 0,
-          "fantasy_pts": 1.6
-        },
-        {
-          "season": 2025,
-          "week": 5,
-          "opponent": "CLE",
-          "week_def_rank": 26,
-          "week_def_rank_of": 28,
-          "targets": 0,
-          "receptions": 0,
-          "receiving_yards": 0,
-          "rushing_yards": 18,
-          "touchdowns": 0,
-          "fantasy_pts": -0.2
-        },
-        {
-          "season": 2025,
-          "week": 4,
-          "opponent": "PIT",
-          "week_def_rank": 11,
-          "week_def_rank_of": 32,
-          "targets": 8,
-          "receptions": 6,
-          "receiving_yards": 43,
-          "rushing_yards": 1,
-          "touchdowns": 1,
-          "fantasy_pts": 16.4
-        },
-        {
-          "season": 2025,
-          "week": 3,
-          "opponent": "CIN",
-          "week_def_rank": 3,
-          "week_def_rank_of": 32,
-          "targets": 1,
-          "receptions": 1,
-          "receiving_yards": 20,
-          "rushing_yards": 30,
-          "touchdowns": 0,
-          "fantasy_pts": 6.0
-        }
-      ],
-      "has_market_data": true,
-      "market_based_pts": 0.83,
-      "anytime_td_prob": 0.138,
-      "prop": {
-        "rec_yards": {
-          "line": null,
-          "over_price": null,
-          "under_price": null,
-          "devigged_over_prob": null,
-          "model_prob_over": null,
-          "edge": null,
-          "status": null
-        },
-        "receptions": {
-          "line": null,
-          "over_price": null,
-          "under_price": null,
-          "devigged_over_prob": null,
-          "model_prob_over": null,
-          "edge": null,
-          "status": null
-        },
-        "rush_yards": {
-          "line": null,
-          "over_price": null,
-          "under_price": null,
-          "devigged_over_prob": null,
-          "model_prob_over": null,
-          "edge": null,
-          "status": null
-        }
-      },
-      "best_prop": null
-    },
-    {
       "player_id": "00-0040238",
       "player_name": "LeQuint Allen Jr.",
       "position": "RB",
@@ -195863,6 +195491,378 @@
       "has_market_data": true,
       "market_based_pts": 0.87,
       "anytime_td_prob": 0.144,
+      "prop": {
+        "rec_yards": {
+          "line": null,
+          "over_price": null,
+          "under_price": null,
+          "devigged_over_prob": null,
+          "model_prob_over": null,
+          "edge": null,
+          "status": null
+        },
+        "receptions": {
+          "line": null,
+          "over_price": null,
+          "under_price": null,
+          "devigged_over_prob": null,
+          "model_prob_over": null,
+          "edge": null,
+          "status": null
+        },
+        "rush_yards": {
+          "line": null,
+          "over_price": null,
+          "under_price": null,
+          "devigged_over_prob": null,
+          "model_prob_over": null,
+          "edge": null,
+          "status": null
+        }
+      },
+      "best_prop": null
+    },
+    {
+      "player_id": "00-0038440",
+      "player_name": "Zavier Scott",
+      "position": "RB",
+      "team": "CHI",
+      "opponent": "GB",
+      "target_week": 16,
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/se27wbirqcd063qwghyb",
+      "team_logo_url": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+      "games_played": 4,
+      "display_season": 2026,
+      "trailing_avg_pts": 1.53,
+      "trailing_games": 4,
+      "proj_fantasy_pts": 1.01,
+      "def_rank": 10,
+      "def_rank_of": 32,
+      "matchup_factor": 1.168,
+      "latest_snap_pct": 0.0,
+      "season_avg": {
+        "targets": 0.0,
+        "receptions": 0.0,
+        "rec_yards": 0.0,
+        "touchdowns": 0.0,
+        "fantasy_pts": 0.0
+      },
+      "percentiles": {
+        "targets": 8,
+        "receptions": 9,
+        "rec_yards": 9,
+        "touchdowns": 24,
+        "fantasy_pts": 4
+      },
+      "peers": {
+        "targets": 155,
+        "receptions": 155,
+        "rec_yards": 155,
+        "touchdowns": 155,
+        "fantasy_pts": 155
+      },
+      "snap_share_by_week": [
+        {
+          "season": 2025,
+          "week": 2,
+          "pct": 0.0
+        },
+        {
+          "season": 2025,
+          "week": 3,
+          "pct": 0.28
+        },
+        {
+          "season": 2025,
+          "week": 4,
+          "pct": 0.38
+        },
+        {
+          "season": 2025,
+          "week": 5,
+          "pct": 0.22
+        },
+        {
+          "season": 2025,
+          "week": 7,
+          "pct": 0.13
+        },
+        {
+          "season": 2025,
+          "week": 8,
+          "pct": 0.12
+        },
+        {
+          "season": 2025,
+          "week": 9,
+          "pct": 0.0
+        },
+        {
+          "season": 2025,
+          "week": 10,
+          "pct": 0.0
+        },
+        {
+          "season": 2025,
+          "week": 11,
+          "pct": 0.0
+        },
+        {
+          "season": 2025,
+          "week": 12,
+          "pct": 0.0
+        },
+        {
+          "season": 2025,
+          "week": 13,
+          "pct": 0.19
+        },
+        {
+          "season": 2025,
+          "week": 14,
+          "pct": 0.09
+        },
+        {
+          "season": 2025,
+          "week": 15,
+          "pct": 0.0
+        },
+        {
+          "season": 2025,
+          "week": 16,
+          "pct": 0.13
+        },
+        {
+          "season": 2025,
+          "week": 17,
+          "pct": 0.0
+        },
+        {
+          "season": 2025,
+          "week": 18,
+          "pct": 0.09
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "pct": 0.0
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "pct": 0.0
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "pct": 0.0
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "pct": 0.0
+        }
+      ],
+      "game_log": [
+        {
+          "season": 2026,
+          "week": 8,
+          "opponent": "SEA",
+          "week_def_rank": 7,
+          "week_def_rank_of": 28,
+          "targets": 0,
+          "receptions": 0,
+          "receiving_yards": 0,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 0.0
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "opponent": "NE",
+          "week_def_rank": 19,
+          "week_def_rank_of": 28,
+          "targets": 0,
+          "receptions": 0,
+          "receiving_yards": 0,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 0.0
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "opponent": "ATL",
+          "week_def_rank": 1,
+          "week_def_rank_of": 28,
+          "targets": 0,
+          "receptions": 0,
+          "receiving_yards": 0,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 0.0
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "opponent": "GB",
+          "week_def_rank": 8,
+          "week_def_rank_of": 30,
+          "targets": 0,
+          "receptions": 0,
+          "receiving_yards": 0,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 0.0
+        },
+        {
+          "season": 2025,
+          "week": 18,
+          "opponent": "GB",
+          "week_def_rank": 13,
+          "week_def_rank_of": 32,
+          "targets": 1,
+          "receptions": 1,
+          "receiving_yards": 8,
+          "rushing_yards": 9,
+          "touchdowns": 0,
+          "fantasy_pts": 2.7
+        },
+        {
+          "season": 2025,
+          "week": 17,
+          "opponent": "DET",
+          "week_def_rank": 18,
+          "week_def_rank_of": 32,
+          "targets": 0,
+          "receptions": 0,
+          "receiving_yards": 0,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 0.0
+        },
+        {
+          "season": 2025,
+          "week": 16,
+          "opponent": "NYG",
+          "week_def_rank": 25,
+          "week_def_rank_of": 32,
+          "targets": 1,
+          "receptions": 1,
+          "receiving_yards": 8,
+          "rushing_yards": 4,
+          "touchdowns": 0,
+          "fantasy_pts": 2.2
+        },
+        {
+          "season": 2025,
+          "week": 14,
+          "opponent": "WAS",
+          "week_def_rank": 14,
+          "week_def_rank_of": 28,
+          "targets": 1,
+          "receptions": 1,
+          "receiving_yards": 5,
+          "rushing_yards": 15,
+          "touchdowns": 0,
+          "fantasy_pts": 3.0
+        },
+        {
+          "season": 2025,
+          "week": 13,
+          "opponent": "SEA",
+          "week_def_rank": 29,
+          "week_def_rank_of": 32,
+          "targets": 1,
+          "receptions": 1,
+          "receiving_yards": 4,
+          "rushing_yards": 17,
+          "touchdowns": 0,
+          "fantasy_pts": 3.1
+        },
+        {
+          "season": 2025,
+          "week": 9,
+          "opponent": "DET",
+          "week_def_rank": 19,
+          "week_def_rank_of": 28,
+          "targets": 0,
+          "receptions": 0,
+          "receiving_yards": 0,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 0.0
+        },
+        {
+          "season": 2025,
+          "week": 8,
+          "opponent": "LAC",
+          "week_def_rank": 24,
+          "week_def_rank_of": 26,
+          "targets": 2,
+          "receptions": 2,
+          "receiving_yards": 8,
+          "rushing_yards": 16,
+          "touchdowns": 0,
+          "fantasy_pts": 4.4
+        },
+        {
+          "season": 2025,
+          "week": 7,
+          "opponent": "PHI",
+          "week_def_rank": 23,
+          "week_def_rank_of": 30,
+          "targets": 1,
+          "receptions": 1,
+          "receiving_yards": 2,
+          "rushing_yards": 4,
+          "touchdowns": 0,
+          "fantasy_pts": 1.6
+        },
+        {
+          "season": 2025,
+          "week": 5,
+          "opponent": "CLE",
+          "week_def_rank": 26,
+          "week_def_rank_of": 28,
+          "targets": 0,
+          "receptions": 0,
+          "receiving_yards": 0,
+          "rushing_yards": 18,
+          "touchdowns": 0,
+          "fantasy_pts": -0.2
+        },
+        {
+          "season": 2025,
+          "week": 4,
+          "opponent": "PIT",
+          "week_def_rank": 11,
+          "week_def_rank_of": 32,
+          "targets": 8,
+          "receptions": 6,
+          "receiving_yards": 43,
+          "rushing_yards": 1,
+          "touchdowns": 1,
+          "fantasy_pts": 16.4
+        },
+        {
+          "season": 2025,
+          "week": 3,
+          "opponent": "CIN",
+          "week_def_rank": 3,
+          "week_def_rank_of": 32,
+          "targets": 1,
+          "receptions": 1,
+          "receiving_yards": 20,
+          "rushing_yards": 30,
+          "touchdowns": 0,
+          "fantasy_pts": 6.0
+        }
+      ],
+      "has_market_data": true,
+      "market_based_pts": 0.82,
+      "anytime_td_prob": 0.136,
       "prop": {
         "rec_yards": {
           "line": null,
@@ -197326,393 +197326,6 @@
       "best_prop": null
     },
     {
-      "player_id": "00-0040277",
-      "player_name": "Jahdae Walker",
-      "position": "WR",
-      "team": "CHI",
-      "opponent": "GB",
-      "target_week": 16,
-      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fwpj1g5yuigrhbch7szt",
-      "team_logo_url": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-      "games_played": 9,
-      "display_season": 2026,
-      "trailing_avg_pts": 2.03,
-      "trailing_games": 9,
-      "proj_fantasy_pts": 0.98,
-      "def_rank": 25,
-      "def_rank_of": 32,
-      "matchup_factor": 0.826,
-      "latest_snap_pct": 0.17,
-      "season_avg": {
-        "targets": 0.44,
-        "receptions": 0.22,
-        "rec_yards": 4.44,
-        "touchdowns": 0.11,
-        "fantasy_pts": 1.33
-      },
-      "percentiles": {
-        "targets": 14,
-        "receptions": 17,
-        "rec_yards": 22,
-        "touchdowns": 53,
-        "fantasy_pts": 25
-      },
-      "peers": {
-        "targets": 243,
-        "receptions": 243,
-        "rec_yards": 243,
-        "touchdowns": 243,
-        "fantasy_pts": 243
-      },
-      "snap_share_by_week": [
-        {
-          "season": 2025,
-          "week": 1,
-          "pct": 0.0
-        },
-        {
-          "season": 2025,
-          "week": 3,
-          "pct": 0.0
-        },
-        {
-          "season": 2025,
-          "week": 4,
-          "pct": 0.01
-        },
-        {
-          "season": 2025,
-          "week": 8,
-          "pct": 0.03
-        },
-        {
-          "season": 2025,
-          "week": 9,
-          "pct": 0.04
-        },
-        {
-          "season": 2025,
-          "week": 14,
-          "pct": 0.03
-        },
-        {
-          "season": 2025,
-          "week": 16,
-          "pct": 0.27
-        },
-        {
-          "season": 2025,
-          "week": 17,
-          "pct": 0.62
-        },
-        {
-          "season": 2025,
-          "week": 18,
-          "pct": 0.36
-        },
-        {
-          "season": 2026,
-          "week": 1,
-          "pct": 0.45
-        },
-        {
-          "season": 2026,
-          "week": 2,
-          "pct": 0.09
-        },
-        {
-          "season": 2026,
-          "week": 3,
-          "pct": 0.06
-        },
-        {
-          "season": 2026,
-          "week": 4,
-          "pct": 0.02
-        },
-        {
-          "season": 2026,
-          "week": 5,
-          "pct": 0.09
-        },
-        {
-          "season": 2026,
-          "week": 6,
-          "pct": 0.13
-        },
-        {
-          "season": 2026,
-          "week": 7,
-          "pct": 0.04
-        },
-        {
-          "season": 2026,
-          "week": 8,
-          "pct": 0.07
-        },
-        {
-          "season": 2026,
-          "week": 9,
-          "pct": 0.21
-        },
-        {
-          "season": 2026,
-          "week": 11,
-          "pct": 0.08
-        },
-        {
-          "season": 2026,
-          "week": 12,
-          "pct": 0.11
-        },
-        {
-          "season": 2026,
-          "week": 13,
-          "pct": 0.09
-        },
-        {
-          "season": 2026,
-          "week": 14,
-          "pct": 0.13
-        },
-        {
-          "season": 2026,
-          "week": 15,
-          "pct": 0.17
-        }
-      ],
-      "game_log": [
-        {
-          "season": 2026,
-          "week": 15,
-          "opponent": "BUF",
-          "week_def_rank": 5,
-          "week_def_rank_of": 32,
-          "targets": 1,
-          "receptions": 1,
-          "receiving_yards": 39,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 4.9
-        },
-        {
-          "season": 2026,
-          "week": 12,
-          "opponent": "DET",
-          "week_def_rank": 9,
-          "week_def_rank_of": 32,
-          "targets": 1,
-          "receptions": 0,
-          "receiving_yards": 0,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 0.0
-        },
-        {
-          "season": 2026,
-          "week": 11,
-          "opponent": "NO",
-          "week_def_rank": 21,
-          "week_def_rank_of": 26,
-          "targets": 0,
-          "receptions": 0,
-          "receiving_yards": 0,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 0.0
-        },
-        {
-          "season": 2026,
-          "week": 9,
-          "opponent": "TB",
-          "week_def_rank": 4,
-          "week_def_rank_of": 30,
-          "targets": 0,
-          "receptions": 0,
-          "receiving_yards": 0,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 0.0
-        },
-        {
-          "season": 2026,
-          "week": 8,
-          "opponent": "SEA",
-          "week_def_rank": 6,
-          "week_def_rank_of": 28,
-          "targets": 0,
-          "receptions": 0,
-          "receiving_yards": 0,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 0.0
-        },
-        {
-          "season": 2026,
-          "week": 7,
-          "opponent": "NE",
-          "week_def_rank": 8,
-          "week_def_rank_of": 28,
-          "targets": 0,
-          "receptions": 0,
-          "receiving_yards": 0,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 0.0
-        },
-        {
-          "season": 2026,
-          "week": 6,
-          "opponent": "ATL",
-          "week_def_rank": 13,
-          "week_def_rank_of": 28,
-          "targets": 0,
-          "receptions": 0,
-          "receiving_yards": 0,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 0.0
-        },
-        {
-          "season": 2026,
-          "week": 5,
-          "opponent": "GB",
-          "week_def_rank": 25,
-          "week_def_rank_of": 30,
-          "targets": 1,
-          "receptions": 0,
-          "receiving_yards": 0,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 0.0
-        },
-        {
-          "season": 2026,
-          "week": 1,
-          "opponent": "CAR",
-          "week_def_rank": 7,
-          "week_def_rank_of": 32,
-          "targets": 1,
-          "receptions": 1,
-          "receiving_yards": 1,
-          "rushing_yards": 0,
-          "touchdowns": 1,
-          "fantasy_pts": 7.1
-        },
-        {
-          "season": 2025,
-          "week": 18,
-          "opponent": "DET",
-          "week_def_rank": 19,
-          "week_def_rank_of": 32,
-          "targets": 3,
-          "receptions": 2,
-          "receiving_yards": 36,
-          "rushing_yards": 0,
-          "touchdowns": 1,
-          "fantasy_pts": 11.6
-        },
-        {
-          "season": 2025,
-          "week": 17,
-          "opponent": "SF",
-          "week_def_rank": 12,
-          "week_def_rank_of": 32,
-          "targets": 4,
-          "receptions": 2,
-          "receiving_yards": 30,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 5.0
-        },
-        {
-          "season": 2025,
-          "week": 16,
-          "opponent": "GB",
-          "week_def_rank": 13,
-          "week_def_rank_of": 32,
-          "targets": 3,
-          "receptions": 2,
-          "receiving_yards": 21,
-          "rushing_yards": 0,
-          "touchdowns": 1,
-          "fantasy_pts": 10.1
-        },
-        {
-          "season": 2025,
-          "week": 9,
-          "opponent": "CIN",
-          "week_def_rank": 7,
-          "week_def_rank_of": 28,
-          "targets": 0,
-          "receptions": 0,
-          "receiving_yards": 0,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 0.0
-        },
-        {
-          "season": 2025,
-          "week": 8,
-          "opponent": "BAL",
-          "week_def_rank": 7,
-          "week_def_rank_of": 26,
-          "targets": 0,
-          "receptions": 0,
-          "receiving_yards": 0,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 0.0
-        },
-        {
-          "season": 2025,
-          "week": 4,
-          "opponent": "LV",
-          "week_def_rank": 8,
-          "week_def_rank_of": 32,
-          "targets": 0,
-          "receptions": 0,
-          "receiving_yards": 0,
-          "rushing_yards": 0,
-          "touchdowns": 0,
-          "fantasy_pts": 0.0
-        }
-      ],
-      "has_market_data": true,
-      "market_based_pts": 0.81,
-      "anytime_td_prob": 0.135,
-      "prop": {
-        "rec_yards": {
-          "line": null,
-          "over_price": null,
-          "under_price": null,
-          "devigged_over_prob": null,
-          "model_prob_over": null,
-          "edge": null,
-          "status": null
-        },
-        "receptions": {
-          "line": null,
-          "over_price": null,
-          "under_price": null,
-          "devigged_over_prob": null,
-          "model_prob_over": null,
-          "edge": null,
-          "status": null
-        },
-        "rush_yards": {
-          "line": null,
-          "over_price": null,
-          "under_price": null,
-          "devigged_over_prob": null,
-          "model_prob_over": null,
-          "edge": null,
-          "status": null
-        }
-      },
-      "best_prop": null
-    },
-    {
       "player_id": "00-0040363",
       "player_name": "Keleki Latu",
       "position": "TE",
@@ -198423,6 +198036,393 @@
       "has_market_data": true,
       "market_based_pts": 0.72,
       "anytime_td_prob": 0.121,
+      "prop": {
+        "rec_yards": {
+          "line": null,
+          "over_price": null,
+          "under_price": null,
+          "devigged_over_prob": null,
+          "model_prob_over": null,
+          "edge": null,
+          "status": null
+        },
+        "receptions": {
+          "line": null,
+          "over_price": null,
+          "under_price": null,
+          "devigged_over_prob": null,
+          "model_prob_over": null,
+          "edge": null,
+          "status": null
+        },
+        "rush_yards": {
+          "line": null,
+          "over_price": null,
+          "under_price": null,
+          "devigged_over_prob": null,
+          "model_prob_over": null,
+          "edge": null,
+          "status": null
+        }
+      },
+      "best_prop": null
+    },
+    {
+      "player_id": "00-0040277",
+      "player_name": "Jahdae Walker",
+      "position": "WR",
+      "team": "CHI",
+      "opponent": "GB",
+      "target_week": 16,
+      "headshot_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fwpj1g5yuigrhbch7szt",
+      "team_logo_url": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+      "games_played": 9,
+      "display_season": 2026,
+      "trailing_avg_pts": 2.03,
+      "trailing_games": 9,
+      "proj_fantasy_pts": 0.97,
+      "def_rank": 25,
+      "def_rank_of": 32,
+      "matchup_factor": 0.826,
+      "latest_snap_pct": 0.17,
+      "season_avg": {
+        "targets": 0.44,
+        "receptions": 0.22,
+        "rec_yards": 4.44,
+        "touchdowns": 0.11,
+        "fantasy_pts": 1.33
+      },
+      "percentiles": {
+        "targets": 14,
+        "receptions": 17,
+        "rec_yards": 22,
+        "touchdowns": 53,
+        "fantasy_pts": 25
+      },
+      "peers": {
+        "targets": 243,
+        "receptions": 243,
+        "rec_yards": 243,
+        "touchdowns": 243,
+        "fantasy_pts": 243
+      },
+      "snap_share_by_week": [
+        {
+          "season": 2025,
+          "week": 1,
+          "pct": 0.0
+        },
+        {
+          "season": 2025,
+          "week": 3,
+          "pct": 0.0
+        },
+        {
+          "season": 2025,
+          "week": 4,
+          "pct": 0.01
+        },
+        {
+          "season": 2025,
+          "week": 8,
+          "pct": 0.03
+        },
+        {
+          "season": 2025,
+          "week": 9,
+          "pct": 0.04
+        },
+        {
+          "season": 2025,
+          "week": 14,
+          "pct": 0.03
+        },
+        {
+          "season": 2025,
+          "week": 16,
+          "pct": 0.27
+        },
+        {
+          "season": 2025,
+          "week": 17,
+          "pct": 0.62
+        },
+        {
+          "season": 2025,
+          "week": 18,
+          "pct": 0.36
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "pct": 0.45
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "pct": 0.09
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "pct": 0.06
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "pct": 0.02
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "pct": 0.09
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "pct": 0.13
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "pct": 0.04
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "pct": 0.07
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "pct": 0.21
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "pct": 0.08
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "pct": 0.11
+        },
+        {
+          "season": 2026,
+          "week": 13,
+          "pct": 0.09
+        },
+        {
+          "season": 2026,
+          "week": 14,
+          "pct": 0.13
+        },
+        {
+          "season": 2026,
+          "week": 15,
+          "pct": 0.17
+        }
+      ],
+      "game_log": [
+        {
+          "season": 2026,
+          "week": 15,
+          "opponent": "BUF",
+          "week_def_rank": 5,
+          "week_def_rank_of": 32,
+          "targets": 1,
+          "receptions": 1,
+          "receiving_yards": 39,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 4.9
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "opponent": "DET",
+          "week_def_rank": 9,
+          "week_def_rank_of": 32,
+          "targets": 1,
+          "receptions": 0,
+          "receiving_yards": 0,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 0.0
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "opponent": "NO",
+          "week_def_rank": 21,
+          "week_def_rank_of": 26,
+          "targets": 0,
+          "receptions": 0,
+          "receiving_yards": 0,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 0.0
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "opponent": "TB",
+          "week_def_rank": 4,
+          "week_def_rank_of": 30,
+          "targets": 0,
+          "receptions": 0,
+          "receiving_yards": 0,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 0.0
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "opponent": "SEA",
+          "week_def_rank": 6,
+          "week_def_rank_of": 28,
+          "targets": 0,
+          "receptions": 0,
+          "receiving_yards": 0,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 0.0
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "opponent": "NE",
+          "week_def_rank": 8,
+          "week_def_rank_of": 28,
+          "targets": 0,
+          "receptions": 0,
+          "receiving_yards": 0,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 0.0
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "opponent": "ATL",
+          "week_def_rank": 13,
+          "week_def_rank_of": 28,
+          "targets": 0,
+          "receptions": 0,
+          "receiving_yards": 0,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 0.0
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "opponent": "GB",
+          "week_def_rank": 25,
+          "week_def_rank_of": 30,
+          "targets": 1,
+          "receptions": 0,
+          "receiving_yards": 0,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 0.0
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "opponent": "CAR",
+          "week_def_rank": 7,
+          "week_def_rank_of": 32,
+          "targets": 1,
+          "receptions": 1,
+          "receiving_yards": 1,
+          "rushing_yards": 0,
+          "touchdowns": 1,
+          "fantasy_pts": 7.1
+        },
+        {
+          "season": 2025,
+          "week": 18,
+          "opponent": "DET",
+          "week_def_rank": 19,
+          "week_def_rank_of": 32,
+          "targets": 3,
+          "receptions": 2,
+          "receiving_yards": 36,
+          "rushing_yards": 0,
+          "touchdowns": 1,
+          "fantasy_pts": 11.6
+        },
+        {
+          "season": 2025,
+          "week": 17,
+          "opponent": "SF",
+          "week_def_rank": 12,
+          "week_def_rank_of": 32,
+          "targets": 4,
+          "receptions": 2,
+          "receiving_yards": 30,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 5.0
+        },
+        {
+          "season": 2025,
+          "week": 16,
+          "opponent": "GB",
+          "week_def_rank": 13,
+          "week_def_rank_of": 32,
+          "targets": 3,
+          "receptions": 2,
+          "receiving_yards": 21,
+          "rushing_yards": 0,
+          "touchdowns": 1,
+          "fantasy_pts": 10.1
+        },
+        {
+          "season": 2025,
+          "week": 9,
+          "opponent": "CIN",
+          "week_def_rank": 7,
+          "week_def_rank_of": 28,
+          "targets": 0,
+          "receptions": 0,
+          "receiving_yards": 0,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 0.0
+        },
+        {
+          "season": 2025,
+          "week": 8,
+          "opponent": "BAL",
+          "week_def_rank": 7,
+          "week_def_rank_of": 26,
+          "targets": 0,
+          "receptions": 0,
+          "receiving_yards": 0,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 0.0
+        },
+        {
+          "season": 2025,
+          "week": 4,
+          "opponent": "LV",
+          "week_def_rank": 8,
+          "week_def_rank_of": 32,
+          "targets": 0,
+          "receptions": 0,
+          "receiving_yards": 0,
+          "rushing_yards": 0,
+          "touchdowns": 0,
+          "fantasy_pts": 0.0
+        }
+      ],
+      "has_market_data": true,
+      "market_based_pts": 0.8,
+      "anytime_td_prob": 0.133,
       "prop": {
         "rec_yards": {
           "line": null,

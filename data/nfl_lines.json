@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:18:21.982243+00:00",
+  "generated_at": "2026-12-24T23:17:26.187482+00:00",
   "season": 2026,
   "week": 16,
   "model_notes": {
@@ -18,10 +18,10 @@
       "market_source": "schedule_fallback",
       "games_used": 224,
       "model": {
-        "pred_home_margin": -5.35,
-        "pred_total": 35.89,
-        "home_win_prob": 0.3404,
-        "home_fair_moneyline": 193.8
+        "pred_home_margin": -5.36,
+        "pred_total": 35.96,
+        "home_win_prob": 0.3401,
+        "home_fair_moneyline": 194.0
       },
       "market": {
         "spread_line": -6.5,
@@ -32,15 +32,15 @@
         "home_implied_prob": 0.2915
       },
       "edges": {
-        "spread_edge": 1.15,
-        "total_edge": 0.39,
-        "moneyline_edge": 0.0488,
-        "home_moneyline_ev": 0.1676
+        "spread_edge": 1.14,
+        "total_edge": 0.46,
+        "moneyline_edge": 0.0485,
+        "home_moneyline_ev": 0.1665
       },
       "projector": {
         "proj_home_score": 15.3,
-        "proj_away_score": 20.6,
-        "cover_prob": 0.5351,
+        "proj_away_score": 20.7,
+        "cover_prob": 0.5348,
         "margin_resid_std": 13.01,
         "distribution": [
           {
@@ -65,55 +65,55 @@
           },
           {
             "bin_start": -45,
-            "prob": 0.00127
+            "prob": 0.00128
           },
           {
             "bin_start": -42,
-            "prob": 0.00243
+            "prob": 0.00244
           },
           {
             "bin_start": -39,
-            "prob": 0.0044
+            "prob": 0.00441
           },
           {
             "bin_start": -36,
-            "prob": 0.00755
+            "prob": 0.00757
           },
           {
             "bin_start": -33,
-            "prob": 0.0123
+            "prob": 0.01232
           },
           {
             "bin_start": -30,
-            "prob": 0.019
+            "prob": 0.01902
           },
           {
             "bin_start": -27,
-            "prob": 0.02783
+            "prob": 0.02786
           },
           {
             "bin_start": -24,
-            "prob": 0.03867
+            "prob": 0.03871
           },
           {
             "bin_start": -21,
-            "prob": 0.05096
+            "prob": 0.051
           },
           {
             "bin_start": -18,
-            "prob": 0.06369
+            "prob": 0.06373
           },
           {
             "bin_start": -15,
-            "prob": 0.0755
+            "prob": 0.07554
           },
           {
             "bin_start": -12,
-            "prob": 0.0849
+            "prob": 0.08492
           },
           {
             "bin_start": -9,
-            "prob": 0.09054
+            "prob": 0.09055
           },
           {
             "bin_start": -6,
@@ -121,47 +121,47 @@
           },
           {
             "bin_start": -3,
-            "prob": 0.08785
+            "prob": 0.08783
           },
           {
             "bin_start": 0,
-            "prob": 0.07994
+            "prob": 0.0799
           },
           {
             "bin_start": 3,
-            "prob": 0.06898
+            "prob": 0.06894
           },
           {
             "bin_start": 6,
-            "prob": 0.05647
+            "prob": 0.05642
           },
           {
             "bin_start": 9,
-            "prob": 0.04384
+            "prob": 0.04379
           },
           {
             "bin_start": 12,
-            "prob": 0.03228
+            "prob": 0.03224
           },
           {
             "bin_start": 15,
-            "prob": 0.02254
+            "prob": 0.02251
           },
           {
             "bin_start": 18,
-            "prob": 0.01493
+            "prob": 0.01491
           },
           {
             "bin_start": 21,
-            "prob": 0.00938
+            "prob": 0.00936
           },
           {
             "bin_start": 24,
-            "prob": 0.00559
+            "prob": 0.00558
           },
           {
             "bin_start": 27,
-            "prob": 0.00316
+            "prob": 0.00315
           },
           {
             "bin_start": 30,
@@ -173,7 +173,7 @@
           },
           {
             "bin_start": 36,
-            "prob": 0.00042
+            "prob": 0.00041
           },
           {
             "bin_start": 39,
@@ -211,7 +211,7 @@
           },
           {
             "label": "Weather / venue",
-            "contribution": -0.01
+            "contribution": -0.02
           },
           {
             "label": "Pace",
@@ -222,9 +222,7 @@
             "contribution": 0.0
           }
         ],
-        "situational_flags": [
-          "High wind (17 mph)"
-        ]
+        "situational_flags": []
       }
     },
     {
@@ -236,29 +234,29 @@
       "market_source": "schedule_fallback",
       "games_used": 224,
       "model": {
-        "pred_home_margin": 5.7,
-        "pred_total": 48.88,
-        "home_win_prob": 0.6692,
-        "home_fair_moneyline": -202.3
+        "pred_home_margin": 5.72,
+        "pred_total": 49.05,
+        "home_win_prob": 0.67,
+        "home_fair_moneyline": -203.0
       },
       "market": {
-        "spread_line": 3.5,
+        "spread_line": 3.0,
         "spread_price": null,
         "total_line": 48.5,
         "home_moneyline": -173.0,
-        "away_moneyline": 145.0,
+        "away_moneyline": 146.0,
         "home_implied_prob": 0.6337
       },
       "edges": {
-        "spread_edge": 2.2,
-        "total_edge": 0.38,
-        "moneyline_edge": 0.0355,
-        "home_moneyline_ev": 0.0561
+        "spread_edge": 2.72,
+        "total_edge": 0.55,
+        "moneyline_edge": 0.0363,
+        "home_moneyline_ev": 0.0573
       },
       "projector": {
-        "proj_home_score": 27.3,
-        "proj_away_score": 21.6,
-        "cover_prob": 0.567,
+        "proj_home_score": 27.4,
+        "proj_away_score": 21.7,
+        "cover_prob": 0.5829,
         "margin_resid_std": 13.01,
         "distribution": [
           {
@@ -283,107 +281,107 @@
           },
           {
             "bin_start": -33,
-            "prob": 0.00157
+            "prob": 0.00156
           },
           {
             "bin_start": -30,
-            "prob": 0.00295
+            "prob": 0.00293
           },
           {
             "bin_start": -27,
-            "prob": 0.00525
+            "prob": 0.00522
           },
           {
             "bin_start": -24,
-            "prob": 0.00886
+            "prob": 0.00882
           },
           {
             "bin_start": -21,
-            "prob": 0.0142
+            "prob": 0.01414
           },
           {
             "bin_start": -18,
-            "prob": 0.02156
+            "prob": 0.02148
           },
           {
             "bin_start": -15,
-            "prob": 0.03106
+            "prob": 0.03096
           },
           {
             "bin_start": -12,
-            "prob": 0.04244
+            "prob": 0.04233
           },
           {
             "bin_start": -9,
-            "prob": 0.055
+            "prob": 0.05488
           },
           {
             "bin_start": -6,
-            "prob": 0.0676
+            "prob": 0.06749
           },
           {
             "bin_start": -3,
-            "prob": 0.07881
+            "prob": 0.07872
           },
           {
             "bin_start": 0,
-            "prob": 0.08714
+            "prob": 0.08708
           },
           {
             "bin_start": 3,
-            "prob": 0.09138
+            "prob": 0.09137
           },
           {
             "bin_start": 6,
-            "prob": 0.0909
+            "prob": 0.09092
           },
           {
             "bin_start": 9,
-            "prob": 0.08575
+            "prob": 0.08582
           },
           {
             "bin_start": 12,
-            "prob": 0.07673
+            "prob": 0.07683
           },
           {
             "bin_start": 15,
-            "prob": 0.06512
+            "prob": 0.06523
           },
           {
             "bin_start": 18,
-            "prob": 0.05241
+            "prob": 0.05253
           },
           {
             "bin_start": 21,
-            "prob": 0.04001
+            "prob": 0.04013
           },
           {
             "bin_start": 24,
-            "prob": 0.02897
+            "prob": 0.02907
           },
           {
             "bin_start": 27,
-            "prob": 0.0199
+            "prob": 0.01997
           },
           {
             "bin_start": 30,
-            "prob": 0.01296
+            "prob": 0.01302
           },
           {
             "bin_start": 33,
-            "prob": 0.00801
+            "prob": 0.00805
           },
           {
             "bin_start": 36,
-            "prob": 0.00469
+            "prob": 0.00472
           },
           {
             "bin_start": 39,
-            "prob": 0.00261
+            "prob": 0.00262
           },
           {
             "bin_start": 42,
-            "prob": 0.00137
+            "prob": 0.00138
           },
           {
             "bin_start": 45,
@@ -429,7 +427,7 @@
           },
           {
             "label": "Weather / venue",
-            "contribution": -0.08
+            "contribution": -0.05
           },
           {
             "label": "Pace",
@@ -442,8 +440,7 @@
         ],
         "situational_flags": [
           "Division game",
-          "High wind (16 mph)",
-          "Cold weather (25\u00b0F)"
+          "Cold weather (31\u00b0F)"
         ]
       }
     },
@@ -456,29 +453,29 @@
       "market_source": "schedule_fallback",
       "games_used": 224,
       "model": {
-        "pred_home_margin": -2.15,
-        "pred_total": 53.04,
-        "home_win_prob": 0.4345,
-        "home_fair_moneyline": 130.1
+        "pred_home_margin": -2.11,
+        "pred_total": 53.21,
+        "home_win_prob": 0.4356,
+        "home_fair_moneyline": 129.6
       },
       "market": {
         "spread_line": -3.0,
         "spread_price": null,
         "total_line": 52.5,
-        "home_moneyline": 148.0,
-        "away_moneyline": -176.0,
-        "home_implied_prob": 0.4032
+        "home_moneyline": 151.0,
+        "away_moneyline": -180.0,
+        "home_implied_prob": 0.3984
       },
       "edges": {
-        "spread_edge": 0.85,
-        "total_edge": 0.54,
-        "moneyline_edge": 0.0313,
-        "home_moneyline_ev": 0.0776
+        "spread_edge": 0.89,
+        "total_edge": 0.71,
+        "moneyline_edge": 0.0372,
+        "home_moneyline_ev": 0.0933
       },
       "projector": {
-        "proj_home_score": 25.4,
-        "proj_away_score": 27.6,
-        "cover_prob": 0.5262,
+        "proj_home_score": 25.5,
+        "proj_away_score": 27.7,
+        "cover_prob": 0.5272,
         "margin_resid_std": 13.01,
         "distribution": [
           {
@@ -491,7 +488,7 @@
           },
           {
             "bin_start": -51,
-            "prob": 0.00013
+            "prob": 0.00012
           },
           {
             "bin_start": -48,
@@ -507,107 +504,107 @@
           },
           {
             "bin_start": -39,
-            "prob": 0.00233
+            "prob": 0.00231
           },
           {
             "bin_start": -36,
-            "prob": 0.00423
+            "prob": 0.0042
           },
           {
             "bin_start": -33,
-            "prob": 0.00729
+            "prob": 0.00724
           },
           {
             "bin_start": -30,
-            "prob": 0.01191
+            "prob": 0.01185
           },
           {
             "bin_start": -27,
-            "prob": 0.01846
+            "prob": 0.01838
           },
           {
             "bin_start": -24,
-            "prob": 0.02715
+            "prob": 0.02704
           },
           {
             "bin_start": -21,
-            "prob": 0.03786
+            "prob": 0.03773
           },
           {
             "bin_start": -18,
-            "prob": 0.05008
+            "prob": 0.04993
           },
           {
             "bin_start": -15,
-            "prob": 0.06282
+            "prob": 0.06268
           },
           {
             "bin_start": -12,
-            "prob": 0.07475
+            "prob": 0.07462
           },
           {
             "bin_start": -9,
-            "prob": 0.08435
+            "prob": 0.08426
           },
           {
             "bin_start": -6,
-            "prob": 0.09029
+            "prob": 0.09024
           },
           {
             "bin_start": -3,
-            "prob": 0.09166
+            "prob": 0.09167
           },
           {
             "bin_start": 0,
-            "prob": 0.08825
+            "prob": 0.08832
           },
           {
             "bin_start": 3,
-            "prob": 0.0806
+            "prob": 0.08071
           },
           {
             "bin_start": 6,
-            "prob": 0.06981
+            "prob": 0.06995
           },
           {
             "bin_start": 9,
-            "prob": 0.05735
+            "prob": 0.0575
           },
           {
             "bin_start": 12,
-            "prob": 0.04469
+            "prob": 0.04483
           },
           {
             "bin_start": 15,
-            "prob": 0.03303
+            "prob": 0.03315
           },
           {
             "bin_start": 18,
-            "prob": 0.02315
+            "prob": 0.02325
           },
           {
             "bin_start": 21,
-            "prob": 0.01539
+            "prob": 0.01547
           },
           {
             "bin_start": 24,
-            "prob": 0.0097
+            "prob": 0.00976
           },
           {
             "bin_start": 27,
-            "prob": 0.0058
+            "prob": 0.00584
           },
           {
             "bin_start": 30,
-            "prob": 0.00329
+            "prob": 0.00331
           },
           {
             "bin_start": 33,
-            "prob": 0.00177
+            "prob": 0.00178
           },
           {
             "bin_start": 36,
-            "prob": 0.0009
+            "prob": 0.00091
           },
           {
             "bin_start": 39,
@@ -649,7 +646,7 @@
           },
           {
             "label": "Weather / venue",
-            "contribution": -0.04
+            "contribution": -0.01
           },
           {
             "label": "Pace",
@@ -672,29 +669,29 @@
       "market_source": "schedule_fallback",
       "games_used": 224,
       "model": {
-        "pred_home_margin": 4.62,
-        "pred_total": 39.01,
-        "home_win_prob": 0.6387,
-        "home_fair_moneyline": -176.8
+        "pred_home_margin": 4.64,
+        "pred_total": 39.16,
+        "home_win_prob": 0.6392,
+        "home_fair_moneyline": -177.2
       },
       "market": {
         "spread_line": 3.5,
         "spread_price": null,
         "total_line": 38.5,
-        "home_moneyline": -208.0,
+        "home_moneyline": -209.0,
         "away_moneyline": 174.0,
-        "home_implied_prob": 0.6753
+        "home_implied_prob": 0.6764
       },
       "edges": {
-        "spread_edge": 1.12,
-        "total_edge": 0.51,
-        "moneyline_edge": -0.0366,
-        "home_moneyline_ev": -0.0543
+        "spread_edge": 1.14,
+        "total_edge": 0.66,
+        "moneyline_edge": -0.0372,
+        "home_moneyline_ev": -0.055
       },
       "projector": {
-        "proj_home_score": 21.8,
-        "proj_away_score": 17.2,
-        "cover_prob": 0.5342,
+        "proj_home_score": 21.9,
+        "proj_away_score": 17.3,
+        "cover_prob": 0.5348,
         "margin_resid_std": 13.01,
         "distribution": [
           {
@@ -719,51 +716,51 @@
           },
           {
             "bin_start": -33,
-            "prob": 0.00198
+            "prob": 0.00197
           },
           {
             "bin_start": -30,
-            "prob": 0.00365
+            "prob": 0.00364
           },
           {
             "bin_start": -27,
-            "prob": 0.00638
+            "prob": 0.00636
           },
           {
             "bin_start": -24,
-            "prob": 0.01056
+            "prob": 0.01053
           },
           {
             "bin_start": -21,
-            "prob": 0.0166
+            "prob": 0.01655
           },
           {
             "bin_start": -18,
-            "prob": 0.02473
+            "prob": 0.02468
           },
           {
             "bin_start": -15,
-            "prob": 0.03496
+            "prob": 0.03489
           },
           {
             "bin_start": -12,
-            "prob": 0.04687
+            "prob": 0.04679
           },
           {
             "bin_start": -9,
-            "prob": 0.05959
+            "prob": 0.05952
           },
           {
             "bin_start": -6,
-            "prob": 0.07187
+            "prob": 0.0718
           },
           {
             "bin_start": -3,
-            "prob": 0.08221
+            "prob": 0.08215
           },
           {
             "bin_start": 0,
-            "prob": 0.08918
+            "prob": 0.08915
           },
           {
             "bin_start": 3,
@@ -771,51 +768,51 @@
           },
           {
             "bin_start": 6,
-            "prob": 0.08956
+            "prob": 0.08959
           },
           {
             "bin_start": 9,
-            "prob": 0.0829
+            "prob": 0.08295
           },
           {
             "bin_start": 12,
-            "prob": 0.07278
+            "prob": 0.07285
           },
           {
             "bin_start": 15,
-            "prob": 0.0606
+            "prob": 0.06068
           },
           {
             "bin_start": 18,
-            "prob": 0.04786
+            "prob": 0.04794
           },
           {
             "bin_start": 21,
-            "prob": 0.03585
+            "prob": 0.03592
           },
           {
             "bin_start": 24,
-            "prob": 0.02547
+            "prob": 0.02553
           },
           {
             "bin_start": 27,
-            "prob": 0.01716
+            "prob": 0.01721
           },
           {
             "bin_start": 30,
-            "prob": 0.01097
+            "prob": 0.011
           },
           {
             "bin_start": 33,
-            "prob": 0.00665
+            "prob": 0.00667
           },
           {
             "bin_start": 36,
-            "prob": 0.00382
+            "prob": 0.00384
           },
           {
             "bin_start": 39,
-            "prob": 0.00208
+            "prob": 0.00209
           },
           {
             "bin_start": 42,
@@ -861,7 +858,7 @@
           },
           {
             "label": "Weather / venue",
-            "contribution": -0.04
+            "contribution": -0.02
           },
           {
             "label": "Pace",
@@ -886,29 +883,29 @@
       "market_source": "schedule_fallback",
       "games_used": 224,
       "model": {
-        "pred_home_margin": -2.73,
-        "pred_total": 53.88,
-        "home_win_prob": 0.4169,
-        "home_fair_moneyline": 139.8
+        "pred_home_margin": -2.68,
+        "pred_total": 54.04,
+        "home_win_prob": 0.4186,
+        "home_fair_moneyline": 138.9
       },
       "market": {
         "spread_line": -7.5,
         "spread_price": null,
         "total_line": 53.5,
-        "home_moneyline": 305.0,
-        "away_moneyline": -384.0,
-        "home_implied_prob": 0.2469
+        "home_moneyline": 315.0,
+        "away_moneyline": -398.0,
+        "home_implied_prob": 0.241
       },
       "edges": {
-        "spread_edge": 4.77,
-        "total_edge": 0.38,
-        "moneyline_edge": 0.17,
-        "home_moneyline_ev": 0.6886
+        "spread_edge": 4.82,
+        "total_edge": 0.54,
+        "moneyline_edge": 0.1776,
+        "home_moneyline_ev": 0.737
       },
       "projector": {
-        "proj_home_score": 25.6,
-        "proj_away_score": 28.3,
-        "cover_prob": 0.6431,
+        "proj_home_score": 25.7,
+        "proj_away_score": 28.4,
+        "cover_prob": 0.6446,
         "margin_resid_std": 13.01,
         "distribution": [
           {
@@ -925,119 +922,119 @@
           },
           {
             "bin_start": -48,
-            "prob": 0.00033
+            "prob": 0.00032
           },
           {
             "bin_start": -45,
-            "prob": 0.00069
+            "prob": 0.00068
           },
           {
             "bin_start": -42,
-            "prob": 0.00138
+            "prob": 0.00137
           },
           {
             "bin_start": -39,
-            "prob": 0.00262
+            "prob": 0.0026
           },
           {
             "bin_start": -36,
-            "prob": 0.00472
+            "prob": 0.00467
           },
           {
             "bin_start": -33,
-            "prob": 0.00805
+            "prob": 0.00798
           },
           {
             "bin_start": -30,
-            "prob": 0.01303
+            "prob": 0.01292
           },
           {
             "bin_start": -27,
-            "prob": 0.01998
+            "prob": 0.01984
           },
           {
             "bin_start": -24,
-            "prob": 0.02908
+            "prob": 0.0289
           },
           {
             "bin_start": -21,
-            "prob": 0.04014
+            "prob": 0.03993
           },
           {
             "bin_start": -18,
-            "prob": 0.05255
+            "prob": 0.05232
           },
           {
             "bin_start": -15,
-            "prob": 0.06525
+            "prob": 0.06503
           },
           {
             "bin_start": -12,
-            "prob": 0.07684
+            "prob": 0.07665
           },
           {
             "bin_start": -9,
-            "prob": 0.08583
+            "prob": 0.0857
           },
           {
             "bin_start": -6,
-            "prob": 0.09093
+            "prob": 0.09088
           },
           {
             "bin_start": -3,
-            "prob": 0.09136
+            "prob": 0.0914
           },
           {
             "bin_start": 0,
-            "prob": 0.08707
+            "prob": 0.08719
           },
           {
             "bin_start": 3,
-            "prob": 0.0787
+            "prob": 0.07888
           },
           {
             "bin_start": 6,
-            "prob": 0.06747
+            "prob": 0.06769
           },
           {
             "bin_start": 9,
-            "prob": 0.05486
+            "prob": 0.05509
           },
           {
             "bin_start": 12,
-            "prob": 0.04231
+            "prob": 0.04253
           },
           {
             "bin_start": 15,
-            "prob": 0.03095
+            "prob": 0.03114
           },
           {
             "bin_start": 18,
-            "prob": 0.02147
+            "prob": 0.02162
           },
           {
             "bin_start": 21,
-            "prob": 0.01413
+            "prob": 0.01424
           },
           {
             "bin_start": 24,
-            "prob": 0.00882
+            "prob": 0.0089
           },
           {
             "bin_start": 27,
-            "prob": 0.00522
+            "prob": 0.00527
           },
           {
             "bin_start": 30,
-            "prob": 0.00293
+            "prob": 0.00296
           },
           {
             "bin_start": 33,
-            "prob": 0.00156
+            "prob": 0.00158
           },
           {
             "bin_start": 36,
-            "prob": 0.00079
+            "prob": 0.0008
           },
           {
             "bin_start": 39,
@@ -1049,7 +1046,7 @@
           },
           {
             "bin_start": 45,
-            "prob": 7e-05
+            "prob": 8e-05
           },
           {
             "bin_start": 48,
@@ -1079,7 +1076,7 @@
           },
           {
             "label": "Weather / venue",
-            "contribution": -0.04
+            "contribution": 0.01
           },
           {
             "label": "Pace",
@@ -1111,15 +1108,15 @@
         "spread_line": 7.0,
         "spread_price": null,
         "total_line": 42.5,
-        "home_moneyline": -332.0,
-        "away_moneyline": 268.0,
-        "home_implied_prob": 0.7685
+        "home_moneyline": -329.0,
+        "away_moneyline": 265.0,
+        "home_implied_prob": 0.7669
       },
       "edges": {
         "spread_edge": 0.02,
         "total_edge": 0.94,
-        "moneyline_edge": -0.0633,
-        "home_moneyline_ev": -0.0824
+        "moneyline_edge": -0.0617,
+        "home_moneyline_ev": -0.0804
       },
       "projector": {
         "proj_home_score": 25.2,
@@ -1320,29 +1317,29 @@
       "market_source": "schedule_fallback",
       "games_used": 224,
       "model": {
-        "pred_home_margin": -2.42,
-        "pred_total": 42.81,
-        "home_win_prob": 0.4261,
-        "home_fair_moneyline": 134.7
+        "pred_home_margin": -2.38,
+        "pred_total": 42.99,
+        "home_win_prob": 0.4276,
+        "home_fair_moneyline": 133.9
       },
       "market": {
         "spread_line": -3.0,
         "spread_price": null,
         "total_line": 42.5,
         "home_moneyline": 129.0,
-        "away_moneyline": -153.0,
+        "away_moneyline": -152.0,
         "home_implied_prob": 0.4367
       },
       "edges": {
-        "spread_edge": 0.58,
-        "total_edge": 0.31,
-        "moneyline_edge": -0.0105,
-        "home_moneyline_ev": -0.0241
+        "spread_edge": 0.62,
+        "total_edge": 0.49,
+        "moneyline_edge": -0.0091,
+        "home_moneyline_ev": -0.0209
       },
       "projector": {
-        "proj_home_score": 20.2,
-        "proj_away_score": 22.6,
-        "cover_prob": 0.5177,
+        "proj_home_score": 20.3,
+        "proj_away_score": 22.7,
+        "cover_prob": 0.5191,
         "margin_resid_std": 13.01,
         "distribution": [
           {
@@ -1355,7 +1352,7 @@
           },
           {
             "bin_start": -51,
-            "prob": 0.00014
+            "prob": 0.00013
           },
           {
             "bin_start": -48,
@@ -1367,111 +1364,111 @@
           },
           {
             "bin_start": -42,
-            "prob": 0.00129
+            "prob": 0.00128
           },
           {
             "bin_start": -39,
-            "prob": 0.00246
+            "prob": 0.00244
           },
           {
             "bin_start": -36,
-            "prob": 0.00446
+            "prob": 0.00442
           },
           {
             "bin_start": -33,
-            "prob": 0.00764
+            "prob": 0.00758
           },
           {
             "bin_start": -30,
-            "prob": 0.01243
+            "prob": 0.01234
           },
           {
             "bin_start": -27,
-            "prob": 0.01918
+            "prob": 0.01905
           },
           {
             "bin_start": -24,
-            "prob": 0.02806
+            "prob": 0.0279
           },
           {
             "bin_start": -21,
-            "prob": 0.03894
+            "prob": 0.03875
           },
           {
             "bin_start": -18,
-            "prob": 0.05125
+            "prob": 0.05105
           },
           {
             "bin_start": -15,
-            "prob": 0.06398
+            "prob": 0.06378
           },
           {
             "bin_start": -12,
-            "prob": 0.07575
+            "prob": 0.07558
           },
           {
             "bin_start": -9,
-            "prob": 0.08507
+            "prob": 0.08495
           },
           {
             "bin_start": -6,
-            "prob": 0.09061
+            "prob": 0.09056
           },
           {
             "bin_start": -3,
-            "prob": 0.09154
+            "prob": 0.09156
           },
           {
             "bin_start": 0,
-            "prob": 0.08771
+            "prob": 0.08781
           },
           {
             "bin_start": 3,
-            "prob": 0.07971
+            "prob": 0.07986
           },
           {
             "bin_start": 6,
-            "prob": 0.06871
+            "prob": 0.06889
           },
           {
             "bin_start": 9,
-            "prob": 0.05617
+            "prob": 0.05637
           },
           {
             "bin_start": 12,
-            "prob": 0.04355
+            "prob": 0.04374
           },
           {
             "bin_start": 15,
-            "prob": 0.03203
+            "prob": 0.0322
           },
           {
             "bin_start": 18,
-            "prob": 0.02234
+            "prob": 0.02248
           },
           {
             "bin_start": 21,
-            "prob": 0.01478
+            "prob": 0.01488
           },
           {
             "bin_start": 24,
-            "prob": 0.00927
+            "prob": 0.00935
           },
           {
             "bin_start": 27,
-            "prob": 0.00552
+            "prob": 0.00557
           },
           {
             "bin_start": 30,
-            "prob": 0.00312
+            "prob": 0.00314
           },
           {
             "bin_start": 33,
-            "prob": 0.00167
+            "prob": 0.00168
           },
           {
             "bin_start": 36,
-            "prob": 0.00085
+            "prob": 0.00086
           },
           {
             "bin_start": 39,
@@ -1513,7 +1510,7 @@
           },
           {
             "label": "Weather / venue",
-            "contribution": -0.04
+            "contribution": 0.01
           },
           {
             "label": "Pace",
@@ -1538,29 +1535,29 @@
       "market_source": "schedule_fallback",
       "games_used": 224,
       "model": {
-        "pred_home_margin": 2.02,
-        "pred_total": 41.8,
-        "home_win_prob": 0.5617,
-        "home_fair_moneyline": -128.2
+        "pred_home_margin": 2.04,
+        "pred_total": 41.92,
+        "home_win_prob": 0.5622,
+        "home_fair_moneyline": -128.4
       },
       "market": {
         "spread_line": 3.0,
         "spread_price": null,
         "total_line": 41.5,
-        "home_moneyline": -149.0,
-        "away_moneyline": 126.0,
-        "home_implied_prob": 0.5984
+        "home_moneyline": -160.0,
+        "away_moneyline": 135.0,
+        "home_implied_prob": 0.6154
       },
       "edges": {
-        "spread_edge": -0.98,
-        "total_edge": 0.3,
-        "moneyline_edge": -0.0367,
-        "home_moneyline_ev": -0.0613
+        "spread_edge": -0.96,
+        "total_edge": 0.42,
+        "moneyline_edge": -0.0532,
+        "home_moneyline_ev": -0.0864
       },
       "projector": {
-        "proj_home_score": 21.9,
+        "proj_home_score": 22.0,
         "proj_away_score": 19.9,
-        "cover_prob": 0.47,
+        "cover_prob": 0.4705,
         "margin_resid_std": 13.01,
         "distribution": [
           {
@@ -1585,111 +1582,111 @@
           },
           {
             "bin_start": -36,
-            "prob": 0.00182
+            "prob": 0.00181
           },
           {
             "bin_start": -33,
-            "prob": 0.00337
+            "prob": 0.00336
           },
           {
             "bin_start": -30,
-            "prob": 0.00593
+            "prob": 0.00592
           },
           {
             "bin_start": -27,
-            "prob": 0.0099
+            "prob": 0.00988
           },
           {
             "bin_start": -24,
-            "prob": 0.01567
+            "prob": 0.01563
           },
           {
             "bin_start": -21,
-            "prob": 0.02352
+            "prob": 0.02347
           },
           {
             "bin_start": -18,
-            "prob": 0.03348
+            "prob": 0.03342
           },
           {
             "bin_start": -15,
-            "prob": 0.0452
+            "prob": 0.04513
           },
           {
             "bin_start": -12,
-            "prob": 0.05788
+            "prob": 0.05781
           },
           {
             "bin_start": -9,
-            "prob": 0.0703
+            "prob": 0.07024
           },
           {
             "bin_start": -6,
-            "prob": 0.08099
+            "prob": 0.08094
           },
           {
             "bin_start": -3,
-            "prob": 0.08849
+            "prob": 0.08846
           },
           {
             "bin_start": 0,
-            "prob": 0.0917
+            "prob": 0.09169
           },
           {
             "bin_start": 3,
-            "prob": 0.09013
+            "prob": 0.09015
           },
           {
             "bin_start": 6,
-            "prob": 0.08402
+            "prob": 0.08406
           },
           {
             "bin_start": 9,
-            "prob": 0.07429
+            "prob": 0.07435
           },
           {
             "bin_start": 12,
-            "prob": 0.0623
+            "prob": 0.06237
           },
           {
             "bin_start": 15,
-            "prob": 0.04955
+            "prob": 0.04962
           },
           {
             "bin_start": 18,
-            "prob": 0.03738
+            "prob": 0.03744
           },
           {
             "bin_start": 21,
-            "prob": 0.02675
+            "prob": 0.0268
           },
           {
             "bin_start": 24,
-            "prob": 0.01815
+            "prob": 0.01819
           },
           {
             "bin_start": 27,
-            "prob": 0.01168
+            "prob": 0.01171
           },
           {
             "bin_start": 30,
-            "prob": 0.00713
+            "prob": 0.00715
           },
           {
             "bin_start": 33,
-            "prob": 0.00413
+            "prob": 0.00414
           },
           {
             "bin_start": 36,
-            "prob": 0.00227
+            "prob": 0.00228
           },
           {
             "bin_start": 39,
-            "prob": 0.00118
+            "prob": 0.00119
           },
           {
             "bin_start": 42,
-            "prob": 0.00058
+            "prob": 0.00059
           },
           {
             "bin_start": 45,
@@ -1731,7 +1728,7 @@
           },
           {
             "label": "Weather / venue",
-            "contribution": -0.04
+            "contribution": -0.02
           },
           {
             "label": "Pace",
@@ -1757,7 +1754,7 @@
       "games_used": 224,
       "model": {
         "pred_home_margin": -2.17,
-        "pred_total": 42.8,
+        "pred_total": 42.81,
         "home_win_prob": 0.4339,
         "home_fair_moneyline": 130.5
       },
@@ -1765,15 +1762,15 @@
         "spread_line": -4.5,
         "spread_price": null,
         "total_line": 42.5,
-        "home_moneyline": 176.0,
-        "away_moneyline": -210.0,
-        "home_implied_prob": 0.3623
+        "home_moneyline": 175.0,
+        "away_moneyline": -209.0,
+        "home_implied_prob": 0.3636
       },
       "edges": {
         "spread_edge": 2.33,
-        "total_edge": 0.3,
-        "moneyline_edge": 0.0716,
-        "home_moneyline_ev": 0.1975
+        "total_edge": 0.31,
+        "moneyline_edge": 0.0702,
+        "home_moneyline_ev": 0.1931
       },
       "projector": {
         "proj_home_score": 20.3,
@@ -1843,7 +1840,7 @@
           },
           {
             "bin_start": -12,
-            "prob": 0.07482
+            "prob": 0.07483
           },
           {
             "bin_start": -9,
@@ -1867,7 +1864,7 @@
           },
           {
             "bin_start": 6,
-            "prob": 0.06973
+            "prob": 0.06972
           },
           {
             "bin_start": 9,
@@ -1883,7 +1880,7 @@
           },
           {
             "bin_start": 18,
-            "prob": 0.02309
+            "prob": 0.02308
           },
           {
             "bin_start": 21,
@@ -1983,15 +1980,15 @@
         "spread_line": 6.5,
         "spread_price": null,
         "total_line": 44.5,
-        "home_moneyline": -277.0,
-        "away_moneyline": 227.0,
-        "home_implied_prob": 0.7347
+        "home_moneyline": -286.0,
+        "away_moneyline": 233.0,
+        "home_implied_prob": 0.7409
       },
       "edges": {
         "spread_edge": -0.34,
         "total_edge": 0.87,
-        "moneyline_edge": -0.0527,
-        "home_moneyline_ev": -0.0718
+        "moneyline_edge": -0.0589,
+        "home_moneyline_ev": -0.0795
       },
       "projector": {
         "proj_home_score": 25.8,
@@ -2033,7 +2030,7 @@
           },
           {
             "bin_start": -24,
-            "prob": 0.0082
+            "prob": 0.00821
           },
           {
             "bin_start": -21,
@@ -2192,29 +2189,29 @@
       "market_source": "schedule_fallback",
       "games_used": 224,
       "model": {
-        "pred_home_margin": -2.63,
-        "pred_total": 41.93,
-        "home_win_prob": 0.42,
-        "home_fair_moneyline": 138.1
+        "pred_home_margin": -2.62,
+        "pred_total": 42.04,
+        "home_win_prob": 0.4203,
+        "home_fair_moneyline": 137.9
       },
       "market": {
         "spread_line": 3.0,
         "spread_price": null,
         "total_line": 41.5,
-        "home_moneyline": -147.0,
-        "away_moneyline": 125.0,
-        "home_implied_prob": 0.5951
+        "home_moneyline": -149.0,
+        "away_moneyline": 126.0,
+        "home_implied_prob": 0.5984
       },
       "edges": {
-        "spread_edge": -5.63,
-        "total_edge": 0.43,
-        "moneyline_edge": -0.1751,
-        "home_moneyline_ev": -0.2943
+        "spread_edge": -5.62,
+        "total_edge": 0.54,
+        "moneyline_edge": -0.1781,
+        "home_moneyline_ev": -0.2977
       },
       "projector": {
         "proj_home_score": 19.7,
         "proj_away_score": 22.3,
-        "cover_prob": 0.3327,
+        "cover_prob": 0.333,
         "margin_resid_std": 13.01,
         "distribution": [
           {
@@ -2235,7 +2232,7 @@
           },
           {
             "bin_start": -45,
-            "prob": 0.00068
+            "prob": 0.00067
           },
           {
             "bin_start": -42,
@@ -2247,47 +2244,47 @@
           },
           {
             "bin_start": -36,
-            "prob": 0.00463
+            "prob": 0.00462
           },
           {
             "bin_start": -33,
-            "prob": 0.00791
+            "prob": 0.0079
           },
           {
             "bin_start": -30,
-            "prob": 0.01282
+            "prob": 0.01281
           },
           {
             "bin_start": -27,
-            "prob": 0.01971
+            "prob": 0.01969
           },
           {
             "bin_start": -24,
-            "prob": 0.02874
+            "prob": 0.02871
           },
           {
             "bin_start": -21,
-            "prob": 0.03974
+            "prob": 0.03971
           },
           {
             "bin_start": -18,
-            "prob": 0.05212
+            "prob": 0.05208
           },
           {
             "bin_start": -15,
-            "prob": 0.06483
+            "prob": 0.06479
           },
           {
             "bin_start": -12,
-            "prob": 0.07648
+            "prob": 0.07645
           },
           {
             "bin_start": -9,
-            "prob": 0.08558
+            "prob": 0.08556
           },
           {
             "bin_start": -6,
-            "prob": 0.09083
+            "prob": 0.09082
           },
           {
             "bin_start": -3,
@@ -2295,47 +2292,47 @@
           },
           {
             "bin_start": 0,
-            "prob": 0.08729
+            "prob": 0.08731
           },
           {
             "bin_start": 3,
-            "prob": 0.07904
+            "prob": 0.07907
           },
           {
             "bin_start": 6,
-            "prob": 0.06788
+            "prob": 0.06792
           },
           {
             "bin_start": 9,
-            "prob": 0.0553
+            "prob": 0.05533
           },
           {
             "bin_start": 12,
-            "prob": 0.04272
+            "prob": 0.04276
           },
           {
             "bin_start": 15,
-            "prob": 0.03131
+            "prob": 0.03134
           },
           {
             "bin_start": 18,
-            "prob": 0.02176
+            "prob": 0.02178
           },
           {
             "bin_start": 21,
-            "prob": 0.01434
+            "prob": 0.01436
           },
           {
             "bin_start": 24,
-            "prob": 0.00897
+            "prob": 0.00898
           },
           {
             "bin_start": 27,
-            "prob": 0.00532
+            "prob": 0.00533
           },
           {
             "bin_start": 30,
-            "prob": 0.00299
+            "prob": 0.003
           },
           {
             "bin_start": 33,
@@ -2410,29 +2407,29 @@
       "market_source": "schedule_fallback",
       "games_used": 224,
       "model": {
-        "pred_home_margin": 1.42,
-        "pred_total": 42.94,
-        "home_win_prob": 0.5434,
-        "home_fair_moneyline": -119.0
+        "pred_home_margin": 1.43,
+        "pred_total": 42.97,
+        "home_win_prob": 0.5436,
+        "home_fair_moneyline": -119.1
       },
       "market": {
         "spread_line": -3.0,
         "spread_price": null,
         "total_line": 42.5,
-        "home_moneyline": 128.0,
-        "away_moneyline": -151.0,
-        "home_implied_prob": 0.4386
+        "home_moneyline": 126.0,
+        "away_moneyline": -149.0,
+        "home_implied_prob": 0.4425
       },
       "edges": {
-        "spread_edge": 4.42,
-        "total_edge": 0.44,
-        "moneyline_edge": 0.1048,
-        "home_moneyline_ev": 0.239
+        "spread_edge": 4.43,
+        "total_edge": 0.47,
+        "moneyline_edge": 0.1011,
+        "home_moneyline_ev": 0.2286
       },
       "projector": {
         "proj_home_score": 22.2,
         "proj_away_score": 20.8,
-        "cover_prob": 0.6329,
+        "cover_prob": 0.6331,
         "margin_resid_std": 13.01,
         "distribution": [
           {
@@ -2469,39 +2466,39 @@
           },
           {
             "bin_start": -27,
-            "prob": 0.0109
+            "prob": 0.01089
           },
           {
             "bin_start": -24,
-            "prob": 0.01707
+            "prob": 0.01706
           },
           {
             "bin_start": -21,
-            "prob": 0.02535
+            "prob": 0.02533
           },
           {
             "bin_start": -18,
-            "prob": 0.0357
+            "prob": 0.03568
           },
           {
             "bin_start": -15,
-            "prob": 0.0477
+            "prob": 0.04768
           },
           {
             "bin_start": -12,
-            "prob": 0.06044
+            "prob": 0.06041
           },
           {
             "bin_start": -9,
-            "prob": 0.07263
+            "prob": 0.07261
           },
           {
             "bin_start": -6,
-            "prob": 0.08279
+            "prob": 0.08277
           },
           {
             "bin_start": -3,
-            "prob": 0.0895
+            "prob": 0.08949
           },
           {
             "bin_start": 0,
@@ -2513,39 +2510,39 @@
           },
           {
             "bin_start": 6,
-            "prob": 0.08232
+            "prob": 0.08234
           },
           {
             "bin_start": 9,
-            "prob": 0.07202
+            "prob": 0.07204
           },
           {
             "bin_start": 12,
-            "prob": 0.05976
+            "prob": 0.05978
           },
           {
             "bin_start": 15,
-            "prob": 0.04703
+            "prob": 0.04705
           },
           {
             "bin_start": 18,
-            "prob": 0.0351
+            "prob": 0.03512
           },
           {
             "bin_start": 21,
-            "prob": 0.02485
+            "prob": 0.02487
           },
           {
             "bin_start": 24,
-            "prob": 0.01669
+            "prob": 0.0167
           },
           {
             "bin_start": 27,
-            "prob": 0.01063
+            "prob": 0.01064
           },
           {
             "bin_start": 30,
-            "prob": 0.00642
+            "prob": 0.00643
           },
           {
             "bin_start": 33,
@@ -2631,15 +2628,15 @@
         "spread_line": 3.0,
         "spread_price": null,
         "total_line": 51.5,
-        "home_moneyline": -154.0,
+        "home_moneyline": -153.0,
         "away_moneyline": 130.0,
-        "home_implied_prob": 0.6063
+        "home_implied_prob": 0.6047
       },
       "edges": {
         "spread_edge": 1.82,
         "total_edge": 0.85,
-        "moneyline_edge": 0.038,
-        "home_moneyline_ev": 0.0627
+        "moneyline_edge": 0.0396,
+        "home_moneyline_ev": 0.0655
       },
       "projector": {
         "proj_home_score": 28.6,
@@ -2705,7 +2702,7 @@
           },
           {
             "bin_start": -6,
-            "prob": 0.0711
+            "prob": 0.07111
           },
           {
             "bin_start": -3,
@@ -2725,7 +2722,7 @@
           },
           {
             "bin_start": 9,
-            "prob": 0.08346
+            "prob": 0.08345
           },
           {
             "bin_start": 12,
@@ -2773,7 +2770,7 @@
           },
           {
             "bin_start": 45,
-            "prob": 0.00056
+            "prob": 0.00055
           },
           {
             "bin_start": 48,
@@ -2836,8 +2833,8 @@
       "market_source": "schedule_fallback",
       "games_used": 224,
       "model": {
-        "pred_home_margin": -3.1,
-        "pred_total": 47.97,
+        "pred_home_margin": -3.11,
+        "pred_total": 47.92,
         "home_win_prob": 0.4057,
         "home_fair_moneyline": 146.5
       },
@@ -2845,20 +2842,20 @@
         "spread_line": -3.0,
         "spread_price": null,
         "total_line": 47.5,
-        "home_moneyline": 152.0,
-        "away_moneyline": -182.0,
-        "home_implied_prob": 0.3968
+        "home_moneyline": 149.0,
+        "away_moneyline": -178.0,
+        "home_implied_prob": 0.4016
       },
       "edges": {
-        "spread_edge": -0.1,
-        "total_edge": 0.47,
-        "moneyline_edge": 0.0089,
-        "home_moneyline_ev": 0.0224
+        "spread_edge": -0.11,
+        "total_edge": 0.42,
+        "moneyline_edge": 0.0041,
+        "home_moneyline_ev": 0.0101
       },
       "projector": {
         "proj_home_score": 22.4,
         "proj_away_score": 25.5,
-        "cover_prob": 0.4968,
+        "cover_prob": 0.4967,
         "margin_resid_std": 13.01,
         "distribution": [
           {
@@ -2899,7 +2896,7 @@
           },
           {
             "bin_start": -30,
-            "prob": 0.01378
+            "prob": 0.01379
           },
           {
             "bin_start": -27,
@@ -2911,23 +2908,23 @@
           },
           {
             "bin_start": -21,
-            "prob": 0.04164
+            "prob": 0.04165
           },
           {
             "bin_start": -18,
-            "prob": 0.05415
+            "prob": 0.05416
           },
           {
             "bin_start": -15,
-            "prob": 0.06679
+            "prob": 0.0668
           },
           {
             "bin_start": -12,
-            "prob": 0.07814
+            "prob": 0.07815
           },
           {
             "bin_start": -9,
-            "prob": 0.0867
+            "prob": 0.08671
           },
           {
             "bin_start": -6,
@@ -2939,7 +2936,7 @@
           },
           {
             "bin_start": 0,
-            "prob": 0.08623
+            "prob": 0.08622
           },
           {
             "bin_start": 3,
@@ -2947,19 +2944,19 @@
           },
           {
             "bin_start": 6,
-            "prob": 0.06594
+            "prob": 0.06593
           },
           {
             "bin_start": 9,
-            "prob": 0.05326
+            "prob": 0.05325
           },
           {
             "bin_start": 12,
-            "prob": 0.04081
+            "prob": 0.0408
           },
           {
             "bin_start": 15,
-            "prob": 0.02965
+            "prob": 0.02964
           },
           {
             "bin_start": 18,
@@ -2967,7 +2964,7 @@
           },
           {
             "bin_start": 21,
-            "prob": 0.01336
+            "prob": 0.01335
           },
           {
             "bin_start": 24,
@@ -2979,7 +2976,7 @@
           },
           {
             "bin_start": 30,
-            "prob": 0.00272
+            "prob": 0.00271
           },
           {
             "bin_start": 33,
@@ -3054,10 +3051,10 @@
       "market_source": "schedule_fallback",
       "games_used": 224,
       "model": {
-        "pred_home_margin": -6.58,
-        "pred_total": 55.04,
-        "home_win_prob": 0.3066,
-        "home_fair_moneyline": 226.1
+        "pred_home_margin": -6.56,
+        "pred_total": 55.1,
+        "home_win_prob": 0.3071,
+        "home_fair_moneyline": 225.6
       },
       "market": {
         "spread_line": -3.5,
@@ -3068,15 +3065,15 @@
         "home_implied_prob": 0.369
       },
       "edges": {
-        "spread_edge": -3.08,
-        "total_edge": 0.54,
-        "moneyline_edge": -0.0624,
-        "home_moneyline_ev": -0.169
+        "spread_edge": -3.06,
+        "total_edge": 0.6,
+        "moneyline_edge": -0.0619,
+        "home_moneyline_ev": -0.1678
       },
       "projector": {
-        "proj_home_score": 24.2,
+        "proj_home_score": 24.3,
         "proj_away_score": 30.8,
-        "cover_prob": 0.4065,
+        "cover_prob": 0.407,
         "margin_resid_std": 13.01,
         "distribution": [
           {
@@ -3097,103 +3094,103 @@
           },
           {
             "bin_start": -48,
-            "prob": 0.00085
+            "prob": 0.00084
           },
           {
             "bin_start": -45,
-            "prob": 0.00167
+            "prob": 0.00166
           },
           {
             "bin_start": -42,
-            "prob": 0.00311
+            "prob": 0.0031
           },
           {
             "bin_start": -39,
-            "prob": 0.00552
+            "prob": 0.0055
           },
           {
             "bin_start": -36,
-            "prob": 0.00927
+            "prob": 0.00925
           },
           {
             "bin_start": -33,
-            "prob": 0.01478
+            "prob": 0.01474
           },
           {
             "bin_start": -30,
-            "prob": 0.02234
+            "prob": 0.02229
           },
           {
             "bin_start": -27,
-            "prob": 0.03203
+            "prob": 0.03197
           },
           {
             "bin_start": -24,
-            "prob": 0.04355
+            "prob": 0.04348
           },
           {
             "bin_start": -21,
-            "prob": 0.05617
+            "prob": 0.0561
           },
           {
             "bin_start": -18,
-            "prob": 0.0687
+            "prob": 0.06864
           },
           {
             "bin_start": -15,
-            "prob": 0.07971
+            "prob": 0.07965
           },
           {
             "bin_start": -12,
-            "prob": 0.08771
+            "prob": 0.08768
           },
           {
             "bin_start": -9,
-            "prob": 0.09154
+            "prob": 0.09153
           },
           {
             "bin_start": -6,
-            "prob": 0.09061
+            "prob": 0.09063
           },
           {
             "bin_start": -3,
-            "prob": 0.08507
+            "prob": 0.08512
           },
           {
             "bin_start": 0,
-            "prob": 0.07576
+            "prob": 0.07582
           },
           {
             "bin_start": 3,
-            "prob": 0.06398
+            "prob": 0.06405
           },
           {
             "bin_start": 6,
-            "prob": 0.05125
+            "prob": 0.05132
           },
           {
             "bin_start": 9,
-            "prob": 0.03894
+            "prob": 0.039
           },
           {
             "bin_start": 12,
-            "prob": 0.02806
+            "prob": 0.02812
           },
           {
             "bin_start": 15,
-            "prob": 0.01918
+            "prob": 0.01922
           },
           {
             "bin_start": 18,
-            "prob": 0.01243
+            "prob": 0.01246
           },
           {
             "bin_start": 21,
-            "prob": 0.00764
+            "prob": 0.00767
           },
           {
             "bin_start": 24,
-            "prob": 0.00446
+            "prob": 0.00447
           },
           {
             "bin_start": 27,
@@ -3201,11 +3198,11 @@
           },
           {
             "bin_start": 30,
-            "prob": 0.00129
+            "prob": 0.0013
           },
           {
             "bin_start": 33,
-            "prob": 0.00064
+            "prob": 0.00065
           },
           {
             "bin_start": 36,
@@ -3247,7 +3244,7 @@
           },
           {
             "label": "Weather / venue",
-            "contribution": -0.01
+            "contribution": 0.01
           },
           {
             "label": "Pace",
@@ -3279,15 +3276,15 @@
         "spread_line": 6.0,
         "spread_price": null,
         "total_line": 50.5,
-        "home_moneyline": -277.0,
-        "away_moneyline": 227.0,
-        "home_implied_prob": 0.7347
+        "home_moneyline": -273.0,
+        "away_moneyline": 224.0,
+        "home_implied_prob": 0.7319
       },
       "edges": {
         "spread_edge": 1.71,
         "total_edge": 0.91,
-        "moneyline_edge": -0.0115,
-        "home_moneyline_ev": -0.0157
+        "moneyline_edge": -0.0087,
+        "home_moneyline_ev": -0.0118
       },
       "projector": {
         "proj_home_score": 29.6,

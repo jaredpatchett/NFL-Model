@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:18:31.420362+00:00",
+  "generated_at": "2026-12-24T23:17:38.876846+00:00",
   "season": 2026,
   "week": 16,
   "model_notes": {
@@ -622,7 +622,7 @@
       "team": "CHI",
       "opponent": "GB",
       "matchup": "CHI vs GB",
-      "team_implied_total": 26.0,
+      "team_implied_total": 25.8,
       "usage": {
         "snap_share": 0.51,
         "rz_target_share": 0.0,
@@ -631,8 +631,8 @@
         "matchup_rating": 0.754
       },
       "model": {
-        "anytime_td_prob": 0.4866,
-        "fair_moneyline": 105.5,
+        "anytime_td_prob": 0.483,
+        "fair_moneyline": 107.0,
         "tier": "A"
       },
       "market": null,
@@ -651,7 +651,7 @@
         "role_rank": 1,
         "l4_touches": 58,
         "game_total": 48.5,
-        "team_spread": 3.5
+        "team_spread": 3.0
       }
     },
     {
@@ -962,7 +962,7 @@
       "team": "CHI",
       "opponent": "GB",
       "matchup": "CHI vs GB",
-      "team_implied_total": 26.0,
+      "team_implied_total": 25.8,
       "usage": {
         "snap_share": 0.485,
         "rz_target_share": 0.0,
@@ -971,8 +971,8 @@
         "matchup_rating": 0.754
       },
       "model": {
-        "anytime_td_prob": 0.4038,
-        "fair_moneyline": 147.6,
+        "anytime_td_prob": 0.4004,
+        "fair_moneyline": 149.7,
         "tier": "A"
       },
       "market": null,
@@ -991,7 +991,7 @@
         "role_rank": 2,
         "l4_touches": 56,
         "game_total": 48.5,
-        "team_spread": 3.5
+        "team_spread": 3.0
       }
     },
     {
@@ -1227,44 +1227,6 @@
       }
     },
     {
-      "player_id": "00-0039919",
-      "player_name": "R.Odunze",
-      "position": "WR",
-      "team": "CHI",
-      "opponent": "GB",
-      "matchup": "CHI vs GB",
-      "team_implied_total": 26.0,
-      "usage": {
-        "snap_share": 0.887,
-        "rz_target_share": 0.25,
-        "inside5_carry_share": 0.0,
-        "xtd_per_game": 0.54,
-        "matchup_rating": 1.503
-      },
-      "model": {
-        "anytime_td_prob": 0.3789,
-        "fair_moneyline": 163.9,
-        "tier": "B"
-      },
-      "market": null,
-      "qualification": {
-        "qualifies": false,
-        "tier": "D",
-        "reason_codes": [
-          "Recent TDs outpacing opportunity (regression risk)",
-          "No live price -- edge/EV not evaluated"
-        ],
-        "regression_ratio": 7.407
-      },
-      "role_spot": {
-        "flag": false,
-        "role_rank": 3,
-        "l4_touches": 28,
-        "game_total": 48.5,
-        "team_spread": 3.5
-      }
-    },
-    {
       "player_id": "00-0039165",
       "player_name": "Z.Charbonnet",
       "position": "RB",
@@ -1303,13 +1265,51 @@
       }
     },
     {
+      "player_id": "00-0039919",
+      "player_name": "R.Odunze",
+      "position": "WR",
+      "team": "CHI",
+      "opponent": "GB",
+      "matchup": "CHI vs GB",
+      "team_implied_total": 25.8,
+      "usage": {
+        "snap_share": 0.887,
+        "rz_target_share": 0.25,
+        "inside5_carry_share": 0.0,
+        "xtd_per_game": 0.54,
+        "matchup_rating": 1.503
+      },
+      "model": {
+        "anytime_td_prob": 0.3756,
+        "fair_moneyline": 166.3,
+        "tier": "B"
+      },
+      "market": null,
+      "qualification": {
+        "qualifies": false,
+        "tier": "D",
+        "reason_codes": [
+          "Recent TDs outpacing opportunity (regression risk)",
+          "No live price -- edge/EV not evaluated"
+        ],
+        "regression_ratio": 7.407
+      },
+      "role_spot": {
+        "flag": false,
+        "role_rank": 3,
+        "l4_touches": 28,
+        "game_total": 48.5,
+        "team_spread": 3.0
+      }
+    },
+    {
       "player_id": "00-0035700",
       "player_name": "J.Jacobs",
       "position": "RB",
       "team": "GB",
       "opponent": "CHI",
       "matchup": "GB @ CHI",
-      "team_implied_total": 22.5,
+      "team_implied_total": 22.8,
       "usage": {
         "snap_share": 0.492,
         "rz_target_share": 0.0,
@@ -1318,8 +1318,8 @@
         "matchup_rating": 1.123
       },
       "model": {
-        "anytime_td_prob": 0.3716,
-        "fair_moneyline": 169.1,
+        "anytime_td_prob": 0.3749,
+        "fair_moneyline": 166.7,
         "tier": "B"
       },
       "market": null,
@@ -1337,7 +1337,7 @@
         "role_rank": 1,
         "l4_touches": 72,
         "game_total": 48.5,
-        "team_spread": -3.5
+        "team_spread": -3.0
       }
     },
     {
@@ -1497,6 +1497,45 @@
       }
     },
     {
+      "player_id": "00-0038124",
+      "player_name": "C.Watson",
+      "position": "WR",
+      "team": "GB",
+      "opponent": "CHI",
+      "matchup": "GB @ CHI",
+      "team_implied_total": 22.8,
+      "usage": {
+        "snap_share": 0.758,
+        "rz_target_share": 0.25,
+        "inside5_carry_share": 0.0,
+        "xtd_per_game": 1.12,
+        "matchup_rating": 0.89
+      },
+      "model": {
+        "anytime_td_prob": 0.3475,
+        "fair_moneyline": 187.8,
+        "tier": "B"
+      },
+      "market": null,
+      "qualification": {
+        "qualifies": false,
+        "tier": "D",
+        "reason_codes": [
+          "Recent TDs outpacing opportunity (regression risk)",
+          "Matchup rating 0.89 below 1.10 preferred (informational only, not yet a disqualifier)",
+          "No live price -- edge/EV not evaluated"
+        ],
+        "regression_ratio": 3.571
+      },
+      "role_spot": {
+        "flag": false,
+        "role_rank": 2,
+        "l4_touches": 33,
+        "game_total": 48.5,
+        "team_spread": -3.0
+      }
+    },
+    {
       "player_id": "00-0037744",
       "player_name": "T.McBride",
       "position": "TE",
@@ -1532,45 +1571,6 @@
         "l4_touches": 39,
         "game_total": 44.5,
         "team_spread": -6.5
-      }
-    },
-    {
-      "player_id": "00-0038124",
-      "player_name": "C.Watson",
-      "position": "WR",
-      "team": "GB",
-      "opponent": "CHI",
-      "matchup": "GB @ CHI",
-      "team_implied_total": 22.5,
-      "usage": {
-        "snap_share": 0.758,
-        "rz_target_share": 0.25,
-        "inside5_carry_share": 0.0,
-        "xtd_per_game": 1.12,
-        "matchup_rating": 0.89
-      },
-      "model": {
-        "anytime_td_prob": 0.3443,
-        "fair_moneyline": 190.5,
-        "tier": "B"
-      },
-      "market": null,
-      "qualification": {
-        "qualifies": false,
-        "tier": "D",
-        "reason_codes": [
-          "Recent TDs outpacing opportunity (regression risk)",
-          "Matchup rating 0.89 below 1.10 preferred (informational only, not yet a disqualifier)",
-          "No live price -- edge/EV not evaluated"
-        ],
-        "regression_ratio": 3.571
-      },
-      "role_spot": {
-        "flag": false,
-        "role_rank": 2,
-        "l4_touches": 33,
-        "game_total": 48.5,
-        "team_spread": -3.5
       }
     },
     {
@@ -2035,52 +2035,13 @@
       }
     },
     {
-      "player_id": "00-0040735",
-      "player_name": "Luther Burden",
-      "position": "WR",
-      "team": "CHI",
-      "opponent": "GB",
-      "matchup": "CHI vs GB",
-      "team_implied_total": 26.0,
-      "usage": {
-        "snap_share": 0.68,
-        "rz_target_share": 0.25,
-        "inside5_carry_share": 0.0,
-        "xtd_per_game": 0.61,
-        "matchup_rating": 1.503
-      },
-      "model": {
-        "anytime_td_prob": 0.3132,
-        "fair_moneyline": 219.3,
-        "tier": "B"
-      },
-      "market": null,
-      "qualification": {
-        "qualifies": false,
-        "tier": "D",
-        "reason_codes": [
-          "Snap share below 70% threshold",
-          "Recent TDs outpacing opportunity (regression risk)",
-          "No live price -- edge/EV not evaluated"
-        ],
-        "regression_ratio": 3.279
-      },
-      "role_spot": {
-        "flag": false,
-        "role_rank": 4,
-        "l4_touches": 27,
-        "game_total": 48.5,
-        "team_spread": 3.5
-      }
-    },
-    {
       "player_id": "00-0040667",
       "player_name": "Matthew Golden",
       "position": "WR",
       "team": "GB",
       "opponent": "CHI",
       "matchup": "GB @ CHI",
-      "team_implied_total": 22.5,
+      "team_implied_total": 22.8,
       "usage": {
         "snap_share": 0.802,
         "rz_target_share": 0.125,
@@ -2089,8 +2050,8 @@
         "matchup_rating": 0.89
       },
       "model": {
-        "anytime_td_prob": 0.3079,
-        "fair_moneyline": 224.7,
+        "anytime_td_prob": 0.311,
+        "fair_moneyline": 221.6,
         "tier": "B"
       },
       "market": null,
@@ -2109,7 +2070,46 @@
         "role_rank": 4,
         "l4_touches": 26,
         "game_total": 48.5,
-        "team_spread": -3.5
+        "team_spread": -3.0
+      }
+    },
+    {
+      "player_id": "00-0040735",
+      "player_name": "Luther Burden",
+      "position": "WR",
+      "team": "CHI",
+      "opponent": "GB",
+      "matchup": "CHI vs GB",
+      "team_implied_total": 25.8,
+      "usage": {
+        "snap_share": 0.68,
+        "rz_target_share": 0.25,
+        "inside5_carry_share": 0.0,
+        "xtd_per_game": 0.61,
+        "matchup_rating": 1.503
+      },
+      "model": {
+        "anytime_td_prob": 0.3102,
+        "fair_moneyline": 222.4,
+        "tier": "B"
+      },
+      "market": null,
+      "qualification": {
+        "qualifies": false,
+        "tier": "D",
+        "reason_codes": [
+          "Snap share below 70% threshold",
+          "Recent TDs outpacing opportunity (regression risk)",
+          "No live price -- edge/EV not evaluated"
+        ],
+        "regression_ratio": 3.279
+      },
+      "role_spot": {
+        "flag": false,
+        "role_rank": 4,
+        "l4_touches": 27,
+        "game_total": 48.5,
+        "team_spread": 3.0
       }
     },
     {
@@ -2187,46 +2187,6 @@
         "l4_touches": 26,
         "game_total": 42.5,
         "team_spread": 7.0
-      }
-    },
-    {
-      "player_id": "00-0037258",
-      "player_name": "D.Pierce",
-      "position": "RB",
-      "team": "CHI",
-      "opponent": "GB",
-      "matchup": "CHI vs GB",
-      "team_implied_total": 26.0,
-      "usage": {
-        "snap_share": 0.61,
-        "rz_target_share": 0.25,
-        "inside5_carry_share": 0.571,
-        "xtd_per_game": 2.258,
-        "matchup_rating": 0.754
-      },
-      "model": {
-        "anytime_td_prob": 0.2991,
-        "fair_moneyline": 234.4,
-        "tier": "B"
-      },
-      "market": null,
-      "qualification": {
-        "qualifies": false,
-        "tier": "D",
-        "reason_codes": [
-          "Snap share below 70% threshold",
-          "TD projection below 30% threshold",
-          "Matchup rating 0.75 below 1.10 preferred (informational only, not yet a disqualifier)",
-          "No live price -- edge/EV not evaluated"
-        ],
-        "regression_ratio": 0.886
-      },
-      "role_spot": {
-        "flag": false,
-        "role_rank": 1,
-        "l4_touches": 52,
-        "game_total": 48.5,
-        "team_spread": 3.5
       }
     },
     {
@@ -2309,6 +2269,46 @@
         "l4_touches": 17,
         "game_total": 54.5,
         "team_spread": -3.5
+      }
+    },
+    {
+      "player_id": "00-0037258",
+      "player_name": "D.Pierce",
+      "position": "RB",
+      "team": "CHI",
+      "opponent": "GB",
+      "matchup": "CHI vs GB",
+      "team_implied_total": 25.8,
+      "usage": {
+        "snap_share": 0.61,
+        "rz_target_share": 0.25,
+        "inside5_carry_share": 0.571,
+        "xtd_per_game": 2.258,
+        "matchup_rating": 0.754
+      },
+      "model": {
+        "anytime_td_prob": 0.2961,
+        "fair_moneyline": 237.7,
+        "tier": "B"
+      },
+      "market": null,
+      "qualification": {
+        "qualifies": false,
+        "tier": "D",
+        "reason_codes": [
+          "Snap share below 70% threshold",
+          "TD projection below 30% threshold",
+          "Matchup rating 0.75 below 1.10 preferred (informational only, not yet a disqualifier)",
+          "No live price -- edge/EV not evaluated"
+        ],
+        "regression_ratio": 0.886
+      },
+      "role_spot": {
+        "flag": false,
+        "role_rank": 1,
+        "l4_touches": 52,
+        "game_total": 48.5,
+        "team_spread": 3.0
       }
     },
     {
@@ -2632,7 +2632,7 @@
       "team": "CHI",
       "opponent": "GB",
       "matchup": "CHI vs GB",
-      "team_implied_total": 26.0,
+      "team_implied_total": 25.8,
       "usage": {
         "snap_share": 0.705,
         "rz_target_share": 0.5,
@@ -2641,8 +2641,8 @@
         "matchup_rating": 1.503
       },
       "model": {
-        "anytime_td_prob": 0.2818,
-        "fair_moneyline": 254.8,
+        "anytime_td_prob": 0.279,
+        "fair_moneyline": 258.5,
         "tier": "B"
       },
       "market": null,
@@ -2660,7 +2660,7 @@
         "role_rank": 6,
         "l4_touches": 19,
         "game_total": 48.5,
-        "team_spread": 3.5
+        "team_spread": 3.0
       }
     },
     {
@@ -4207,46 +4207,6 @@
       }
     },
     {
-      "player_id": "00-0032464",
-      "player_name": "K.Raymond",
-      "position": "WR",
-      "team": "CHI",
-      "opponent": "GB",
-      "matchup": "CHI vs GB",
-      "team_implied_total": 26.0,
-      "usage": {
-        "snap_share": 0.528,
-        "rz_target_share": 0.0,
-        "inside5_carry_share": 0.0,
-        "xtd_per_game": 0.227,
-        "matchup_rating": 1.503
-      },
-      "model": {
-        "anytime_td_prob": 0.2185,
-        "fair_moneyline": 357.7,
-        "tier": "C"
-      },
-      "market": null,
-      "qualification": {
-        "qualifies": false,
-        "tier": "D",
-        "reason_codes": [
-          "Snap share below 70% threshold",
-          "TD projection below 30% threshold",
-          "No meaningful red-zone role",
-          "No live price -- edge/EV not evaluated"
-        ],
-        "regression_ratio": 4.405
-      },
-      "role_spot": {
-        "flag": false,
-        "role_rank": 5,
-        "l4_touches": 23,
-        "game_total": 48.5,
-        "team_spread": 3.5
-      }
-    },
-    {
       "player_id": "00-0034348",
       "player_name": "C.Sutton",
       "position": "WR",
@@ -4401,6 +4361,46 @@
         "l4_touches": 34,
         "game_total": 50.5,
         "team_spread": -6.0
+      }
+    },
+    {
+      "player_id": "00-0032464",
+      "player_name": "K.Raymond",
+      "position": "WR",
+      "team": "CHI",
+      "opponent": "GB",
+      "matchup": "CHI vs GB",
+      "team_implied_total": 25.8,
+      "usage": {
+        "snap_share": 0.528,
+        "rz_target_share": 0.0,
+        "inside5_carry_share": 0.0,
+        "xtd_per_game": 0.227,
+        "matchup_rating": 1.503
+      },
+      "model": {
+        "anytime_td_prob": 0.2161,
+        "fair_moneyline": 362.8,
+        "tier": "C"
+      },
+      "market": null,
+      "qualification": {
+        "qualifies": false,
+        "tier": "D",
+        "reason_codes": [
+          "Snap share below 70% threshold",
+          "TD projection below 30% threshold",
+          "No meaningful red-zone role",
+          "No live price -- edge/EV not evaluated"
+        ],
+        "regression_ratio": 4.405
+      },
+      "role_spot": {
+        "flag": false,
+        "role_rank": 5,
+        "l4_touches": 23,
+        "game_total": 48.5,
+        "team_spread": 3.0
       }
     },
     {
@@ -4600,44 +4600,6 @@
       }
     },
     {
-      "player_id": "00-0039918",
-      "player_name": "C.Williams",
-      "position": "QB",
-      "team": "CHI",
-      "opponent": "GB",
-      "matchup": "CHI vs GB",
-      "team_implied_total": 26.0,
-      "usage": {
-        "snap_share": 1.0,
-        "rz_target_share": 0.0,
-        "inside5_carry_share": 0.143,
-        "xtd_per_game": 0.524,
-        "matchup_rating": 1.503
-      },
-      "model": {
-        "anytime_td_prob": 0.2072,
-        "fair_moneyline": 382.6,
-        "tier": "C"
-      },
-      "market": null,
-      "qualification": {
-        "qualifies": false,
-        "tier": "D",
-        "reason_codes": [
-          "TD projection below 30% threshold",
-          "No live price -- edge/EV not evaluated"
-        ],
-        "regression_ratio": 1.908
-      },
-      "role_spot": {
-        "flag": false,
-        "role_rank": 6,
-        "l4_touches": 17,
-        "game_total": 48.5,
-        "team_spread": 3.5
-      }
-    },
-    {
       "player_id": "00-0040743",
       "player_name": "Tyler Shough",
       "position": "QB",
@@ -4673,6 +4635,44 @@
         "l4_touches": 23,
         "game_total": 44.5,
         "team_spread": 6.5
+      }
+    },
+    {
+      "player_id": "00-0039918",
+      "player_name": "C.Williams",
+      "position": "QB",
+      "team": "CHI",
+      "opponent": "GB",
+      "matchup": "CHI vs GB",
+      "team_implied_total": 25.8,
+      "usage": {
+        "snap_share": 1.0,
+        "rz_target_share": 0.0,
+        "inside5_carry_share": 0.143,
+        "xtd_per_game": 0.524,
+        "matchup_rating": 1.503
+      },
+      "model": {
+        "anytime_td_prob": 0.2049,
+        "fair_moneyline": 388.1,
+        "tier": "C"
+      },
+      "market": null,
+      "qualification": {
+        "qualifies": false,
+        "tier": "D",
+        "reason_codes": [
+          "TD projection below 30% threshold",
+          "No live price -- edge/EV not evaluated"
+        ],
+        "regression_ratio": 1.908
+      },
+      "role_spot": {
+        "flag": false,
+        "role_rank": 6,
+        "l4_touches": 17,
+        "game_total": 48.5,
+        "team_spread": 3.0
       }
     },
     {
@@ -5752,6 +5752,46 @@
       }
     },
     {
+      "player_id": "00-0036264",
+      "player_name": "J.Love",
+      "position": "QB",
+      "team": "GB",
+      "opponent": "CHI",
+      "matchup": "GB @ CHI",
+      "team_implied_total": 22.8,
+      "usage": {
+        "snap_share": 0.967,
+        "rz_target_share": 0.0,
+        "inside5_carry_share": 0.4,
+        "xtd_per_game": 0.888,
+        "matchup_rating": 0.89
+      },
+      "model": {
+        "anytime_td_prob": 0.1864,
+        "fair_moneyline": 436.5,
+        "tier": "C"
+      },
+      "market": null,
+      "qualification": {
+        "qualifies": false,
+        "tier": "D",
+        "reason_codes": [
+          "TD projection below 30% threshold",
+          "Recent TDs outpacing opportunity (regression risk)",
+          "Matchup rating 0.89 below 1.10 preferred (informational only, not yet a disqualifier)",
+          "No live price -- edge/EV not evaluated"
+        ],
+        "regression_ratio": 2.252
+      },
+      "role_spot": {
+        "flag": false,
+        "role_rank": 7,
+        "l4_touches": 9,
+        "game_total": 48.5,
+        "team_spread": -3.0
+      }
+    },
+    {
       "player_id": "00-0036196",
       "player_name": "G.Davis",
       "position": "WR",
@@ -5830,46 +5870,6 @@
         "l4_touches": 32,
         "game_total": 42.5,
         "team_spread": 4.5
-      }
-    },
-    {
-      "player_id": "00-0036264",
-      "player_name": "J.Love",
-      "position": "QB",
-      "team": "GB",
-      "opponent": "CHI",
-      "matchup": "GB @ CHI",
-      "team_implied_total": 22.5,
-      "usage": {
-        "snap_share": 0.967,
-        "rz_target_share": 0.0,
-        "inside5_carry_share": 0.4,
-        "xtd_per_game": 0.888,
-        "matchup_rating": 0.89
-      },
-      "model": {
-        "anytime_td_prob": 0.1842,
-        "fair_moneyline": 442.8,
-        "tier": "C"
-      },
-      "market": null,
-      "qualification": {
-        "qualifies": false,
-        "tier": "D",
-        "reason_codes": [
-          "TD projection below 30% threshold",
-          "Recent TDs outpacing opportunity (regression risk)",
-          "Matchup rating 0.89 below 1.10 preferred (informational only, not yet a disqualifier)",
-          "No live price -- edge/EV not evaluated"
-        ],
-        "regression_ratio": 2.252
-      },
-      "role_spot": {
-        "flag": false,
-        "role_rank": 7,
-        "l4_touches": 9,
-        "game_total": 48.5,
-        "team_spread": -3.5
       }
     },
     {
@@ -6671,46 +6671,6 @@
       }
     },
     {
-      "player_id": "00-0036290",
-      "player_name": "C.Kmet",
-      "position": "TE",
-      "team": "CHI",
-      "opponent": "GB",
-      "matchup": "CHI vs GB",
-      "team_implied_total": 26.0,
-      "usage": {
-        "snap_share": 0.61,
-        "rz_target_share": 0.0,
-        "inside5_carry_share": 0.0,
-        "xtd_per_game": 0.25,
-        "matchup_rating": 1.503
-      },
-      "model": {
-        "anytime_td_prob": 0.1717,
-        "fair_moneyline": 482.5,
-        "tier": "C"
-      },
-      "market": null,
-      "qualification": {
-        "qualifies": false,
-        "tier": "D",
-        "reason_codes": [
-          "Snap share below 70% threshold",
-          "TD projection below 30% threshold",
-          "No meaningful red-zone role",
-          "No live price -- edge/EV not evaluated"
-        ],
-        "regression_ratio": 0.0
-      },
-      "role_spot": {
-        "flag": false,
-        "role_rank": 8,
-        "l4_touches": 9,
-        "game_total": 48.5,
-        "team_spread": 3.5
-      }
-    },
-    {
       "player_id": "00-0039623",
       "player_name": "M.Tipton",
       "position": "WR",
@@ -6746,6 +6706,46 @@
         "l4_touches": 14,
         "game_total": 44.5,
         "team_spread": 6.5
+      }
+    },
+    {
+      "player_id": "00-0040009",
+      "player_name": "Savion Williams",
+      "position": "WR",
+      "team": "GB",
+      "opponent": "CHI",
+      "matchup": "GB @ CHI",
+      "team_implied_total": 22.8,
+      "usage": {
+        "snap_share": 0.652,
+        "rz_target_share": 0.125,
+        "inside5_carry_share": 0.0,
+        "xtd_per_game": 0.292,
+        "matchup_rating": 0.89
+      },
+      "model": {
+        "anytime_td_prob": 0.1713,
+        "fair_moneyline": 483.8,
+        "tier": "C"
+      },
+      "market": null,
+      "qualification": {
+        "qualifies": false,
+        "tier": "D",
+        "reason_codes": [
+          "Snap share below 70% threshold",
+          "TD projection below 30% threshold",
+          "Matchup rating 0.89 below 1.10 preferred (informational only, not yet a disqualifier)",
+          "No live price -- edge/EV not evaluated"
+        ],
+        "regression_ratio": 0.0
+      },
+      "role_spot": {
+        "flag": false,
+        "role_rank": 6,
+        "l4_touches": 21,
+        "game_total": 48.5,
+        "team_spread": -3.0
       }
     },
     {
@@ -6870,6 +6870,46 @@
       }
     },
     {
+      "player_id": "00-0036290",
+      "player_name": "C.Kmet",
+      "position": "TE",
+      "team": "CHI",
+      "opponent": "GB",
+      "matchup": "CHI vs GB",
+      "team_implied_total": 25.8,
+      "usage": {
+        "snap_share": 0.61,
+        "rz_target_share": 0.0,
+        "inside5_carry_share": 0.0,
+        "xtd_per_game": 0.25,
+        "matchup_rating": 1.503
+      },
+      "model": {
+        "anytime_td_prob": 0.1697,
+        "fair_moneyline": 489.4,
+        "tier": "C"
+      },
+      "market": null,
+      "qualification": {
+        "qualifies": false,
+        "tier": "D",
+        "reason_codes": [
+          "Snap share below 70% threshold",
+          "TD projection below 30% threshold",
+          "No meaningful red-zone role",
+          "No live price -- edge/EV not evaluated"
+        ],
+        "regression_ratio": 0.0
+      },
+      "role_spot": {
+        "flag": false,
+        "role_rank": 8,
+        "l4_touches": 9,
+        "game_total": 48.5,
+        "team_spread": 3.0
+      }
+    },
+    {
       "player_id": "00-0034855",
       "player_name": "B.Mayfield",
       "position": "QB",
@@ -6906,46 +6946,6 @@
         "l4_touches": 13,
         "game_total": 42.5,
         "team_spread": 3.0
-      }
-    },
-    {
-      "player_id": "00-0040009",
-      "player_name": "Savion Williams",
-      "position": "WR",
-      "team": "GB",
-      "opponent": "CHI",
-      "matchup": "GB @ CHI",
-      "team_implied_total": 22.5,
-      "usage": {
-        "snap_share": 0.652,
-        "rz_target_share": 0.125,
-        "inside5_carry_share": 0.0,
-        "xtd_per_game": 0.292,
-        "matchup_rating": 0.89
-      },
-      "model": {
-        "anytime_td_prob": 0.1693,
-        "fair_moneyline": 490.7,
-        "tier": "C"
-      },
-      "market": null,
-      "qualification": {
-        "qualifies": false,
-        "tier": "D",
-        "reason_codes": [
-          "Snap share below 70% threshold",
-          "TD projection below 30% threshold",
-          "Matchup rating 0.89 below 1.10 preferred (informational only, not yet a disqualifier)",
-          "No live price -- edge/EV not evaluated"
-        ],
-        "regression_ratio": 0.0
-      },
-      "role_spot": {
-        "flag": false,
-        "role_rank": 6,
-        "l4_touches": 21,
-        "game_total": 48.5,
-        "team_spread": -3.5
       }
     },
     {
@@ -7108,6 +7108,45 @@
       }
     },
     {
+      "player_id": "00-0038685",
+      "player_name": "C.Brooks",
+      "position": "RB",
+      "team": "GB",
+      "opponent": "CHI",
+      "matchup": "GB @ CHI",
+      "team_implied_total": 22.8,
+      "usage": {
+        "snap_share": 0.375,
+        "rz_target_share": 0.125,
+        "inside5_carry_share": 0.0,
+        "xtd_per_game": 0.459,
+        "matchup_rating": 1.123
+      },
+      "model": {
+        "anytime_td_prob": 0.1651,
+        "fair_moneyline": 505.6,
+        "tier": "C"
+      },
+      "market": null,
+      "qualification": {
+        "qualifies": false,
+        "tier": "D",
+        "reason_codes": [
+          "Snap share below 70% threshold",
+          "TD projection below 30% threshold",
+          "No live price -- edge/EV not evaluated"
+        ],
+        "regression_ratio": 2.179
+      },
+      "role_spot": {
+        "flag": false,
+        "role_rank": 5,
+        "l4_touches": 22,
+        "game_total": 48.5,
+        "team_spread": -3.0
+      }
+    },
+    {
       "player_id": "00-0038104",
       "player_name": "T.Thornton",
       "position": "WR",
@@ -7231,23 +7270,23 @@
       }
     },
     {
-      "player_id": "00-0038685",
-      "player_name": "C.Brooks",
-      "position": "RB",
+      "player_id": "00-0039146",
+      "player_name": "J.Reed",
+      "position": "WR",
       "team": "GB",
       "opponent": "CHI",
       "matchup": "GB @ CHI",
-      "team_implied_total": 22.5,
+      "team_implied_total": 22.8,
       "usage": {
-        "snap_share": 0.375,
+        "snap_share": 0.448,
         "rz_target_share": 0.125,
         "inside5_carry_share": 0.0,
-        "xtd_per_game": 0.459,
-        "matchup_rating": 1.123
+        "xtd_per_game": 0.617,
+        "matchup_rating": 0.89
       },
       "model": {
-        "anytime_td_prob": 0.1632,
-        "fair_moneyline": 512.9,
+        "anytime_td_prob": 0.1623,
+        "fair_moneyline": 516.1,
         "tier": "C"
       },
       "market": null,
@@ -7257,16 +7296,17 @@
         "reason_codes": [
           "Snap share below 70% threshold",
           "TD projection below 30% threshold",
+          "Matchup rating 0.89 below 1.10 preferred (informational only, not yet a disqualifier)",
           "No live price -- edge/EV not evaluated"
         ],
-        "regression_ratio": 2.179
+        "regression_ratio": 1.621
       },
       "role_spot": {
         "flag": false,
-        "role_rank": 5,
-        "l4_touches": 22,
+        "role_rank": 6,
+        "l4_touches": 16,
         "game_total": 48.5,
-        "team_spread": -3.5
+        "team_spread": -3.0
       }
     },
     {
@@ -7389,23 +7429,23 @@
       }
     },
     {
-      "player_id": "00-0039146",
-      "player_name": "J.Reed",
-      "position": "WR",
+      "player_id": "00-0040142",
+      "player_name": "Kaleb Johnson",
+      "position": "RB",
       "team": "GB",
       "opponent": "CHI",
       "matchup": "GB @ CHI",
-      "team_implied_total": 22.5,
+      "team_implied_total": 22.8,
       "usage": {
-        "snap_share": 0.448,
-        "rz_target_share": 0.125,
+        "snap_share": 0.245,
+        "rz_target_share": 0.0,
         "inside5_carry_share": 0.0,
-        "xtd_per_game": 0.617,
-        "matchup_rating": 0.89
+        "xtd_per_game": 1.073,
+        "matchup_rating": 1.123
       },
       "model": {
-        "anytime_td_prob": 0.1604,
-        "fair_moneyline": 523.5,
+        "anytime_td_prob": 0.1605,
+        "fair_moneyline": 522.9,
         "tier": "C"
       },
       "market": null,
@@ -7415,17 +7455,17 @@
         "reason_codes": [
           "Snap share below 70% threshold",
           "TD projection below 30% threshold",
-          "Matchup rating 0.89 below 1.10 preferred (informational only, not yet a disqualifier)",
+          "No meaningful red-zone role",
           "No live price -- edge/EV not evaluated"
         ],
-        "regression_ratio": 1.621
+        "regression_ratio": 0.0
       },
       "role_spot": {
         "flag": false,
-        "role_rank": 6,
-        "l4_touches": 16,
+        "role_rank": 3,
+        "l4_touches": 29,
         "game_total": 48.5,
-        "team_spread": -3.5
+        "team_spread": -3.0
       }
     },
     {
@@ -7506,46 +7546,6 @@
         "l4_touches": 12,
         "game_total": 47.5,
         "team_spread": 3.0
-      }
-    },
-    {
-      "player_id": "00-0040142",
-      "player_name": "Kaleb Johnson",
-      "position": "RB",
-      "team": "GB",
-      "opponent": "CHI",
-      "matchup": "GB @ CHI",
-      "team_implied_total": 22.5,
-      "usage": {
-        "snap_share": 0.245,
-        "rz_target_share": 0.0,
-        "inside5_carry_share": 0.0,
-        "xtd_per_game": 1.073,
-        "matchup_rating": 1.123
-      },
-      "model": {
-        "anytime_td_prob": 0.1586,
-        "fair_moneyline": 530.4,
-        "tier": "C"
-      },
-      "market": null,
-      "qualification": {
-        "qualifies": false,
-        "tier": "D",
-        "reason_codes": [
-          "Snap share below 70% threshold",
-          "TD projection below 30% threshold",
-          "No meaningful red-zone role",
-          "No live price -- edge/EV not evaluated"
-        ],
-        "regression_ratio": 0.0
-      },
-      "role_spot": {
-        "flag": false,
-        "role_rank": 3,
-        "l4_touches": 29,
-        "game_total": 48.5,
-        "team_spread": -3.5
       }
     },
     {
@@ -8906,45 +8906,6 @@
       }
     },
     {
-      "player_id": "00-0035298",
-      "player_name": "S.Miller",
-      "position": "WR",
-      "team": "CHI",
-      "opponent": "GB",
-      "matchup": "CHI vs GB",
-      "team_implied_total": 26.0,
-      "usage": {
-        "snap_share": 0.298,
-        "rz_target_share": 0.25,
-        "inside5_carry_share": 0.0,
-        "xtd_per_game": 0.23,
-        "matchup_rating": 1.503
-      },
-      "model": {
-        "anytime_td_prob": 0.1437,
-        "fair_moneyline": 596.0,
-        "tier": "D"
-      },
-      "market": null,
-      "qualification": {
-        "qualifies": false,
-        "tier": "D",
-        "reason_codes": [
-          "Snap share below 70% threshold",
-          "TD projection below 30% threshold",
-          "No live price -- edge/EV not evaluated"
-        ],
-        "regression_ratio": 0.0
-      },
-      "role_spot": {
-        "flag": false,
-        "role_rank": 7,
-        "l4_touches": 13,
-        "game_total": 48.5,
-        "team_spread": 3.5
-      }
-    },
-    {
       "player_id": "00-0035264",
       "player_name": "J.Stidham",
       "position": "QB",
@@ -9184,6 +9145,45 @@
         "l4_touches": 13,
         "game_total": 41.5,
         "team_spread": -3.0
+      }
+    },
+    {
+      "player_id": "00-0035298",
+      "player_name": "S.Miller",
+      "position": "WR",
+      "team": "CHI",
+      "opponent": "GB",
+      "matchup": "CHI vs GB",
+      "team_implied_total": 25.8,
+      "usage": {
+        "snap_share": 0.298,
+        "rz_target_share": 0.25,
+        "inside5_carry_share": 0.0,
+        "xtd_per_game": 0.23,
+        "matchup_rating": 1.503
+      },
+      "model": {
+        "anytime_td_prob": 0.1419,
+        "fair_moneyline": 604.5,
+        "tier": "D"
+      },
+      "market": null,
+      "qualification": {
+        "qualifies": false,
+        "tier": "D",
+        "reason_codes": [
+          "Snap share below 70% threshold",
+          "TD projection below 30% threshold",
+          "No live price -- edge/EV not evaluated"
+        ],
+        "regression_ratio": 0.0
+      },
+      "role_spot": {
+        "flag": false,
+        "role_rank": 7,
+        "l4_touches": 13,
+        "game_total": 48.5,
+        "team_spread": 3.0
       }
     },
     {
@@ -9827,46 +9827,6 @@
       }
     },
     {
-      "player_id": "00-0038440",
-      "player_name": "Zavier Scott",
-      "position": "RB",
-      "team": "CHI",
-      "opponent": "GB",
-      "matchup": "CHI vs GB",
-      "team_implied_total": 26.0,
-      "usage": {
-        "snap_share": 0.125,
-        "rz_target_share": 0.25,
-        "inside5_carry_share": 0.0,
-        "xtd_per_game": 0.3,
-        "matchup_rating": 0.754
-      },
-      "model": {
-        "anytime_td_prob": 0.1378,
-        "fair_moneyline": 625.7,
-        "tier": "D"
-      },
-      "market": null,
-      "qualification": {
-        "qualifies": false,
-        "tier": "D",
-        "reason_codes": [
-          "Snap share below 70% threshold",
-          "TD projection below 30% threshold",
-          "Matchup rating 0.75 below 1.10 preferred (informational only, not yet a disqualifier)",
-          "No live price -- edge/EV not evaluated"
-        ],
-        "regression_ratio": 0.0
-      },
-      "role_spot": {
-        "flag": false,
-        "role_rank": 26,
-        "l4_touches": 0,
-        "game_total": 48.5,
-        "team_spread": 3.5
-      }
-    },
-    {
       "player_id": "00-0033217",
       "player_name": "M.Alie-Cox",
       "position": "TE",
@@ -9904,6 +9864,46 @@
         "l4_touches": 6,
         "game_total": 53.5,
         "team_spread": -7.5
+      }
+    },
+    {
+      "player_id": "00-0039144",
+      "player_name": "L.Musgrave",
+      "position": "TE",
+      "team": "GB",
+      "opponent": "CHI",
+      "matchup": "GB @ CHI",
+      "team_implied_total": 22.8,
+      "usage": {
+        "snap_share": 0.62,
+        "rz_target_share": 0.125,
+        "inside5_carry_share": 0.0,
+        "xtd_per_game": 0.25,
+        "matchup_rating": 0.89
+      },
+      "model": {
+        "anytime_td_prob": 0.1372,
+        "fair_moneyline": 628.8,
+        "tier": "D"
+      },
+      "market": null,
+      "qualification": {
+        "qualifies": false,
+        "tier": "D",
+        "reason_codes": [
+          "Snap share below 70% threshold",
+          "TD projection below 30% threshold",
+          "Matchup rating 0.89 below 1.10 preferred (informational only, not yet a disqualifier)",
+          "No live price -- edge/EV not evaluated"
+        ],
+        "regression_ratio": 0.0
+      },
+      "role_spot": {
+        "flag": false,
+        "role_rank": 7,
+        "l4_touches": 14,
+        "game_total": 48.5,
+        "team_spread": -3.0
       }
     },
     {
@@ -10065,6 +10065,46 @@
       }
     },
     {
+      "player_id": "00-0038440",
+      "player_name": "Zavier Scott",
+      "position": "RB",
+      "team": "CHI",
+      "opponent": "GB",
+      "matchup": "CHI vs GB",
+      "team_implied_total": 25.8,
+      "usage": {
+        "snap_share": 0.125,
+        "rz_target_share": 0.25,
+        "inside5_carry_share": 0.0,
+        "xtd_per_game": 0.3,
+        "matchup_rating": 0.754
+      },
+      "model": {
+        "anytime_td_prob": 0.1361,
+        "fair_moneyline": 634.6,
+        "tier": "D"
+      },
+      "market": null,
+      "qualification": {
+        "qualifies": false,
+        "tier": "D",
+        "reason_codes": [
+          "Snap share below 70% threshold",
+          "TD projection below 30% threshold",
+          "Matchup rating 0.75 below 1.10 preferred (informational only, not yet a disqualifier)",
+          "No live price -- edge/EV not evaluated"
+        ],
+        "regression_ratio": 0.0
+      },
+      "role_spot": {
+        "flag": false,
+        "role_rank": 26,
+        "l4_touches": 0,
+        "game_total": 48.5,
+        "team_spread": 3.0
+      }
+    },
+    {
       "player_id": "00-0037614",
       "player_name": "J.Metchie",
       "position": "WR",
@@ -10186,23 +10226,23 @@
       }
     },
     {
-      "player_id": "00-0039144",
-      "player_name": "L.Musgrave",
-      "position": "TE",
+      "player_id": "00-0040388",
+      "player_name": "Jakobie Keeney-James",
+      "position": "WR",
       "team": "GB",
       "opponent": "CHI",
       "matchup": "GB @ CHI",
-      "team_implied_total": 22.5,
+      "team_implied_total": 22.8,
       "usage": {
-        "snap_share": 0.62,
-        "rz_target_share": 0.125,
+        "snap_share": 0.94,
+        "rz_target_share": 0.0,
         "inside5_carry_share": 0.0,
-        "xtd_per_game": 0.25,
+        "xtd_per_game": 0.02,
         "matchup_rating": 0.89
       },
       "model": {
-        "anytime_td_prob": 0.1355,
-        "fair_moneyline": 637.8,
+        "anytime_td_prob": 0.1348,
+        "fair_moneyline": 641.9,
         "tier": "D"
       },
       "market": null,
@@ -10210,8 +10250,8 @@
         "qualifies": false,
         "tier": "D",
         "reason_codes": [
-          "Snap share below 70% threshold",
           "TD projection below 30% threshold",
+          "No meaningful red-zone role",
           "Matchup rating 0.89 below 1.10 preferred (informational only, not yet a disqualifier)",
           "No live price -- edge/EV not evaluated"
         ],
@@ -10220,49 +10260,9 @@
       "role_spot": {
         "flag": false,
         "role_rank": 7,
-        "l4_touches": 14,
-        "game_total": 48.5,
-        "team_spread": -3.5
-      }
-    },
-    {
-      "player_id": "00-0040277",
-      "player_name": "Jahdae Walker",
-      "position": "WR",
-      "team": "CHI",
-      "opponent": "GB",
-      "matchup": "CHI vs GB",
-      "team_implied_total": 26.0,
-      "usage": {
-        "snap_share": 0.205,
-        "rz_target_share": 0.0,
-        "inside5_carry_share": 0.0,
-        "xtd_per_game": 0.31,
-        "matchup_rating": 1.503
-      },
-      "model": {
-        "anytime_td_prob": 0.1348,
-        "fair_moneyline": 641.6,
-        "tier": "D"
-      },
-      "market": null,
-      "qualification": {
-        "qualifies": false,
-        "tier": "D",
-        "reason_codes": [
-          "Snap share below 70% threshold",
-          "TD projection below 30% threshold",
-          "No meaningful red-zone role",
-          "No live price -- edge/EV not evaluated"
-        ],
-        "regression_ratio": 3.226
-      },
-      "role_spot": {
-        "flag": false,
-        "role_rank": 10,
         "l4_touches": 2,
         "game_total": 48.5,
-        "team_spread": 3.5
+        "team_spread": -3.0
       }
     },
     {
@@ -10385,6 +10385,46 @@
       }
     },
     {
+      "player_id": "00-0040628",
+      "player_name": "Drake Dabney",
+      "position": "TE",
+      "team": "GB",
+      "opponent": "CHI",
+      "matchup": "GB @ CHI",
+      "team_implied_total": 22.8,
+      "usage": {
+        "snap_share": 0.88,
+        "rz_target_share": 0.0,
+        "inside5_carry_share": 0.0,
+        "xtd_per_game": 0.18,
+        "matchup_rating": 0.89
+      },
+      "model": {
+        "anytime_td_prob": 0.1339,
+        "fair_moneyline": 647.0,
+        "tier": "D"
+      },
+      "market": null,
+      "qualification": {
+        "qualifies": false,
+        "tier": "D",
+        "reason_codes": [
+          "TD projection below 30% threshold",
+          "No meaningful red-zone role",
+          "Matchup rating 0.89 below 1.10 preferred (informational only, not yet a disqualifier)",
+          "No live price -- edge/EV not evaluated"
+        ],
+        "regression_ratio": 0.0
+      },
+      "role_spot": {
+        "flag": false,
+        "role_rank": 8,
+        "l4_touches": 2,
+        "game_total": 48.5,
+        "team_spread": -3.0
+      }
+    },
+    {
       "player_id": "00-0039875",
       "player_name": "R.Davis",
       "position": "RB",
@@ -10466,6 +10506,46 @@
       }
     },
     {
+      "player_id": "00-0040277",
+      "player_name": "Jahdae Walker",
+      "position": "WR",
+      "team": "CHI",
+      "opponent": "GB",
+      "matchup": "CHI vs GB",
+      "team_implied_total": 25.8,
+      "usage": {
+        "snap_share": 0.205,
+        "rz_target_share": 0.0,
+        "inside5_carry_share": 0.0,
+        "xtd_per_game": 0.31,
+        "matchup_rating": 1.503
+      },
+      "model": {
+        "anytime_td_prob": 0.1332,
+        "fair_moneyline": 650.8,
+        "tier": "D"
+      },
+      "market": null,
+      "qualification": {
+        "qualifies": false,
+        "tier": "D",
+        "reason_codes": [
+          "Snap share below 70% threshold",
+          "TD projection below 30% threshold",
+          "No meaningful red-zone role",
+          "No live price -- edge/EV not evaluated"
+        ],
+        "regression_ratio": 3.226
+      },
+      "role_spot": {
+        "flag": false,
+        "role_rank": 10,
+        "l4_touches": 2,
+        "game_total": 48.5,
+        "team_spread": 3.0
+      }
+    },
+    {
       "player_id": "00-0034270",
       "player_name": "T.Conklin",
       "position": "TE",
@@ -10503,46 +10583,6 @@
         "l4_touches": 4,
         "game_total": 50.5,
         "team_spread": 6.0
-      }
-    },
-    {
-      "player_id": "00-0040388",
-      "player_name": "Jakobie Keeney-James",
-      "position": "WR",
-      "team": "GB",
-      "opponent": "CHI",
-      "matchup": "GB @ CHI",
-      "team_implied_total": 22.5,
-      "usage": {
-        "snap_share": 0.94,
-        "rz_target_share": 0.0,
-        "inside5_carry_share": 0.0,
-        "xtd_per_game": 0.02,
-        "matchup_rating": 0.89
-      },
-      "model": {
-        "anytime_td_prob": 0.1331,
-        "fair_moneyline": 651.1,
-        "tier": "D"
-      },
-      "market": null,
-      "qualification": {
-        "qualifies": false,
-        "tier": "D",
-        "reason_codes": [
-          "TD projection below 30% threshold",
-          "No meaningful red-zone role",
-          "Matchup rating 0.89 below 1.10 preferred (informational only, not yet a disqualifier)",
-          "No live price -- edge/EV not evaluated"
-        ],
-        "regression_ratio": 0.0
-      },
-      "role_spot": {
-        "flag": false,
-        "role_rank": 7,
-        "l4_touches": 2,
-        "game_total": 48.5,
-        "team_spread": -3.5
       }
     },
     {
@@ -10623,46 +10663,6 @@
         "l4_touches": 6,
         "game_total": 52.5,
         "team_spread": -3.0
-      }
-    },
-    {
-      "player_id": "00-0040628",
-      "player_name": "Drake Dabney",
-      "position": "TE",
-      "team": "GB",
-      "opponent": "CHI",
-      "matchup": "GB @ CHI",
-      "team_implied_total": 22.5,
-      "usage": {
-        "snap_share": 0.88,
-        "rz_target_share": 0.0,
-        "inside5_carry_share": 0.0,
-        "xtd_per_game": 0.18,
-        "matchup_rating": 0.89
-      },
-      "model": {
-        "anytime_td_prob": 0.1322,
-        "fair_moneyline": 656.2,
-        "tier": "D"
-      },
-      "market": null,
-      "qualification": {
-        "qualifies": false,
-        "tier": "D",
-        "reason_codes": [
-          "TD projection below 30% threshold",
-          "No meaningful red-zone role",
-          "Matchup rating 0.89 below 1.10 preferred (informational only, not yet a disqualifier)",
-          "No live price -- edge/EV not evaluated"
-        ],
-        "regression_ratio": 0.0
-      },
-      "role_spot": {
-        "flag": false,
-        "role_rank": 8,
-        "l4_touches": 2,
-        "game_total": 48.5,
-        "team_spread": -3.5
       }
     },
     {
@@ -11506,6 +11506,46 @@
       }
     },
     {
+      "player_id": "00-0037091",
+      "player_name": "B.Melton",
+      "position": "WR",
+      "team": "GB",
+      "opponent": "CHI",
+      "matchup": "GB @ CHI",
+      "team_implied_total": 22.8,
+      "usage": {
+        "snap_share": 0.323,
+        "rz_target_share": 0.25,
+        "inside5_carry_share": 0.0,
+        "xtd_per_game": 0.554,
+        "matchup_rating": 0.89
+      },
+      "model": {
+        "anytime_td_prob": 0.1262,
+        "fair_moneyline": 692.3,
+        "tier": "D"
+      },
+      "market": null,
+      "qualification": {
+        "qualifies": false,
+        "tier": "D",
+        "reason_codes": [
+          "Snap share below 70% threshold",
+          "TD projection below 30% threshold",
+          "Matchup rating 0.89 below 1.10 preferred (informational only, not yet a disqualifier)",
+          "No live price -- edge/EV not evaluated"
+        ],
+        "regression_ratio": 1.805
+      },
+      "role_spot": {
+        "flag": false,
+        "role_rank": 8,
+        "l4_touches": 9,
+        "game_total": 48.5,
+        "team_spread": -3.0
+      }
+    },
+    {
       "player_id": "00-0040244",
       "player_name": "Moliki Matavao",
       "position": "TE",
@@ -11784,46 +11824,6 @@
         "l4_touches": 5,
         "game_total": 42.5,
         "team_spread": 3.0
-      }
-    },
-    {
-      "player_id": "00-0037091",
-      "player_name": "B.Melton",
-      "position": "WR",
-      "team": "GB",
-      "opponent": "CHI",
-      "matchup": "GB @ CHI",
-      "team_implied_total": 22.5,
-      "usage": {
-        "snap_share": 0.323,
-        "rz_target_share": 0.25,
-        "inside5_carry_share": 0.0,
-        "xtd_per_game": 0.554,
-        "matchup_rating": 0.89
-      },
-      "model": {
-        "anytime_td_prob": 0.1247,
-        "fair_moneyline": 702.1,
-        "tier": "D"
-      },
-      "market": null,
-      "qualification": {
-        "qualifies": false,
-        "tier": "D",
-        "reason_codes": [
-          "Snap share below 70% threshold",
-          "TD projection below 30% threshold",
-          "Matchup rating 0.89 below 1.10 preferred (informational only, not yet a disqualifier)",
-          "No live price -- edge/EV not evaluated"
-        ],
-        "regression_ratio": 1.805
-      },
-      "role_spot": {
-        "flag": false,
-        "role_rank": 8,
-        "l4_touches": 9,
-        "game_total": 48.5,
-        "team_spread": -3.5
       }
     },
     {
@@ -12305,6 +12305,47 @@
       }
     },
     {
+      "player_id": "00-0038589",
+      "player_name": "J.Whyle",
+      "position": "TE",
+      "team": "GB",
+      "opponent": "CHI",
+      "matchup": "GB @ CHI",
+      "team_implied_total": 22.8,
+      "usage": {
+        "snap_share": 0.532,
+        "rz_target_share": 0.0,
+        "inside5_carry_share": 0.0,
+        "xtd_per_game": 0.04,
+        "matchup_rating": 0.89
+      },
+      "model": {
+        "anytime_td_prob": 0.1199,
+        "fair_moneyline": 734.2,
+        "tier": "D"
+      },
+      "market": null,
+      "qualification": {
+        "qualifies": false,
+        "tier": "D",
+        "reason_codes": [
+          "Snap share below 70% threshold",
+          "TD projection below 30% threshold",
+          "No meaningful red-zone role",
+          "Matchup rating 0.89 below 1.10 preferred (informational only, not yet a disqualifier)",
+          "No live price -- edge/EV not evaluated"
+        ],
+        "regression_ratio": 0.0
+      },
+      "role_spot": {
+        "flag": false,
+        "role_rank": 6,
+        "l4_touches": 4,
+        "game_total": 48.5,
+        "team_spread": -3.0
+      }
+    },
+    {
       "player_id": "00-0038547",
       "player_name": "L.Schoonmaker",
       "position": "TE",
@@ -12626,23 +12667,23 @@
       }
     },
     {
-      "player_id": "00-0038589",
-      "player_name": "J.Whyle",
-      "position": "TE",
+      "player_id": "00-0038090",
+      "player_name": "S.Moore",
+      "position": "WR",
       "team": "GB",
       "opponent": "CHI",
       "matchup": "GB @ CHI",
-      "team_implied_total": 22.5,
+      "team_implied_total": 22.8,
       "usage": {
-        "snap_share": 0.532,
-        "rz_target_share": 0.0,
+        "snap_share": 0.3,
+        "rz_target_share": 0.25,
         "inside5_carry_share": 0.0,
-        "xtd_per_game": 0.04,
+        "xtd_per_game": 0.63,
         "matchup_rating": 0.89
       },
       "model": {
-        "anytime_td_prob": 0.1184,
-        "fair_moneyline": 744.7,
+        "anytime_td_prob": 0.1182,
+        "fair_moneyline": 746.0,
         "tier": "D"
       },
       "market": null,
@@ -12652,7 +12693,6 @@
         "reason_codes": [
           "Snap share below 70% threshold",
           "TD projection below 30% threshold",
-          "No meaningful red-zone role",
           "Matchup rating 0.89 below 1.10 preferred (informational only, not yet a disqualifier)",
           "No live price -- edge/EV not evaluated"
         ],
@@ -12660,10 +12700,10 @@
       },
       "role_spot": {
         "flag": false,
-        "role_rank": 6,
-        "l4_touches": 4,
+        "role_rank": 11,
+        "l4_touches": 1,
         "game_total": 48.5,
-        "team_spread": -3.5
+        "team_spread": -3.0
       }
     },
     {
@@ -12703,46 +12743,6 @@
         "l4_touches": 1,
         "game_total": 53.5,
         "team_spread": -7.5
-      }
-    },
-    {
-      "player_id": "00-0038090",
-      "player_name": "S.Moore",
-      "position": "WR",
-      "team": "GB",
-      "opponent": "CHI",
-      "matchup": "GB @ CHI",
-      "team_implied_total": 22.5,
-      "usage": {
-        "snap_share": 0.3,
-        "rz_target_share": 0.25,
-        "inside5_carry_share": 0.0,
-        "xtd_per_game": 0.63,
-        "matchup_rating": 0.89
-      },
-      "model": {
-        "anytime_td_prob": 0.1167,
-        "fair_moneyline": 756.6,
-        "tier": "D"
-      },
-      "market": null,
-      "qualification": {
-        "qualifies": false,
-        "tier": "D",
-        "reason_codes": [
-          "Snap share below 70% threshold",
-          "TD projection below 30% threshold",
-          "Matchup rating 0.89 below 1.10 preferred (informational only, not yet a disqualifier)",
-          "No live price -- edge/EV not evaluated"
-        ],
-        "regression_ratio": 0.0
-      },
-      "role_spot": {
-        "flag": false,
-        "role_rank": 11,
-        "l4_touches": 1,
-        "game_total": 48.5,
-        "team_spread": -3.5
       }
     },
     {
@@ -13266,6 +13266,47 @@
       }
     },
     {
+      "player_id": "00-0033858",
+      "player_name": "J.Smith",
+      "position": "TE",
+      "team": "GB",
+      "opponent": "CHI",
+      "matchup": "GB @ CHI",
+      "team_implied_total": 22.8,
+      "usage": {
+        "snap_share": 0.412,
+        "rz_target_share": 0.0,
+        "inside5_carry_share": 0.0,
+        "xtd_per_game": 0.05,
+        "matchup_rating": 0.89
+      },
+      "model": {
+        "anytime_td_prob": 0.1135,
+        "fair_moneyline": 781.4,
+        "tier": "D"
+      },
+      "market": null,
+      "qualification": {
+        "qualifies": false,
+        "tier": "D",
+        "reason_codes": [
+          "Snap share below 70% threshold",
+          "TD projection below 30% threshold",
+          "No meaningful red-zone role",
+          "Matchup rating 0.89 below 1.10 preferred (informational only, not yet a disqualifier)",
+          "No live price -- edge/EV not evaluated"
+        ],
+        "regression_ratio": 0.0
+      },
+      "role_spot": {
+        "flag": false,
+        "role_rank": 10,
+        "l4_touches": 5,
+        "game_total": 48.5,
+        "team_spread": -3.0
+      }
+    },
+    {
       "player_id": "00-0036133",
       "player_name": "J.Proche",
       "position": "WR",
@@ -13425,47 +13466,6 @@
         "l4_touches": 5,
         "game_total": 52.5,
         "team_spread": -3.0
-      }
-    },
-    {
-      "player_id": "00-0033858",
-      "player_name": "J.Smith",
-      "position": "TE",
-      "team": "GB",
-      "opponent": "CHI",
-      "matchup": "GB @ CHI",
-      "team_implied_total": 22.5,
-      "usage": {
-        "snap_share": 0.412,
-        "rz_target_share": 0.0,
-        "inside5_carry_share": 0.0,
-        "xtd_per_game": 0.05,
-        "matchup_rating": 0.89
-      },
-      "model": {
-        "anytime_td_prob": 0.112,
-        "fair_moneyline": 792.5,
-        "tier": "D"
-      },
-      "market": null,
-      "qualification": {
-        "qualifies": false,
-        "tier": "D",
-        "reason_codes": [
-          "Snap share below 70% threshold",
-          "TD projection below 30% threshold",
-          "No meaningful red-zone role",
-          "Matchup rating 0.89 below 1.10 preferred (informational only, not yet a disqualifier)",
-          "No live price -- edge/EV not evaluated"
-        ],
-        "regression_ratio": 0.0
-      },
-      "role_spot": {
-        "flag": false,
-        "role_rank": 10,
-        "l4_touches": 5,
-        "game_total": 48.5,
-        "team_spread": -3.5
       }
     },
     {

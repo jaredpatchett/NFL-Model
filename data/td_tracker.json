@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-24T23:21:47.000848+00:00",
+  "generated_at": "2026-12-25T19:07:16.445806+00:00",
   "season": 2026,
-  "through_week": 15,
+  "through_week": 16,
   "statuses": {
     "spot": {
-      "bets": 240,
+      "bets": 242,
       "wins": 66,
-      "losses": 174,
-      "units": 42.45,
-      "roi": 0.1769
+      "losses": 176,
+      "units": 40.45,
+      "roi": 0.1672
     },
     "official": {
       "bets": 41,
@@ -175,6 +175,16 @@
       "roi": -0.8167,
       "running": 42.45,
       "backfilled": false
+    },
+    {
+      "week": 16,
+      "bets": 2,
+      "wins": 0,
+      "losses": 2,
+      "units": -2.0,
+      "roi": -1.0,
+      "running": 40.45,
+      "backfilled": false
     }
   ],
   "edge_split": {
@@ -192,11 +202,11 @@
           "roi": 0.7773
         },
         "test": {
-          "bets": 3,
+          "bets": 4,
           "wins": 1,
-          "losses": 2,
-          "units": 0.85,
-          "roi": 0.2833
+          "losses": 3,
+          "units": -0.15,
+          "roi": -0.0375
         }
       },
       {
@@ -210,16 +220,44 @@
           "roi": -0.1295
         },
         "test": {
-          "bets": 18,
+          "bets": 19,
           "wins": 0,
-          "losses": 18,
-          "units": -18.0,
+          "losses": 19,
+          "units": -19.0,
           "roi": -1.0
         }
       }
     ]
   },
   "spot_picks": [
+    {
+      "week": 16,
+      "player": "Nico Collins",
+      "position": "WR",
+      "team": "HOU",
+      "opponent": "PHI",
+      "price": 175,
+      "result": "L",
+      "units": -1.0,
+      "role_rank": 3,
+      "backfilled": false,
+      "edge": -0.1102,
+      "focus": false
+    },
+    {
+      "week": 16,
+      "player": "DeVonta Smith",
+      "position": "WR",
+      "team": "PHI",
+      "opponent": "HOU",
+      "price": 240,
+      "result": "L",
+      "units": -1.0,
+      "role_rank": 2,
+      "backfilled": false,
+      "edge": -0.0187,
+      "focus": true
+    },
     {
       "week": 15,
       "player": "DeVonta Smith",
@@ -3596,11 +3634,11 @@
         },
         {
           "bucket": "WR",
-          "bets": 109,
+          "bets": 111,
           "wins": 32,
-          "losses": 77,
-          "units": 12.8,
-          "roi": 0.1174
+          "losses": 79,
+          "units": 10.8,
+          "roi": 0.0973
         },
         {
           "bucket": "TE",
@@ -3626,19 +3664,19 @@
       "rows": [
         {
           "bucket": "Under +200",
-          "bets": 42,
+          "bets": 43,
           "wins": 19,
-          "losses": 23,
-          "units": 6.35,
-          "roi": 0.1512
+          "losses": 24,
+          "units": 5.35,
+          "roi": 0.1245
         },
         {
           "bucket": "+200 to +299",
-          "bets": 53,
+          "bets": 54,
           "wins": 16,
-          "losses": 37,
-          "units": 1.45,
-          "roi": 0.0274
+          "losses": 38,
+          "units": 0.45,
+          "roi": 0.0083
         },
         {
           "bucket": "+300 to +399",
@@ -3672,19 +3710,19 @@
       "rows": [
         {
           "bucket": "#2 option",
-          "bets": 121,
+          "bets": 122,
           "wins": 35,
-          "losses": 86,
-          "units": 7.75,
-          "roi": 0.0641
+          "losses": 87,
+          "units": 6.75,
+          "roi": 0.0553
         },
         {
           "bucket": "#3 option",
-          "bets": 119,
+          "bets": 120,
           "wins": 31,
-          "losses": 88,
-          "units": 34.7,
-          "roi": 0.2916
+          "losses": 89,
+          "units": 33.7,
+          "roi": 0.2808
         }
       ]
     },
@@ -3694,11 +3732,11 @@
       "rows": [
         {
           "bucket": "Low total",
-          "bets": 147,
+          "bets": 149,
           "wins": 37,
-          "losses": 110,
-          "units": 13.85,
-          "roi": 0.0942
+          "losses": 112,
+          "units": 11.85,
+          "roi": 0.0795
         },
         {
           "bucket": "Big underdog",
@@ -3724,19 +3762,19 @@
       "rows": [
         {
           "bucket": "Edge below -5%",
-          "bets": 68,
+          "bets": 69,
           "wins": 19,
-          "losses": 49,
-          "units": -12.45,
-          "roi": -0.1831
+          "losses": 50,
+          "units": -13.45,
+          "roi": -0.1949
         },
         {
           "bucket": "Edge -5% to 0%",
-          "bets": 72,
+          "bets": 73,
           "wins": 27,
-          "losses": 45,
-          "units": 36.65,
-          "roi": 0.509
+          "losses": 46,
+          "units": 35.65,
+          "roi": 0.4884
         },
         {
           "bucket": "Edge 0% to +3%",
@@ -3776,7 +3814,7 @@
       "role_rank": 3,
       "game_total": 38.5,
       "team_spread": 3.5,
-      "model_prob": 0.469,
+      "model_prob": 0.4685,
       "edge": null,
       "focus": false,
       "spot_records": [
@@ -3784,31 +3822,31 @@
           "dim": "position",
           "label": "Position",
           "bucket": "WR",
-          "bets": 109,
+          "bets": 111,
           "wins": 32,
-          "losses": 77,
-          "units": 12.8,
-          "roi": 0.1174
+          "losses": 79,
+          "units": 10.8,
+          "roi": 0.0973
         },
         {
           "dim": "rank",
           "label": "Role",
           "bucket": "#3 option",
-          "bets": 119,
+          "bets": 120,
           "wins": 31,
-          "losses": 88,
-          "units": 34.7,
-          "roi": 0.2916
+          "losses": 89,
+          "units": 33.7,
+          "roi": 0.2808
         },
         {
           "dim": "context",
           "label": "Game",
           "bucket": "Low total",
-          "bets": 147,
+          "bets": 149,
           "wins": 37,
-          "losses": 110,
-          "units": 13.85,
-          "roi": 0.0942
+          "losses": 112,
+          "units": 11.85,
+          "roi": 0.0795
         }
       ]
     },
@@ -3821,8 +3859,8 @@
       "price": null,
       "role_rank": 3,
       "game_total": 53.5,
-      "team_spread": -7.5,
-      "model_prob": 0.2931,
+      "team_spread": -8.5,
+      "model_prob": 0.2849,
       "edge": null,
       "focus": false,
       "spot_records": [
@@ -3840,11 +3878,11 @@
           "dim": "rank",
           "label": "Role",
           "bucket": "#3 option",
-          "bets": 119,
+          "bets": 120,
           "wins": 31,
-          "losses": 88,
-          "units": 34.7,
-          "roi": 0.2916
+          "losses": 89,
+          "units": 33.7,
+          "roi": 0.2808
         },
         {
           "dim": "context",
@@ -3868,7 +3906,7 @@
       "role_rank": 2,
       "game_total": 35.5,
       "team_spread": -6.5,
-      "model_prob": 0.2726,
+      "model_prob": 0.2816,
       "edge": null,
       "focus": false,
       "spot_records": [
@@ -3876,31 +3914,31 @@
           "dim": "position",
           "label": "Position",
           "bucket": "WR",
-          "bets": 109,
+          "bets": 111,
           "wins": 32,
-          "losses": 77,
-          "units": 12.8,
-          "roi": 0.1174
+          "losses": 79,
+          "units": 10.8,
+          "roi": 0.0973
         },
         {
           "dim": "rank",
           "label": "Role",
           "bucket": "#2 option",
-          "bets": 121,
+          "bets": 122,
           "wins": 35,
-          "losses": 86,
-          "units": 7.75,
-          "roi": 0.0641
+          "losses": 87,
+          "units": 6.75,
+          "roi": 0.0553
         },
         {
           "dim": "context",
           "label": "Game",
           "bucket": "Low total",
-          "bets": 147,
+          "bets": 149,
           "wins": 37,
-          "losses": 110,
-          "units": 13.85,
-          "roi": 0.0942
+          "losses": 112,
+          "units": 11.85,
+          "roi": 0.0795
         }
       ]
     },
@@ -3914,7 +3952,7 @@
       "role_rank": 3,
       "game_total": 35.5,
       "team_spread": 6.5,
-      "model_prob": 0.2455,
+      "model_prob": 0.2471,
       "edge": null,
       "focus": false,
       "spot_records": [
@@ -3922,31 +3960,31 @@
           "dim": "position",
           "label": "Position",
           "bucket": "WR",
-          "bets": 109,
+          "bets": 111,
           "wins": 32,
-          "losses": 77,
-          "units": 12.8,
-          "roi": 0.1174
+          "losses": 79,
+          "units": 10.8,
+          "roi": 0.0973
         },
         {
           "dim": "rank",
           "label": "Role",
           "bucket": "#3 option",
-          "bets": 119,
+          "bets": 120,
           "wins": 31,
-          "losses": 88,
-          "units": 34.7,
-          "roi": 0.2916
+          "losses": 89,
+          "units": 33.7,
+          "roi": 0.2808
         },
         {
           "dim": "context",
           "label": "Game",
           "bucket": "Low total",
-          "bets": 147,
+          "bets": 149,
           "wins": 37,
-          "losses": 110,
-          "units": 13.85,
-          "roi": 0.0942
+          "losses": 112,
+          "units": 11.85,
+          "roi": 0.0795
         }
       ]
     },
@@ -3960,7 +3998,7 @@
       "role_rank": 2,
       "game_total": 38.5,
       "team_spread": 3.5,
-      "model_prob": 0.2422,
+      "model_prob": 0.244,
       "edge": null,
       "focus": false,
       "spot_records": [
@@ -3978,21 +4016,21 @@
           "dim": "rank",
           "label": "Role",
           "bucket": "#2 option",
-          "bets": 121,
+          "bets": 122,
           "wins": 35,
-          "losses": 86,
-          "units": 7.75,
-          "roi": 0.0641
+          "losses": 87,
+          "units": 6.75,
+          "roi": 0.0553
         },
         {
           "dim": "context",
           "label": "Game",
           "bucket": "Low total",
-          "bets": 147,
+          "bets": 149,
           "wins": 37,
-          "losses": 110,
-          "units": 13.85,
-          "roi": 0.0942
+          "losses": 112,
+          "units": 11.85,
+          "roi": 0.0795
         }
       ]
     },
@@ -4006,7 +4044,7 @@
       "role_rank": 3,
       "game_total": 42.5,
       "team_spread": -7.0,
-      "model_prob": 0.1892,
+      "model_prob": 0.1884,
       "edge": null,
       "focus": false,
       "spot_records": [
@@ -4014,21 +4052,21 @@
           "dim": "position",
           "label": "Position",
           "bucket": "WR",
-          "bets": 109,
+          "bets": 111,
           "wins": 32,
-          "losses": 77,
-          "units": 12.8,
-          "roi": 0.1174
+          "losses": 79,
+          "units": 10.8,
+          "roi": 0.0973
         },
         {
           "dim": "rank",
           "label": "Role",
           "bucket": "#3 option",
-          "bets": 119,
+          "bets": 120,
           "wins": 31,
-          "losses": 88,
-          "units": 34.7,
-          "roi": 0.2916
+          "losses": 89,
+          "units": 33.7,
+          "roi": 0.2808
         },
         {
           "dim": "context",
@@ -4052,7 +4090,7 @@
       "role_rank": 2,
       "game_total": 35.5,
       "team_spread": 6.5,
-      "model_prob": 0.1357,
+      "model_prob": 0.1385,
       "edge": null,
       "focus": false,
       "spot_records": [
@@ -4070,21 +4108,21 @@
           "dim": "rank",
           "label": "Role",
           "bucket": "#2 option",
-          "bets": 121,
+          "bets": 122,
           "wins": 35,
-          "losses": 86,
-          "units": 7.75,
-          "roi": 0.0641
+          "losses": 87,
+          "units": 6.75,
+          "roi": 0.0553
         },
         {
           "dim": "context",
           "label": "Game",
           "bucket": "Low total",
-          "bets": 147,
+          "bets": 149,
           "wins": 37,
-          "losses": 110,
-          "units": 13.85,
-          "roi": 0.0942
+          "losses": 112,
+          "units": 11.85,
+          "roi": 0.0795
         }
       ]
     },
@@ -4098,7 +4136,7 @@
       "role_rank": 3,
       "game_total": 35.5,
       "team_spread": -6.5,
-      "model_prob": 0.1302,
+      "model_prob": 0.1321,
       "edge": null,
       "focus": false,
       "spot_records": [
@@ -4116,21 +4154,21 @@
           "dim": "rank",
           "label": "Role",
           "bucket": "#3 option",
-          "bets": 119,
+          "bets": 120,
           "wins": 31,
-          "losses": 88,
-          "units": 34.7,
-          "roi": 0.2916
+          "losses": 89,
+          "units": 33.7,
+          "roi": 0.2808
         },
         {
           "dim": "context",
           "label": "Game",
           "bucket": "Low total",
-          "bets": 147,
+          "bets": 149,
           "wins": 37,
-          "losses": 110,
-          "units": 13.85,
-          "roi": 0.0942
+          "losses": 112,
+          "units": 11.85,
+          "roi": 0.0795
         }
       ]
     }
